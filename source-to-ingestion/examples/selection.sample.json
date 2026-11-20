@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "catalog_url": "https://raw.githubusercontent.com/Sefaria/Sefaria-Export/master/books.json",
+  "works": [
+    {
+      "corpus": "mishnah",
+      "title": "Mishnah Berakhot",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "json_url": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Seder%20Zeraim/Mishnah%20Berakhot/Hebrew/Mishnah%20based%20on%20the%20Kaufmann%20manuscript%2C%20edited%20by%20Dan%20Be%27eri.json",
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Berakhot.json",
+      "license_review": {
+        "status": "pending",
+        "note": "The downloader records the edition's embedded license before validation."
+      }
+    }
+  ]
+}

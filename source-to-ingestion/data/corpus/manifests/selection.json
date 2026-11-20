@@ -1,0 +1,2206 @@
+{
+  "catalog_url": "https://raw.githubusercontent.com/Sefaria/Sefaria-Export/master/books.json",
+  "schema_version": 1,
+  "works": [
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Arakhin.json",
+      "title": "Arakhin",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Avodah_Zarah.json",
+      "title": "Avodah Zarah",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Bava_Batra.json",
+      "title": "Bava Batra",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Bava_Kamma.json",
+      "title": "Bava Kamma",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Bava_Metzia.json",
+      "title": "Bava Metzia",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Beitzah.json",
+      "title": "Beitzah",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Bekhorot.json",
+      "title": "Bekhorot",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Berakhot.json",
+      "title": "Berakhot",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Chagigah.json",
+      "title": "Chagigah",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Chullin.json",
+      "title": "Chullin",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Eruvin.json",
+      "title": "Eruvin",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Gittin.json",
+      "title": "Gittin",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Horayot.json",
+      "title": "Horayot",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Keritot.json",
+      "title": "Keritot",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Ketubot.json",
+      "title": "Ketubot",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Kiddushin.json",
+      "title": "Kiddushin",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Makkot.json",
+      "title": "Makkot",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Megillah.json",
+      "title": "Megillah",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Meilah.json",
+      "title": "Meilah",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Menachot.json",
+      "title": "Menachot",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Moed_Katan.json",
+      "title": "Moed Katan",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Nazir.json",
+      "title": "Nazir",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Nedarim.json",
+      "title": "Nedarim",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Niddah.json",
+      "title": "Niddah",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Pesachim.json",
+      "title": "Pesachim",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Rosh_Hashanah.json",
+      "title": "Rosh Hashanah",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Sanhedrin.json",
+      "title": "Sanhedrin",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Shabbat.json",
+      "title": "Shabbat",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Shevuot.json",
+      "title": "Shevuot",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Sotah.json",
+      "title": "Sotah",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Sukkah.json",
+      "title": "Sukkah",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Taanit.json",
+      "title": "Taanit",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tamid.json",
+      "title": "Tamid",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Temurah.json",
+      "title": "Temurah",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Yevamot.json",
+      "title": "Yevamot",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Yoma.json",
+      "title": "Yoma",
+      "version_title": null
+    },
+    {
+      "corpus": "bavli",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Zevachim.json",
+      "title": "Zevachim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Arakhin.json",
+      "title": "Mishnah Arakhin",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Avodah_Zarah.json",
+      "title": "Mishnah Avodah Zarah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Bava_Batra.json",
+      "title": "Mishnah Bava Batra",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Bava_Kamma.json",
+      "title": "Mishnah Bava Kamma",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Bava_Metzia.json",
+      "title": "Mishnah Bava Metzia",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Beitzah.json",
+      "title": "Mishnah Beitzah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Bekhorot.json",
+      "title": "Mishnah Bekhorot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Berakhot.json",
+      "title": "Mishnah Berakhot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Bikkurim.json",
+      "title": "Mishnah Bikkurim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Chagigah.json",
+      "title": "Mishnah Chagigah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Challah.json",
+      "title": "Mishnah Challah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Chullin.json",
+      "title": "Mishnah Chullin",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Demai.json",
+      "title": "Mishnah Demai",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Eduyot.json",
+      "title": "Mishnah Eduyot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Eruvin.json",
+      "title": "Mishnah Eruvin",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Gittin.json",
+      "title": "Mishnah Gittin",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Horayot.json",
+      "title": "Mishnah Horayot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Kelim.json",
+      "title": "Mishnah Kelim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Keritot.json",
+      "title": "Mishnah Keritot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Ketubot.json",
+      "title": "Mishnah Ketubot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Kiddushin.json",
+      "title": "Mishnah Kiddushin",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Kilayim.json",
+      "title": "Mishnah Kilayim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Kinnim.json",
+      "title": "Mishnah Kinnim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Maaser_Sheni.json",
+      "title": "Mishnah Maaser Sheni",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Maasrot.json",
+      "title": "Mishnah Maasrot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Makhshirin.json",
+      "title": "Mishnah Makhshirin",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Makkot.json",
+      "title": "Mishnah Makkot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Megillah.json",
+      "title": "Mishnah Megillah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Meilah.json",
+      "title": "Mishnah Meilah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Menachot.json",
+      "title": "Mishnah Menachot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Middot.json",
+      "title": "Mishnah Middot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Mikvaot.json",
+      "title": "Mishnah Mikvaot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Moed_Katan.json",
+      "title": "Mishnah Moed Katan",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Nazir.json",
+      "title": "Mishnah Nazir",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Nedarim.json",
+      "title": "Mishnah Nedarim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Negaim.json",
+      "title": "Mishnah Negaim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Niddah.json",
+      "title": "Mishnah Niddah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Oholot.json",
+      "title": "Mishnah Oholot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Oktzin.json",
+      "title": "Mishnah Oktzin",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Orlah.json",
+      "title": "Mishnah Orlah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Parah.json",
+      "title": "Mishnah Parah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Peah.json",
+      "title": "Mishnah Peah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Pesachim.json",
+      "title": "Mishnah Pesachim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Rosh_Hashanah.json",
+      "title": "Mishnah Rosh Hashanah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Sanhedrin.json",
+      "title": "Mishnah Sanhedrin",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Shabbat.json",
+      "title": "Mishnah Shabbat",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Shekalim.json",
+      "title": "Mishnah Shekalim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Sheviit.json",
+      "title": "Mishnah Sheviit",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Shevuot.json",
+      "title": "Mishnah Shevuot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Sotah.json",
+      "title": "Mishnah Sotah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Sukkah.json",
+      "title": "Mishnah Sukkah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Ta%27anit.json",
+      "title": "Mishnah Ta'anit",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Tahorot.json",
+      "title": "Mishnah Tahorot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Tamid.json",
+      "title": "Mishnah Tamid",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Temurah.json",
+      "title": "Mishnah Temurah",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Terumot.json",
+      "title": "Mishnah Terumot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Tevul_Yom.json",
+      "title": "Mishnah Tevul Yom",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Yadayim.json",
+      "title": "Mishnah Yadayim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Yevamot.json",
+      "title": "Mishnah Yevamot",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Yoma.json",
+      "title": "Mishnah Yoma",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Zavim.json",
+      "title": "Mishnah Zavim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Zevachim.json",
+      "title": "Mishnah Zevachim",
+      "version_title": null
+    },
+    {
+      "corpus": "mishnah",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Pirkei_Avot.json",
+      "title": "Pirkei Avot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Arakhin.json",
+      "title": "Tosefta Arakhin",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Avodah_Zarah.json",
+      "title": "Tosefta Avodah Zarah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Bava_Batra.json",
+      "title": "Tosefta Bava Batra",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Bava_Kamma.json",
+      "title": "Tosefta Bava Kamma",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Bava_Metzia.json",
+      "title": "Tosefta Bava Metzia",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Beitzah.json",
+      "title": "Tosefta Beitzah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Bekhorot.json",
+      "title": "Tosefta Bekhorot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Berakhot.json",
+      "title": "Tosefta Berakhot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Bikkurim.json",
+      "title": "Tosefta Bikkurim",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Chagigah.json",
+      "title": "Tosefta Chagigah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Challah.json",
+      "title": "Tosefta Challah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Chullin.json",
+      "title": "Tosefta Chullin",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Demai.json",
+      "title": "Tosefta Demai",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Eduyot.json",
+      "title": "Tosefta Eduyot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Eruvin.json",
+      "title": "Tosefta Eruvin",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Gittin.json",
+      "title": "Tosefta Gittin",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Horayot.json",
+      "title": "Tosefta Horayot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Kelim_Batra.json",
+      "title": "Tosefta Kelim Batra",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Kelim_Kamma.json",
+      "title": "Tosefta Kelim Kamma",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Kelim_Metzia.json",
+      "title": "Tosefta Kelim Metzia",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Keritot.json",
+      "title": "Tosefta Keritot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Ketubot.json",
+      "title": "Tosefta Ketubot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Kiddushin.json",
+      "title": "Tosefta Kiddushin",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Kilayim.json",
+      "title": "Tosefta Kilayim",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Maaser_Sheni.json",
+      "title": "Tosefta Maaser Sheni",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Maasrot.json",
+      "title": "Tosefta Maasrot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Makhshirin.json",
+      "title": "Tosefta Makhshirin",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Makkot.json",
+      "title": "Tosefta Makkot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Megillah.json",
+      "title": "Tosefta Megillah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Meilah.json",
+      "title": "Tosefta Meilah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Menachot.json",
+      "title": "Tosefta Menachot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Mikvaot.json",
+      "title": "Tosefta Mikvaot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Moed_Katan.json",
+      "title": "Tosefta Moed Katan",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Nazir.json",
+      "title": "Tosefta Nazir",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Nedarim.json",
+      "title": "Tosefta Nedarim",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Negaim.json",
+      "title": "Tosefta Negaim",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Niddah.json",
+      "title": "Tosefta Niddah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Oholot.json",
+      "title": "Tosefta Oholot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Oktsin.json",
+      "title": "Tosefta Oktsin",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Orlah.json",
+      "title": "Tosefta Orlah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Parah.json",
+      "title": "Tosefta Parah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Peah.json",
+      "title": "Tosefta Peah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Pesachim.json",
+      "title": "Tosefta Pesachim",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Rosh_Hashanah.json",
+      "title": "Tosefta Rosh Hashanah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Sanhedrin.json",
+      "title": "Tosefta Sanhedrin",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Shabbat.json",
+      "title": "Tosefta Shabbat",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Shekalim.json",
+      "title": "Tosefta Shekalim",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Sheviit.json",
+      "title": "Tosefta Sheviit",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Shevuot.json",
+      "title": "Tosefta Shevuot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Sotah.json",
+      "title": "Tosefta Sotah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Sukkah.json",
+      "title": "Tosefta Sukkah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Ta%27anit.json",
+      "title": "Tosefta Ta'anit",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Tahorot.json",
+      "title": "Tosefta Tahorot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Temurah.json",
+      "title": "Tosefta Temurah",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Terumot.json",
+      "title": "Tosefta Terumot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Tevul_Yom.json",
+      "title": "Tosefta Tevul Yom",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Yadayim.json",
+      "title": "Tosefta Yadayim",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Yevamot.json",
+      "title": "Tosefta Yevamot",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Yoma.json",
+      "title": "Tosefta Yoma",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Zavim.json",
+      "title": "Tosefta Zavim",
+      "version_title": null
+    },
+    {
+      "corpus": "tosefta",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Zevachim.json",
+      "title": "Tosefta Zevachim",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Avodah_Zarah.json",
+      "title": "Jerusalem Talmud Avodah Zarah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Bava_Batra.json",
+      "title": "Jerusalem Talmud Bava Batra",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Bava_Kamma.json",
+      "title": "Jerusalem Talmud Bava Kamma",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Bava_Metzia.json",
+      "title": "Jerusalem Talmud Bava Metzia",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Beitzah.json",
+      "title": "Jerusalem Talmud Beitzah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Berakhot.json",
+      "title": "Jerusalem Talmud Berakhot",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Bikkurim.json",
+      "title": "Jerusalem Talmud Bikkurim",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Chagigah.json",
+      "title": "Jerusalem Talmud Chagigah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Challah.json",
+      "title": "Jerusalem Talmud Challah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Demai.json",
+      "title": "Jerusalem Talmud Demai",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Eruvin.json",
+      "title": "Jerusalem Talmud Eruvin",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Gittin.json",
+      "title": "Jerusalem Talmud Gittin",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Horayot.json",
+      "title": "Jerusalem Talmud Horayot",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Ketubot.json",
+      "title": "Jerusalem Talmud Ketubot",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Kiddushin.json",
+      "title": "Jerusalem Talmud Kiddushin",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Kilayim.json",
+      "title": "Jerusalem Talmud Kilayim",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Maaser_Sheni.json",
+      "title": "Jerusalem Talmud Maaser Sheni",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Maasrot.json",
+      "title": "Jerusalem Talmud Maasrot",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Makkot.json",
+      "title": "Jerusalem Talmud Makkot",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Megillah.json",
+      "title": "Jerusalem Talmud Megillah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Moed_Katan.json",
+      "title": "Jerusalem Talmud Moed Katan",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Nazir.json",
+      "title": "Jerusalem Talmud Nazir",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Nedarim.json",
+      "title": "Jerusalem Talmud Nedarim",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Niddah.json",
+      "title": "Jerusalem Talmud Niddah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Orlah.json",
+      "title": "Jerusalem Talmud Orlah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Peah.json",
+      "title": "Jerusalem Talmud Peah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Pesachim.json",
+      "title": "Jerusalem Talmud Pesachim",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Rosh_Hashanah.json",
+      "title": "Jerusalem Talmud Rosh Hashanah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Sanhedrin.json",
+      "title": "Jerusalem Talmud Sanhedrin",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Shabbat.json",
+      "title": "Jerusalem Talmud Shabbat",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Shekalim.json",
+      "title": "Jerusalem Talmud Shekalim",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Sheviit.json",
+      "title": "Jerusalem Talmud Sheviit",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Shevuot.json",
+      "title": "Jerusalem Talmud Shevuot",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Sotah.json",
+      "title": "Jerusalem Talmud Sotah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Sukkah.json",
+      "title": "Jerusalem Talmud Sukkah",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Taanit.json",
+      "title": "Jerusalem Talmud Taanit",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Terumot.json",
+      "title": "Jerusalem Talmud Terumot",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Yevamot.json",
+      "title": "Jerusalem Talmud Yevamot",
+      "version_title": null
+    },
+    {
+      "corpus": "yerushalmi",
+      "json_url": null,
+      "license_review": {
+        "note": "",
+        "status": "pending"
+      },
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Jerusalem_Talmud_Yoma.json",
+      "title": "Jerusalem Talmud Yoma",
+      "version_title": null
+    }
+  ]
+}

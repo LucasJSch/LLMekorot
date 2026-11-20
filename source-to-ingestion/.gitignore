@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+data/corpus/raw/
+data/corpus/prepared/
+data/corpus/ingestion/
+data/corpus/reports/
+

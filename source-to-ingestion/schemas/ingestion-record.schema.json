@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mekorot.local/schemas/ingestion-record.schema.json",
+  "title": "Mekorot ingestion record v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "id", "corpus", "work", "edition", "unit_type", "ref",
+    "source_ref", "parent_ref", "order", "segments", "provenance_id", "content_sha256"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "minLength": 1},
+    "corpus": {"enum": ["mishnah", "tosefta", "bavli", "yerushalmi"]},
+    "work": {"type": "string", "minLength": 1},
+    "edition": {"type": "string", "minLength": 1},
+    "unit_type": {"enum": ["mishnah", "tosefta_unit", "passage"]},
+    "ref": {"type": "string", "minLength": 1},
+    "source_ref": {"type": "string", "minLength": 1},
+    "parent_ref": {"type": "string", "minLength": 1},
+    "order": {"type": "integer", "minimum": 1},
+    "segments": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["ref", "text"],
+        "properties": {
+          "ref": {"type": "string", "minLength": 1},
+          "text": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "provenance_id": {"type": "string", "minLength": 1},
+    "content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}
+
