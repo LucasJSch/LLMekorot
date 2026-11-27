@@ -16,13 +16,14 @@ from .cleaning import clean_text
 CONTROL_RE = re.compile("[\u200e\u200f\u202a-\u202e\u2066-\u2069]")
 SPACE_RE = re.compile(r"\s+")
 TRAILING_LINE_NUMBER_RE = re.compile(r"\s+\d+\s*$")
-NUMBERED_SUGYA_RE = re.compile(r"סוגי[אה]\s*(?:(\d+)([א-ת]?)\s*)?:\s*(\d+)?")
+NUMBERED_SUGYA_RE = re.compile(r"סוגי[אה]\s*\[?\s*(?:(\d+)([א-ת]?)\s*)?:\s*(\d+)?")
 BRACKET_HEADING_RE = re.compile(r"^\[\s*\d+\s*\]")
 SUGYA_HEADING_RE = re.compile(r"(?:סוגי[אה]\s*(?:\d+[א-ת]?\s*)?:\s*\d*[א-ת]?|^\[\s*\d+\s*\])")
 HEBREW_RE = re.compile(r"[א-ת]")
 MISHNAH_HEADING_RE = re.compile(r"^(?:\[משנה\b|פרק\s+.+משנה\b)")
 WORD_RE = re.compile(r"[0-9A-Za-zא-ת]+")
 DAF_RE = re.compile(r"([א-ת][א-ת\u05f3\u05f4\"']*)\s+ע[\u05f4\"]?([אב])")
+SHORT_DAF_SIDE_RE = re.compile(r"[-–]\s*ע[\u05f4\"]?([אב])")
 HEBREW_VALUES = {
     **{char: value for char, value in zip("אבגדהוזחט", range(1, 10))},
     **{char: value for char, value in zip("יכלמנסעפצ", range(10, 100, 10))},
@@ -62,20 +63,30 @@ def _hebrew_number(value: str) -> int:
     return sum(HEBREW_VALUES.get(char, 0) for char in value)
 
 
-def _label_daf(label: str) -> str | None:
-    match = None
+def _label_dafs(label: str) -> list[str]:
+    scope = label
     for parenthetical in reversed(re.findall(r"\(([^()]*)\)", label)):
-        inside = DAF_RE.search(parenthetical)
-        if inside:
-            match = inside
+        if DAF_RE.search(parenthetical):
+            scope = parenthetical
             break
-    if match is None:
-        matches = list(DAF_RE.finditer(label))
-        match = matches[-1] if matches else None
-    if match is None:
-        return None
-    number = _hebrew_number(match.group(1))
-    return f"{number}{'a' if match.group(2) == 'א' else 'b'}" if number else None
+    matches = list(DAF_RE.finditer(scope))
+    if not matches:
+        return []
+    dafs: list[str] = []
+    for match in matches:
+        number = _hebrew_number(match.group(1))
+        if number:
+            dafs.append(f"{number}{'a' if match.group(2) == 'א' else 'b'}")
+    if len(matches) == 1:
+        number = _hebrew_number(matches[0].group(1))
+        for side in SHORT_DAF_SIDE_RE.findall(scope):
+            dafs.append(f"{number}{'a' if side == 'א' else 'b'}")
+    return list(dict.fromkeys(dafs))
+
+
+def _label_daf(label: str) -> str | None:
+    dafs = _label_dafs(label)
+    return dafs[0] if dafs else None
 
 
 def _source_leaves(doc: dict[str, Any]) -> list[dict[str, Any]]:
@@ -164,13 +175,14 @@ def align_boundary_map(
     for boundary_index, boundary in enumerate(boundary_map["boundaries"]):
         updated = json.loads(json.dumps(boundary, ensure_ascii=False))
         start = updated["start"]
-        daf = _label_daf(str(updated.get("label") or updated.get("title") or ""))
-        if daf:
-            candidates = [index for index, leaf in enumerate(leaves) if leaf["daf"] == daf]
+        dafs = _label_dafs(str(updated.get("label") or updated.get("title") or ""))
+        daf = dafs[0] if dafs else None
+        if dafs:
+            candidates = [index for index, leaf in enumerate(leaves) if leaf["daf"] in dafs]
         else:
             candidates = list(range(previous_leaf, min(len(leaves), previous_leaf + 80)))
         matches = _ranked_leaf_matches(str(start["text"]), leaves, candidates)
-        result: dict[str, Any] = {"boundary_id": updated["id"], "daf_hint": daf}
+        result: dict[str, Any] = {"boundary_id": updated["id"], "daf_hint": daf, "daf_hints": dafs}
         if not matches:
             updated["status"] = "draft"
             result.update({"status": "unresolved", "reason": "no candidate text", "candidates": []})
@@ -250,6 +262,116 @@ def align_boundary_map(
     return summary
 
 
+def finalize_boundary_map(
+    *, boundary_path: Path, text_path: Path, decisions_path: Path,
+    output: Path, report_path: Path,
+) -> dict[str, Any]:
+    """Apply explicit human review decisions and emit a strictly ordered map.
+
+    A decision is required for every Menachmiyot boundary. This makes the
+    transition to ``reviewed`` auditable and prevents a fuzzy alignment from
+    becoming final merely because it exceeded an automatic score threshold.
+    """
+    doc = json.loads(text_path.read_text(encoding="utf-8"))
+    work = str(doc.get("title") or "")
+    boundary_map = load_boundary_map(boundary_path, expected_work=work)
+    decisions_doc = json.loads(decisions_path.read_text(encoding="utf-8"))
+    if not isinstance(decisions_doc, dict) or decisions_doc.get("schema_version") != 1:
+        raise ValueError(f"unsupported review decisions: {decisions_path}")
+    if decisions_doc.get("work") != work:
+        raise ValueError(f"review decisions do not describe {work}: {decisions_path}")
+    raw_decisions = decisions_doc.get("decisions")
+    if not isinstance(raw_decisions, list):
+        raise ValueError(f"review decisions must be a list: {decisions_path}")
+
+    decisions: dict[str, dict[str, Any]] = {}
+    for index, decision in enumerate(raw_decisions):
+        if not isinstance(decision, dict):
+            raise ValueError(f"decisions[{index}] must be an object: {decisions_path}")
+        identifier = decision.get("boundary_id")
+        ref = decision.get("ref")
+        word_index = decision.get("word_index")
+        reason = decision.get("reason")
+        if not isinstance(identifier, str) or not identifier:
+            raise ValueError(f"decisions[{index}].boundary_id is required: {decisions_path}")
+        if identifier in decisions:
+            raise ValueError(f"duplicate review decision for {identifier}: {decisions_path}")
+        if not isinstance(ref, str) or not ref:
+            raise ValueError(f"decisions[{index}].ref is required: {decisions_path}")
+        if not isinstance(word_index, int) or word_index < 0:
+            raise ValueError(f"decisions[{index}].word_index must be a nonnegative integer: {decisions_path}")
+        if not isinstance(reason, str) or not reason.strip():
+            raise ValueError(f"decisions[{index}].reason is required: {decisions_path}")
+        decisions[identifier] = decision
+
+    boundaries = boundary_map["boundaries"]
+    boundary_ids = {boundary["id"] for boundary in boundaries}
+    missing = sorted(boundary_ids - decisions.keys())
+    unknown = sorted(decisions.keys() - boundary_ids)
+    if missing:
+        raise ValueError(f"missing review decisions for: {', '.join(missing)}")
+    if unknown:
+        raise ValueError(f"review decisions reference unknown boundaries: {', '.join(unknown)}")
+
+    leaves = _source_leaves(doc)
+    leaves_by_ref = {leaf["ref"]: (index, leaf) for index, leaf in enumerate(leaves)}
+    resolved: list[tuple[tuple[int, int], dict[str, Any], dict[str, Any]]] = []
+    audit: list[dict[str, Any]] = []
+    for boundary in boundaries:
+        decision = decisions[boundary["id"]]
+        selected = leaves_by_ref.get(decision["ref"])
+        if selected is None:
+            raise ValueError(f"review decision for {boundary['id']} uses unknown ref: {decision['ref']}")
+        leaf_index, leaf = selected
+        words, spans = _word_spans(leaf["text"])
+        word_index = decision["word_index"]
+        if word_index >= len(words):
+            raise ValueError(
+                f"review decision for {boundary['id']} uses word index {word_index} "
+                f"outside {decision['ref']}"
+            )
+        anchor_end = min(len(words), word_index + 10)
+        exact_anchor = leaf["text"][spans[word_index][0]:spans[anchor_end - 1][1]]
+        updated = json.loads(json.dumps(boundary, ensure_ascii=False))
+        original_start = json.loads(json.dumps(updated["start"], ensure_ascii=False))
+        updated["start"] = {"ref": decision["ref"], "text": exact_anchor}
+        updated["status"] = "reviewed"
+        position = (leaf_index, word_index)
+        resolved.append((position, updated, decision))
+        audit.append({
+            "boundary_id": boundary["id"],
+            "original_start": original_start,
+            "selected_start": updated["start"],
+            "word_index": word_index,
+            "reason": decision["reason"],
+        })
+
+    positions = [position for position, _, _ in resolved]
+    if len(set(positions)) != len(positions):
+        duplicates = sorted(position for position in set(positions) if positions.count(position) > 1)
+        raise ValueError(f"review decisions contain duplicate source positions: {duplicates}")
+    resolved.sort(key=lambda item: item[0])
+    if resolved[0][0] != (0, 0):
+        raise ValueError(f"first reviewed boundary must begin at the first source passage, got {resolved[0][0]}")
+
+    ordered_ids = [item[1]["id"] for item in resolved]
+    audit_by_id = {item["boundary_id"]: item for item in audit}
+    boundary_map["boundaries"] = [item[1] for item in resolved]
+    summary = {
+        "schema_version": 1,
+        "work": work,
+        "input_count": len(boundaries),
+        "reviewed": len(resolved),
+        "unresolved": 0,
+        "collision_count": 0,
+        "reordered": ordered_ids != [boundary["id"] for boundary in boundaries],
+        "decisions": [audit_by_id[identifier] for identifier in ordered_ids],
+    }
+    write_json(output, boundary_map)
+    write_json(report_path, summary)
+    return summary
+
+
 def _first_source_line(lines: list[str], start: int) -> str | None:
     for raw in lines[start:start + 18]:
         line = SPACE_RE.sub(" ", strip_controls(raw)).strip()
@@ -304,6 +426,14 @@ def extract_menachmiyot(
         raw_text = text_path.read_text(encoding="utf-8")
 
     lines = raw_text.splitlines()
+    # Menachmiyot PDFs begin with a detailed table of contents whose sugya
+    # headings duplicate the headings in the edition body. The first undotted
+    # Mishnah heading reliably marks the body in both selected editions.
+    for body_start, raw in enumerate(lines):
+        heading = SPACE_RE.sub(" ", strip_controls(raw)).strip()
+        if MISHNAH_HEADING_RE.search(heading) and "...." not in heading:
+            lines = lines[body_start:]
+            break
     boundaries: list[dict[str, Any]] = []
     seen: set[tuple[str, str]] = set()
     pending_context: str | None = None

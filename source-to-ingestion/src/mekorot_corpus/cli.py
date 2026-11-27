@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from .constants import CATALOG_URL, corpus_root
-from .boundaries import align_boundary_map, extract_menachmiyot
+from .boundaries import align_boundary_map, extract_menachmiyot, finalize_boundary_map
 from .discovery import discover, selection_template
 from .downloader import download
 from .exporter import export
@@ -87,6 +87,16 @@ def cmd_align_boundaries(args: argparse.Namespace) -> int:
     return 0 if result["needs_review"] == 0 else 2
 
 
+def cmd_finalize_boundaries(args: argparse.Namespace) -> int:
+    result = finalize_boundary_map(
+        boundary_path=Path(args.boundary_map), text_path=Path(args.text),
+        decisions_path=Path(args.decisions), output=Path(args.output),
+        report_path=Path(args.report),
+    )
+    _print({key: result[key] for key in ("work", "input_count", "reviewed", "unresolved")})
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="corpus", description="Prepare explicit Sefaria editions for Mekorot ingestion")
     subparsers = parser.add_subparsers(dest="command", required=True)
@@ -119,6 +129,17 @@ def build_parser() -> argparse.ArgumentParser:
         help="preserve every editorial division and report candidates for collisions or uncertain starts",
     )
     align_parser.set_defaults(func=cmd_align_boundaries)
+
+    finalize_parser = subparsers.add_parser(
+        "finalize-boundaries",
+        help="apply an explicit review decision for every boundary and emit a reviewed map",
+    )
+    finalize_parser.add_argument("--boundary-map", required=True)
+    finalize_parser.add_argument("--text", required=True, help="downloaded Sefaria edition JSON")
+    finalize_parser.add_argument("--decisions", required=True, help="one reviewed source position per boundary")
+    finalize_parser.add_argument("--output", required=True)
+    finalize_parser.add_argument("--report", required=True)
+    finalize_parser.set_defaults(func=cmd_finalize_boundaries)
 
     for name, function in (("download", cmd_download), ("prepare", cmd_prepare), ("validate", cmd_validate), ("export", cmd_export)):
         child = subparsers.add_parser(name)

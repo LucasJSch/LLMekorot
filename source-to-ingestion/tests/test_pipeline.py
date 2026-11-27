@@ -7,7 +7,13 @@ from pathlib import Path
 from unittest.mock import patch
 
 from mekorot_corpus.cleaning import clean_text
-from mekorot_corpus.boundaries import align_boundary_map, extract_menachmiyot, normalize_search, normalized_with_offsets
+from mekorot_corpus.boundaries import (
+    align_boundary_map,
+    extract_menachmiyot,
+    finalize_boundary_map,
+    normalize_search,
+    normalized_with_offsets,
+)
 from mekorot_corpus.cli import build_parser
 from mekorot_corpus.discovery import discover, selection_template
 from mekorot_corpus.downloader import download
@@ -176,12 +182,21 @@ class CorpusPipelineTests(unittest.TestCase):
         pdf.write_bytes(b"fixture")
         output = self.base / "boundaries.json"
         extracted = "\n".join([
+            "פתח דבר 1",
+            "סוגיה 5: סוגיה ראשית",
+            "כותרת תוכן עניינים 12",
+            "סוגיה 6: סוגיה שניה",
+            "כותרת תוכן עניינים שניה 14",
+            "[משנה א]",
+            "פתיחת המשנה עצמה 1",
             "סוגיה 5: סוגיה ראשית",
             "פתיחת סוגיה ראשית 12",
             "סוגיה 5א: תת סוגיה",
             "פתיחת תת סוגיה 13",
             "סוגיה 6: סוגיה שניה",
             "פתיחת סוגיה שניה 14",
+            "סוגיה [ :7סוגיה שלישית ]",
+            "פתיחת סוגיה שלישית 15",
         ])
 
         def fake_pdftotext(args: list[str], **_: object) -> None:
@@ -193,10 +208,14 @@ class CorpusPipelineTests(unittest.TestCase):
                 source_url="https://example.test/fixture.pdf", license_name="private-study",
             )
 
-        self.assertEqual(2, len(result["boundaries"]))
+        self.assertEqual(3, len(result["boundaries"]))
         self.assertEqual(
-            ["סוגיה 5: סוגיה ראשית", "סוגיה 6: סוגיה שניה"],
+            ["סוגיה 5: סוגיה ראשית", "סוגיה 6: סוגיה שניה", "סוגיה [ :7סוגיה שלישית ]"],
             [boundary["label"] for boundary in result["boundaries"]],
+        )
+        self.assertEqual(
+            ["פתיחת המשנה עצמה", "פתיחת סוגיה שניה", "פתיחת סוגיה שלישית"],
+            [boundary["start"]["text"] for boundary in result["boundaries"]],
         )
 
     def test_align_cli_exposes_ground_truth_mode(self) -> None:
@@ -232,6 +251,85 @@ class CorpusPipelineTests(unittest.TestCase):
         self.assertEqual(["later", "earlier"], [item["id"] for item in aligned["boundaries"]])
         self.assertEqual(["draft", "draft"], [item["status"] for item in aligned["boundaries"]])
         self.assertEqual(["out_of_order", "out_of_order"], [item["status"] for item in summary["results"]])
+
+    def test_alignment_searches_both_sides_of_a_daf_range(self) -> None:
+        text = self.write_json("daf-range-text.json", {
+            "title": "Kiddushin", "sectionNames": ["Daf", "Line"],
+            "text": [*([[]] * 96), ["טקסט שאינו מתאים לפתיחת הסוגיה"], ["עשרה קבים חכמה ירדו לעולם"]],
+        })
+        draft = self.write_json("daf-range-draft.json", {
+            "schema_version": 1, "work": "Kiddushin", "unit_type": "sugya",
+            "hierarchy_level": "top_level",
+            "boundary_source": {
+                "title": "Fixture", "url": "https://example.test", "license": "private-study",
+                "license_review": {"status": "pending", "note": ""},
+            },
+            "boundaries": [{
+                "id": "range", "title": "חכמה (מט ע\"א - ע\"ב)", "status": "draft",
+                "start": {"text": "עשרה קבים חכמה ירדו לעולם"},
+            }],
+        })
+        output, report = self.base / "daf-range-aligned.json", self.base / "daf-range-report.json"
+        summary = align_boundary_map(
+            boundary_path=draft, text_path=text, output=output, report_path=report,
+            minimum_score=0.68, minimum_margin=0.02, ground_truth=True,
+        )
+        aligned = json.loads(output.read_text(encoding="utf-8"))
+        self.assertEqual("Kiddushin 49b:1", aligned["boundaries"][0]["start"]["ref"])
+        self.assertEqual(["49a", "49b"], summary["results"][0]["daf_hints"])
+
+    def test_finalize_requires_and_audits_one_decision_per_boundary(self) -> None:
+        text = self.write_json("review-text.json", {
+            "title": "Kiddushin", "sectionNames": ["Daf", "Line"],
+            "text": [[], [], ["פתיחת המסכת ממש", "המשך ראשון"], ["פתיחת סוגיה שניה", "סיום"]],
+        })
+        aligned = self.write_json("review-aligned.json", {
+            "schema_version": 1, "work": "Kiddushin", "unit_type": "sugya",
+            "hierarchy_level": "top_level",
+            "boundary_source": {
+                "title": "Fixture", "url": "https://example.test", "license": "private-study",
+                "license_review": {"status": "pending", "note": ""},
+            },
+            # Deliberately in PDF extraction order, rather than source order.
+            "boundaries": [
+                {"id": "second", "title": "Second", "status": "draft",
+                 "start": {"ref": "Kiddushin 2b:1", "text": "פתיחת סוגיה שניה"}},
+                {"id": "first", "title": "First", "status": "provisional",
+                 "start": {"ref": "Kiddushin 2a:1", "text": "פתיחת המסכת ממש"}},
+            ],
+        })
+        decisions = self.write_json("review-decisions.json", {
+            "schema_version": 1, "work": "Kiddushin", "decisions": [
+                {"boundary_id": "second", "ref": "Kiddushin 2b:1", "word_index": 0,
+                 "reason": "Menachmiyot heading confirmed against the selected text"},
+                {"boundary_id": "first", "ref": "Kiddushin 2a:1", "word_index": 0,
+                 "reason": "Opening division begins with the tractate"},
+            ],
+        })
+        output, report = self.base / "reviewed.json", self.base / "review-report.json"
+        summary = finalize_boundary_map(
+            boundary_path=aligned, text_path=text, decisions_path=decisions,
+            output=output, report_path=report,
+        )
+        reviewed = json.loads(output.read_text(encoding="utf-8"))
+        self.assertEqual(["first", "second"], [item["id"] for item in reviewed["boundaries"]])
+        self.assertEqual(["reviewed", "reviewed"], [item["status"] for item in reviewed["boundaries"]])
+        self.assertEqual("פתיחת המסכת ממש", reviewed["boundaries"][0]["start"]["text"])
+        self.assertEqual(2, summary["reviewed"])
+        self.assertEqual(0, summary["unresolved"])
+        self.assertEqual(2, len(summary["decisions"]))
+
+        incomplete = self.write_json("incomplete-decisions.json", {
+            "schema_version": 1, "work": "Kiddushin", "decisions": [
+                {"boundary_id": "first", "ref": "Kiddushin 2a:1", "word_index": 0,
+                 "reason": "Opening division"},
+            ],
+        })
+        with self.assertRaisesRegex(ValueError, "missing review decisions.*second"):
+            finalize_boundary_map(
+                boundary_path=aligned, text_path=text, decisions_path=incomplete,
+                output=output, report_path=report,
+            )
 
     def test_unreviewed_bavli_boundary_blocks_preparation(self) -> None:
         doc = {

@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- Preserve exactly 200 Kiddushin and 380 Yevamot top-level numbered Menachmiyot boundaries.
+- Preserve exactly 201 Kiddushin and 380 Yevamot top-level numbered Menachmiyot boundaries.
 - Ignore lettered sub-sugya headings as independent units.
 - Never discard or merge a boundary because draft anchors collide.
 - Sefaria wording and canonical references are stored; Menachmiyot controls division.
@@ -81,11 +81,11 @@ git commit -m "fix: preserve Menachmiyot ground-truth boundaries"
 
 **Interfaces:**
 - Consumes: Task 1 ranked candidate reports, Menachmiyot PDFs, and archived Sefaria JSON.
-- Produces: reviewed maps with exact unique anchors: 200 Kiddushin boundaries and 380 Yevamot boundaries.
+- Produces: reviewed maps with exact unique anchors: 201 Kiddushin boundaries and 380 Yevamot boundaries.
 
 - [ ] **Step 1: Regenerate ground-truth reports from the untouched extracted drafts**
 
-Run `corpus align-boundaries --ground-truth` for each tractate against the selected Wikisource JSON. Confirm reports retain totals of 200 and 380.
+Run `corpus align-boundaries --ground-truth` for each tractate against the selected Wikisource JSON. Confirm reports retain totals of 201 and 380.
 
 - [ ] **Step 2: Reconcile the 38 low-confidence starts**
 
@@ -166,7 +166,7 @@ Run download, prepare, validate, and export with a new reviewed snapshot name. D
 
 - [ ] **Step 3: Verify corpus counts and statuses**
 
-Assert 200 Kiddushin and 380 Yevamot Bavli records, 47 and 128 Mishnah records, 58 and 103 Tosefta records, for 916 total records. Assert every Bavli record has `boundary.status == "reviewed"` and validation reports no errors.
+Assert 201 Kiddushin and 380 Yevamot Bavli records, 47 and 128 Mishnah records, 58 and 103 Tosefta records, for 917 total records. Assert every Bavli record has `boundary.status == "reviewed"` and validation reports no errors.
 
 - [ ] **Step 4: Run final verification**
 
