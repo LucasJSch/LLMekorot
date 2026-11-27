@@ -1,0 +1,65 @@
+{
+  "complete": true,
+  "created_at": "2026-11-27T18:45:42+00:00",
+  "excluded_works": [],
+  "schema_version": 1,
+  "snapshot": "personal-reviewed-v2-2026-11-27",
+  "total_records": 917,
+  "transformation_version": "1",
+  "works": [
+    {
+      "corpus": "bavli",
+      "edition": "Wikisource Talmud Bavli",
+      "file": "bavli-kiddushin-wikisource-talmud-bavli-da4c368723.jsonl",
+      "provenance_id": "bavli-kiddushin-wikisource-talmud-bavli-da4c368723",
+      "record_count": 201,
+      "sha256": "be67a0ffad6fb9f082bf03c11b61cfc2940d8b6ec142f03f87cb881cf10e79eb",
+      "title": "Kiddushin"
+    },
+    {
+      "corpus": "bavli",
+      "edition": "Wikisource Talmud Bavli",
+      "file": "bavli-yevamot-wikisource-talmud-bavli-cb4313d14d.jsonl",
+      "provenance_id": "bavli-yevamot-wikisource-talmud-bavli-cb4313d14d",
+      "record_count": 380,
+      "sha256": "fbf476cc8a85c2d9eb95ccd2709261eb70a918d67fd0d48e6b5e74faac13abc1",
+      "title": "Yevamot"
+    },
+    {
+      "corpus": "mishnah",
+      "edition": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "file": "mishnah-mishnah-kiddushin-mishnah-based-on-the-kau-b8ec353716.jsonl",
+      "provenance_id": "mishnah-mishnah-kiddushin-mishnah-based-on-the-kau-b8ec353716",
+      "record_count": 47,
+      "sha256": "02cac5b58219917b656a60e1ffc2a5abf1da61bc6a7cfe52f3c02f8143dd2bba",
+      "title": "Mishnah Kiddushin"
+    },
+    {
+      "corpus": "mishnah",
+      "edition": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "file": "mishnah-mishnah-yevamot-mishnah-based-on-the-kaufm-b97ad39a08.jsonl",
+      "provenance_id": "mishnah-mishnah-yevamot-mishnah-based-on-the-kaufm-b97ad39a08",
+      "record_count": 128,
+      "sha256": "ac00931381ac6fdcd70017255c72b457e54ed1d6b06b4424ed435d5477a7151c",
+      "title": "Mishnah Yevamot"
+    },
+    {
+      "corpus": "tosefta",
+      "edition": "Tosefta Kidushin - Machon Mamre",
+      "file": "tosefta-tosefta-kiddushin-tosefta-kidushin---macho-6c23953c39.jsonl",
+      "provenance_id": "tosefta-tosefta-kiddushin-tosefta-kidushin---macho-6c23953c39",
+      "record_count": 58,
+      "sha256": "c7d277b29b5601adc0cb3528c8cba0c4ef43a8d33057f67d62ae876422a1c035",
+      "title": "Tosefta Kiddushin"
+    },
+    {
+      "corpus": "tosefta",
+      "edition": "Tosefta Yevamot -- Machon Mamre",
+      "file": "tosefta-tosefta-yevamot-tosefta-yevamot----machon--e451c51e12.jsonl",
+      "provenance_id": "tosefta-tosefta-yevamot-tosefta-yevamot----machon--e451c51e12",
+      "record_count": 103,
+      "sha256": "cd77bd6a3fd309dc37dbd6b31f689d81421574656b9b78d7e8464f5dc89afcee",
+      "title": "Tosefta Yevamot"
+    }
+  ]
+}

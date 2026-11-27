@@ -1,0 +1,39 @@
+{
+  "boundary_map": {
+    "boundary_count": 380,
+    "license": "private-study",
+    "license_resolved": true,
+    "license_review": {
+      "note": "Approved by corpus owner for personal study only; do not redistribute.",
+      "status": "approved"
+    },
+    "path": "items/bavli-yevamot-wikisource-talmud-bavli-cb4313d14d/boundaries.json",
+    "sha256": "7bf444aaa1a6936bdebc7eed990fd9142018c32e9e456a7c83fa1c85198ded58",
+    "source_title": "מחברות מנחמיות — יבמות",
+    "source_url": "https://assets.talmudyerushalmi.com/documents/research/bavli_yevamot.pdf"
+  },
+  "corpus": "bavli",
+  "downloaded_at": "2026-11-27T18:45:34+00:00",
+  "he_title": "יבמות",
+  "json_url": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Nashim/Yevamot/Hebrew/Wikisource%20Talmud%20Bavli.json",
+  "license": "CC-BY-SA",
+  "license_resolved": true,
+  "license_review": {
+    "note": "CC-BY-SA base text; personal-study corpus.",
+    "status": "approved"
+  },
+  "provenance_id": "bavli-yevamot-wikisource-talmud-bavli-cb4313d14d",
+  "schema": {
+    "path": "items/bavli-yevamot-wikisource-talmud-bavli-cb4313d14d/schema.json",
+    "sha256": "3fe40f9404135f464617b0aedffe2ada8d48289384816ef8ef0ea0fb437d711c"
+  },
+  "text": {
+    "etag": "\"5074d46214f062d1fbdf587cf5b8bb4e\"",
+    "last_modified": "Sun, 01 Nov 2026 03:48:58 GMT",
+    "path": "items/bavli-yevamot-wikisource-talmud-bavli-cb4313d14d/text.json",
+    "sha256": "e3f2ddea9c75119de9dd032ca9cf91108d55c332ca8eeab4fb0997ed1eca5a07"
+  },
+  "title": "Yevamot",
+  "version_source": "http://he.wikisource.org/wiki/%D7%AA%D7%9C%D7%9E%D7%95%D7%93_%D7%91%D7%91%D7%9C%D7%99",
+  "version_title": "Wikisource Talmud Bavli"
+}

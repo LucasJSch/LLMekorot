@@ -1,0 +1,27 @@
+{
+  "boundary_map": null,
+  "corpus": "tosefta",
+  "downloaded_at": "2026-11-27T18:45:37+00:00",
+  "he_title": "תוספתא יבמות",
+  "json_url": "https://storage.googleapis.com/sefaria-export/json/Tosefta/Vilna%20Edition/Seder%20Nashim/Tosefta%20Yevamot/Hebrew/Tosefta%20Yevamot%20--%20Machon%20Mamre.json",
+  "license": "Public Domain",
+  "license_resolved": true,
+  "license_review": {
+    "note": "Approved by corpus owner for personal study only; do not redistribute.",
+    "status": "approved"
+  },
+  "provenance_id": "tosefta-tosefta-yevamot-tosefta-yevamot----machon--e451c51e12",
+  "schema": {
+    "path": "items/tosefta-tosefta-yevamot-tosefta-yevamot----machon--e451c51e12/schema.json",
+    "sha256": "4f4d389d01f61bc40763a9a135b64c73a44012e55384ede435bf150c72717a97"
+  },
+  "text": {
+    "etag": "\"039104cd5ea4766d6831e59a32bcf8e8\"",
+    "last_modified": "Sun, 01 Nov 2026 03:49:56 GMT",
+    "path": "items/tosefta-tosefta-yevamot-tosefta-yevamot----machon--e451c51e12/text.json",
+    "sha256": "f49638d79a9013b38904785522110dd316879fd14e8761d8060e71a99cfd4399"
+  },
+  "title": "Tosefta Yevamot",
+  "version_source": "http://www.mechon-mamre.org/b/f/f31.htm",
+  "version_title": "Tosefta Yevamot -- Machon Mamre"
+}

@@ -1,0 +1,2863 @@
+{
+  "collision_count": 0,
+  "decisions": [
+    {
+      "boundary_id": "sugya-0001",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 2a:1",
+        "text": "מתני׳ האשה נקנית בשלוש דרכים וקונה את עצמה בשתי דרכים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 2a:1",
+        "text": "מתני׳ האשה נקנית בשלוש דרכים וקונה את עצמה בשתי דרכים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0002",
+      "original_start": {
+        "ref": "Kiddushin 3a:4",
+        "text": "מניינא דרישא למעוטי מאי מניינא דסיפא למעוטי מאי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 3a:4",
+        "text": "מניינא דרישא למעוטי מאי מניינא דסיפא למעוטי מאי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0003",
+      "original_start": {
+        "ref": "Kiddushin 3b:4",
+        "text": "בכסף: מנ\"ל ותו הא דתנן האב זכאי בבתו בקדושיה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 3b:4",
+        "text": "בכסף: מנ\"ל ותו הא דתנן האב זכאי בבתו בקדושיה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0004",
+      "original_start": {
+        "ref": "Kiddushin 4b:3",
+        "text": "ותנא מייתי לה מהכא דתניא (דברים כד, א) כי יקח"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 4b:3",
+        "text": "ותנא מייתי לה מהכא דתניא (דברים כד, א) כי יקח",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0005",
+      "original_start": {
+        "ref": "Kiddushin 5a:16",
+        "text": "אמר רב הונא חופה קונה מקל וחומר ומה כסף שאינו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 5a:16",
+        "text": "אמר רב הונא חופה קונה מקל וחומר ומה כסף שאינו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0006",
+      "original_start": {
+        "ref": "Kiddushin 5b:10",
+        "text": "ת\"ר כיצד בכסף נתן לה כסף או שוה כסף"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 5b:10",
+        "text": "ת\"ר כיצד בכסף נתן לה כסף או שוה כסף",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0007",
+      "original_start": {
+        "ref": "Kiddushin 6b:7",
+        "text": "אמר אביי המקדש במלוה אינה מקודשת בהנאת מלוה מקודשת ואסור"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 6b:7",
+        "text": "אמר אביי המקדש במלוה אינה מקודשת בהנאת מלוה מקודשת ואסור",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0008",
+      "original_start": {
+        "ref": "Kiddushin 6b:10",
+        "text": "אמר רבא הילך מנה על מנת שתחזירהו לי במכר לא"
+      },
+      "reason": "Distinct Rava unit: returned-gift acquisition",
+      "selected_start": {
+        "ref": "Kiddushin 6b:10",
+        "text": "אמר רבא הילך מנה על מנת שתחזירהו לי במכר לא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0009",
+      "original_start": {
+        "ref": "Kiddushin 6b:10",
+        "text": "אמר רבא הילך מנה על מנת שתחזירהו לי במכר לא"
+      },
+      "reason": "Distinct Rava unit: third-party transfer",
+      "selected_start": {
+        "ref": "Kiddushin 6b:15",
+        "text": "אמר רבא תן מנה לפלוני",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0010",
+      "original_start": {
+        "ref": "Kiddushin 7a:11",
+        "text": "אמר רבא התקדשי לי לחציי מקודשת חצייך מקודשת לי אינה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 7a:11",
+        "text": "אמר רבא התקדשי לי לחציי מקודשת חצייך מקודשת לי אינה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0011",
+      "original_start": {
+        "ref": "Kiddushin 7b:10",
+        "text": "ההוא גברא דאקדיש בשיראי רבה אמר לא צריכי שומא רב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 7b:10",
+        "text": "ההוא גברא דאקדיש בשיראי רבה אמר לא צריכי שומא רב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0012",
+      "original_start": {
+        "ref": "Kiddushin 8a:23",
+        "text": "אמר רבא אמר רב נחמן אמר לה התקדשי לי במנה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 8a:23",
+        "text": "אמר רבא אמר רב נחמן אמר לה התקדשי לי במנה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0013",
+      "original_start": {
+        "ref": "Kiddushin 8b:4",
+        "text": "התקדשי לי במנה נטלתו וזרקתו לים או לאור או לכל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 8b:4",
+        "text": "התקדשי לי במנה נטלתו וזרקתו לים או לאור או לכל",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0014",
+      "original_start": {
+        "ref": "Kiddushin 8b:15",
+        "text": "גברא דהוה קא מזבין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 8b:15",
+        "text": "גברא דהוה קא מזבין",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0015",
+      "original_start": {
+        "ref": "Kiddushin 9a:6",
+        "text": "ת\"ר בשטר כיצד כתב לו על הנייר או על"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 9a:6",
+        "text": "ת\"ר בשטר כיצד כתב לו על הנייר או על",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0016",
+      "original_start": {
+        "ref": "Kiddushin 9a:13",
+        "text": "בעי ר' שמעון בן לקיש שטר אירוסין שכתבו שלא לשמה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 9a:13",
+        "text": "בעי ר' שמעון בן לקיש שטר אירוסין שכתבו שלא לשמה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0017",
+      "original_start": {
+        "ref": "Kiddushin 9b:7",
+        "text": "ובביאה: מנא לן אמר ר' אבהו א\"ר יוחנן דאמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 9b:7",
+        "text": "ובביאה: מנא לן אמר ר' אבהו א\"ר יוחנן דאמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0018",
+      "original_start": {
+        "ref": "Kiddushin 10a:4",
+        "text": "איבעיא להו תחילת ביאה קונה או סוף ביאה קונה נפקא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 10a:4",
+        "text": "איבעיא להו תחילת ביאה קונה או סוף ביאה קונה נפקא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0019",
+      "original_start": {
+        "ref": "Kiddushin 10a:6",
+        "text": "איבעיא להו ביאה נשואין עושה או אירוסין עושה נפקא מינה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 10a:6",
+        "text": "איבעיא להו ביאה נשואין עושה או אירוסין עושה נפקא מינה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0020",
+      "original_start": {
+        "ref": "Kiddushin 11a:6",
+        "text": "בכסף ב\"ש אומרים בדינר וכו': מאי טעמייהו דב\"ש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 11a:6",
+        "text": "בכסף ב\"ש אומרים בדינר וכו': מאי טעמייהו דב\"ש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0021",
+      "original_start": {
+        "ref": "Kiddushin 12a:5",
+        "text": "ה אומרים בפרוטה: סבר רב יוסף למימר פרוטה כל דהו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 12a:5",
+        "text": "ה אומרים בפרוטה: סבר רב יוסף למימר פרוטה כל דהו",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0022",
+      "original_start": {
+        "ref": "Kiddushin 12a:12",
+        "text": "אמר שמואל קידשה בתמרה אפילו עומד כור תמרים בדינר מקודשת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 12a:12",
+        "text": "אמר שמואל קידשה בתמרה אפילו עומד כור תמרים בדינר מקודשת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0023",
+      "original_start": {
+        "ref": "Kiddushin 13a:10",
+        "text": "כי נח נפשיה דרב אסי עיילו רבנן לנקוטינהו לשמעתתיה א"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 13a:10",
+        "text": "כי נח נפשיה דרב אסי עיילו רבנן לנקוטינהו לשמעתתיה א",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0024",
+      "original_start": {
+        "ref": "Kiddushin 13b:8",
+        "text": "וקונה את עצמה בגט ובמיתת הבעל: בשלמא גט דכתיב (דברים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 13b:8",
+        "text": "וקונה את עצמה בגט ובמיתת הבעל: בשלמא גט דכתיב (דברים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0025",
+      "original_start": {
+        "ref": "Kiddushin 13b:17",
+        "text": "והיבמה נקנית בביאה כו': בביאה מנלן אמר קרא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 13b:17",
+        "text": "והיבמה נקנית בביאה כו': בביאה מנלן אמר קרא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0026",
+      "original_start": {
+        "ref": "Kiddushin 14a:3",
+        "text": "ונקרא שמו בישראל בית חלוץ הנעל כיון שחלץ בה נעל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 14a:3",
+        "text": "ונקרא שמו בישראל בית חלוץ הנעל כיון שחלץ בה נעל",
+        "word_index": 6
+      },
+      "word_index": 6
+    },
+    {
+      "boundary_id": "sugya-0027",
+      "original_start": {
+        "ref": "Kiddushin 14a:6",
+        "text": "ובמיתת היבם: מנלן ק\"ו ומה אשת איש שהיא בחנק"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 14a:6",
+        "text": "ובמיתת היבם: מנלן ק\"ו ומה אשת איש שהיא בחנק",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0028",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 14b:2",
+        "text": "מתני׳ עבד עברי נקנה בכסף ובשטר וקונה עצמו בשנים וביובל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 14b:2",
+        "text": "מתני׳ עבד עברי נקנה בכסף ובשטר וקונה עצמו בשנים וביובל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0029",
+      "original_start": {
+        "ref": "Kiddushin 16a:2",
+        "text": "אמר עולא אמר קרא (שמות כא, י) אם אחרת יקח"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 16a:2",
+        "text": "אמר עולא אמר קרא (שמות כא, י) אם אחרת יקח",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0030",
+      "original_start": {
+        "ref": "Kiddushin 16a:9",
+        "text": "וקונה את עצמו בשנים: דכתיב (שמות כא, ב) שש שנים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 16a:9",
+        "text": "וקונה את עצמו בשנים: דכתיב (שמות כא, ב) שש שנים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0031",
+      "original_start": {
+        "ref": "Kiddushin 16a:11",
+        "text": "תנא וקונה את עצמו בכסף ובשוה כסף ובשטר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 16a:11",
+        "text": "תנא וקונה את עצמו בכסף ובשוה כסף ובשטר",
+        "word_index": 14
+      },
+      "word_index": 14
+    },
+    {
+      "boundary_id": "sugya-0032",
+      "original_start": {
+        "ref": "Kiddushin 16a:14",
+        "text": "יתירה עליו אמה העבריה: אמר ר\"ל אמה העבריה קונה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 16a:14",
+        "text": "יתירה עליו אמה העבריה: אמר ר\"ל אמה העבריה קונה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0033",
+      "original_start": {
+        "ref": "Kiddushin 16b:11",
+        "text": "תני חדא ענק עבד עברי לעצמו וענק אמה העבריה לעצמה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 16b:11",
+        "text": "תני חדא ענק עבד עברי לעצמו וענק אמה העבריה לעצמה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0034",
+      "original_start": {
+        "ref": "Kiddushin 16b:17",
+        "text": "גופא אלו מעניקים להם היוצא בשנים וביובל ובמיתת אדון ואמה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 16b:17",
+        "text": "גופא אלו מעניקים להם היוצא בשנים וביובל ובמיתת אדון ואמה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0035",
+      "original_start": {
+        "ref": "Kiddushin 17a:3",
+        "text": "אמר מר יכול אפילו חלה ת\"ל ובשביעית יצא אפילו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 17a:3",
+        "text": "אמר מר יכול אפילו חלה ת\"ל ובשביעית יצא אפילו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0036",
+      "original_start": {
+        "ref": "Kiddushin 17a:5",
+        "text": "תנו רבנן כמה מעניקים לו חמש סלעים מכל מין ומין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 17a:5",
+        "text": "תנו רבנן כמה מעניקים לו חמש סלעים מכל מין ומין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0037",
+      "original_start": {
+        "ref": "Kiddushin 17b:4",
+        "text": "תנו רבנן עבד עברי עובד את הבן ואינו עובד את"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 17b:4",
+        "text": "תנו רבנן עבד עברי עובד את הבן ואינו עובד את",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0038",
+      "original_start": {
+        "ref": "Kiddushin 17b:14",
+        "text": "אמר רבא דבר תורה עובד כוכבים יורש את אביו שנאמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 17b:14",
+        "text": "אמר רבא דבר תורה עובד כוכבים יורש את אביו שנאמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0039",
+      "original_start": {
+        "ref": "Kiddushin 18a:5",
+        "text": "תנו רבנן יש בעברי שאין בעבריה ויש בעבריה שאין בעברי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 18a:5",
+        "text": "תנו רבנן יש בעברי שאין בעבריה ויש בעבריה שאין בעברי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0040",
+      "original_start": {
+        "ref": "Kiddushin 18b:3",
+        "text": "בעי רבה בר אבוה יעוד נישואין עושה או אירוסין עושה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 18b:3",
+        "text": "בעי רבה בר אבוה יעוד נישואין עושה או אירוסין עושה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0041",
+      "original_start": {
+        "ref": "Kiddushin 19a:3",
+        "text": "בעי ריש לקיש מהו שמייעד אדם לבנו קטן בנו אמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 19a:3",
+        "text": "בעי ריש לקיש מהו שמייעד אדם לבנו קטן בנו אמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0042",
+      "original_start": {
+        "ref": "Kiddushin 19b:2",
+        "text": "ת\"ר כיצד מצות יעוד אומר לה בפני שנים הרי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 19b:2",
+        "text": "ת\"ר כיצד מצות יעוד אומר לה בפני שנים הרי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0043",
+      "original_start": {
+        "ref": "Kiddushin 20b:7",
+        "text": "סימן עבד בית חצאי' בית עבד קרובים) בעא מיניה רב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 20b:7",
+        "text": "סימן עבד בית חצאי' בית עבד קרובים) בעא מיניה רב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0044",
+      "original_start": {
+        "ref": "Kiddushin 21b:3",
+        "text": "והנרצע נקנה ברציעה: דכתיב (שמות כא, ו) ורצע אדוניו את"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 21b:3",
+        "text": "והנרצע נקנה ברציעה: דכתיב (שמות כא, ו) ורצע אדוניו את",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0045",
+      "original_start": {
+        "ref": "Kiddushin 21b:13",
+        "text": "איבעיא להו עבד עברי כהן מהו שימסור לו רבו שפחה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 21b:13",
+        "text": "איבעיא להו עבד עברי כהן מהו שימסור לו רבו שפחה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0046",
+      "original_start": {
+        "ref": "Kiddushin 21b:17",
+        "text": "איבעיא להו כהן מהו ביפת תואר חידוש הוא לא שנא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 21b:17",
+        "text": "איבעיא להו כהן מהו ביפת תואר חידוש הוא לא שנא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0047",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 22b:6",
+        "text": "מתני׳ עבד כנעני נקנה בכסף ובשטר ובחזקה וקונה את עצמו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 22b:6",
+        "text": "מתני׳ עבד כנעני נקנה בכסף ובשטר ובחזקה וקונה את עצמו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0048",
+      "original_start": {
+        "ref": "Kiddushin 22b:9",
+        "text": "תנא אף בחליפין ותנא דידן מילתא דליתא במטלטלין קתני מילתא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 22b:9",
+        "text": "תנא אף בחליפין ותנא דידן מילתא דליתא במטלטלין קתני מילתא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0049",
+      "original_start": {
+        "ref": "Kiddushin 22b:15",
+        "text": "תנו רבנן כיצד בחזקה התיר לו מנעלו או הוליך כליו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 22b:15",
+        "text": "תנו רבנן כיצד בחזקה התיר לו מנעלו או הוליך כליו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0050",
+      "original_start": {
+        "ref": "Kiddushin 22b:19",
+        "text": "יהודה הנדואה גר שאין לו יורשין הוה חלש על מר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 22b:19",
+        "text": "יהודה הנדואה גר שאין לו יורשין הוה חלש על מר",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0051",
+      "original_start": {
+        "ref": "Kiddushin 23a:3",
+        "text": "וקונה את עצמו בכסף כו': בכסף ע\"י אחרים אין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 23a:3",
+        "text": "וקונה את עצמו בכסף כו': בכסף ע\"י אחרים אין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0052",
+      "original_start": {
+        "ref": "Kiddushin 23a:11",
+        "text": "וחכמים אומרים בכסף ע\"י עצמו: בכסף ע\"י עצמו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 23a:11",
+        "text": "וחכמים אומרים בכסף ע\"י עצמו: בכסף ע\"י עצמו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0053",
+      "original_start": {
+        "ref": "Kiddushin 23b:1",
+        "text": "לר' שמעון בן אלעזר עבד כנעני מהו שיעשה שליח לקבל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 23b:1",
+        "text": "לר' שמעון בן אלעזר עבד כנעני מהו שיעשה שליח לקבל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0054",
+      "original_start": {
+        "ref": "Kiddushin 23b:6",
+        "text": "ובלבד שיהא הכסף משל אחרים: נימא בהא קמיפלגי דר' מאיר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 23b:6",
+        "text": "ובלבד שיהא הכסף משל אחרים: נימא בהא קמיפלגי דר' מאיר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0055",
+      "original_start": {
+        "ref": "Kiddushin 24a:6",
+        "text": "תנא יוצא בשן ועין וראשי אברים שאינן חוזרים בשלמא שן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 24a:6",
+        "text": "תנא יוצא בשן ועין וראשי אברים שאינן חוזרים בשלמא שן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0056",
+      "original_start": {
+        "ref": "Kiddushin 24b:6",
+        "text": "ת\"ר בכולם עבד יוצא בהם לחירות וצריך גט שחרור"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 24b:6",
+        "text": "ת\"ר בכולם עבד יוצא בהם לחירות וצריך גט שחרור",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0057",
+      "original_start": {
+        "ref": "Kiddushin 24b:9",
+        "text": "ת\"ר הכהו על עינו וסמאה על אזנו וחרשה עבד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 24b:9",
+        "text": "ת\"ר הכהו על עינו וסמאה על אזנו וחרשה עבד",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0058",
+      "original_start": {
+        "ref": "Kiddushin 24b:12",
+        "text": "ת\"ר הכהו על עינו וכהתה על שינו ונדדה אם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 24b:12",
+        "text": "ת\"ר הכהו על עינו וכהתה על שינו ונדדה אם",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0059",
+      "original_start": {
+        "ref": "Kiddushin 25a:2",
+        "text": "סבי דנזוניא לא אתו לפירקיה דרב חסדא אמר ליה לרב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 25a:2",
+        "text": "סבי דנזוניא לא אתו לפירקיה דרב חסדא אמר ליה לרב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0060",
+      "original_start": {
+        "ref": "Kiddushin 25a:12",
+        "text": "אמר עולא הכל מודים בלשון לענין טומאה דגלוי הוא אצל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 25a:12",
+        "text": "אמר עולא הכל מודים בלשון לענין טומאה דגלוי הוא אצל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0061",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 29a:6",
+        "text": "מתני׳ כל מצות הבן על האב אנשים חייבין ונשים פטורות"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 29a:6",
+        "text": "מתני׳ כל מצות הבן על האב אנשים חייבין ונשים פטורות",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0062",
+      "original_start": {
+        "ref": "Kiddushin 29a:11",
+        "text": "דכתיב (בראשית כא, ד) וימל אברהם את יצחק בנו והיכא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 29a:11",
+        "text": "דכתיב (בראשית כא, ד) וימל אברהם את יצחק בנו והיכא",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0063",
+      "original_start": {
+        "ref": "Kiddushin 29a:15",
+        "text": "דכתיב (שמות לד, כ) כל בכור בניך תפדה והיכא דלא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 29a:15",
+        "text": "דכתיב (שמות לד, כ) כל בכור בניך תפדה והיכא דלא",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0064",
+      "original_start": {
+        "ref": "Kiddushin 29a:18",
+        "text": "תנו רבנן הוא לפדות ובנו לפדות הוא קודם לבנו רבי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 29a:18",
+        "text": "תנו רבנן הוא לפדות ובנו לפדות הוא קודם לבנו רבי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0065",
+      "original_start": {
+        "ref": "Kiddushin 29b:8",
+        "text": "דכתיב (דברים יא, יט) ולמדתם אותם את בניכם והיכא דלא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 29b:8",
+        "text": "דכתיב (דברים יא, יט) ולמדתם אותם את בניכם והיכא דלא",
+        "word_index": 3
+      },
+      "word_index": 3
+    },
+    {
+      "boundary_id": "sugya-0066",
+      "original_start": {
+        "ref": "Kiddushin 29b:11",
+        "text": "הוא ללמוד ובנו ללמוד הוא קודם לבנו ר' יהודה אומר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 29b:11",
+        "text": "הוא ללמוד ובנו ללמוד הוא קודם לבנו ר' יהודה אומר",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0067",
+      "original_start": {
+        "ref": "Kiddushin 29b:16",
+        "text": "משתבח ליה רב חסדא לרב הונא בדרב המנונא דאדם גדול"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 29b:16",
+        "text": "משתבח ליה רב חסדא לרב הונא בדרב המנונא דאדם גדול",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0068",
+      "original_start": {
+        "ref": "Kiddushin 30a:3",
+        "text": "עד היכן חייב אדם ללמד את בנו תורה אמר רב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 30a:3",
+        "text": "עד היכן חייב אדם ללמד את בנו תורה אמר רב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0069",
+      "original_start": {
+        "ref": "Kiddushin 30b:9",
+        "text": "קחו נשים והולידו בנים ובנות וקחו לבניכם נשים ואת בנותיכם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 30b:9",
+        "text": "קחו נשים והולידו בנים ובנות וקחו לבניכם נשים ואת בנותיכם",
+        "word_index": 7
+      },
+      "word_index": 7
+    },
+    {
+      "boundary_id": "sugya-0070",
+      "original_start": {
+        "ref": "Kiddushin 30b:15",
+        "text": "כל מצות האב על הבן וכו' מאי כל מצות האב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 30b:15",
+        "text": "כל מצות האב על הבן וכו' מאי כל מצות האב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0071",
+      "original_start": {
+        "ref": "Kiddushin 31a:8",
+        "text": "בעו מיניה מרב עולא עד היכן כיבוד אב ואם אמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 31a:8",
+        "text": "בעו מיניה מרב עולא עד היכן כיבוד אב ואם אמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0072",
+      "original_start": {
+        "ref": "Kiddushin 31a:13",
+        "text": "ובאתה אמו וקרעתו ממנו וטפחה לו על ראשו וירקה לו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 31a:13",
+        "text": "ובאתה אמו וקרעתו ממנו וטפחה לו על ראשו וירקה לו",
+        "word_index": 17
+      },
+      "word_index": 17
+    },
+    {
+      "boundary_id": "sugya-0073",
+      "original_start": {
+        "ref": "Kiddushin 31b:10",
+        "text": "מכבדו בחייו ומכבדו במותו בחייו כיצד הנשמע בדבר אביו למקום"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 31b:10",
+        "text": "מכבדו בחייו ומכבדו במותו בחייו כיצד הנשמע בדבר אביו למקום",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0074",
+      "original_start": {
+        "ref": "Kiddushin 31b:14",
+        "text": "איזהו מורא ואיזהו כיבוד מורא לא עומד במקומו ולא יושב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 31b:14",
+        "text": "איזהו מורא ואיזהו כיבוד מורא לא עומד במקומו ולא יושב",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0075",
+      "original_start": {
+        "ref": "Kiddushin 32a:9",
+        "text": "מתני ליה רב יחזקאל לרמי בריה הנשרפים בנסקלים רבי שמעון"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 32a:9",
+        "text": "מתני ליה רב יחזקאל לרמי בריה הנשרפים בנסקלים רבי שמעון",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0076",
+      "original_start": {
+        "ref": "Kiddushin 32a:14",
+        "text": "אלעזר בן מתיא אומר אבא אומר השקיני מים ומצוה לעשות"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 32a:14",
+        "text": "אלעזר בן מתיא אומר אבא אומר השקיני מים ומצוה לעשות",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0077",
+      "original_start": {
+        "ref": "Kiddushin 32a:15",
+        "text": "א\"ר יצחק בר שילא א\"ר מתנה אמר רב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 32a:15",
+        "text": "א\"ר יצחק בר שילא א\"ר מתנה אמר רב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0078",
+      "original_start": {
+        "ref": "Kiddushin 33b:1",
+        "text": "אין תלמיד חכם רשאי לעמוד מפני רבו אלא שחרית וערבית"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 33b:1",
+        "text": "אין תלמיד חכם רשאי לעמוד מפני רבו אלא שחרית וערבית",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0079",
+      "original_start": {
+        "ref": "Kiddushin 33b:3",
+        "text": "וטוב לא יהיה לרשע ולא יאריך ימים כצל אשר איננו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 33b:3",
+        "text": "וטוב לא יהיה לרשע ולא יאריך ימים כצל אשר איננו",
+        "word_index": 21
+      },
+      "word_index": 21
+    },
+    {
+      "boundary_id": "sugya-0080",
+      "original_start": {
+        "ref": "Kiddushin 33b:17",
+        "text": "כל מצות עשה שהזמן גרמא וכו': ת\"ר איזוהי מצות"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 33b:17",
+        "text": "כל מצות עשה שהזמן גרמא וכו': ת\"ר איזוהי מצות",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0081",
+      "original_start": {
+        "ref": "Kiddushin 34a:6",
+        "text": "מתפילין מה תפילין נשים פטורות אף כל מצות עשה שהזמן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 34a:6",
+        "text": "מתפילין מה תפילין נשים פטורות אף כל מצות עשה שהזמן",
+        "word_index": 8
+      },
+      "word_index": 8
+    },
+    {
+      "boundary_id": "sugya-0082",
+      "original_start": {
+        "ref": "Kiddushin 35a:8",
+        "text": "וכל מצות לא תעשה וכו' מנהני מילי אמר רב יהודה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 35a:8",
+        "text": "וכל מצות לא תעשה וכו' מנהני מילי אמר רב יהודה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0083",
+      "original_start": {
+        "ref": "Kiddushin 35b:2",
+        "text": "חוץ מבל תקיף ובל תשחית כו': בשלמא בל תטמא למתים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 35b:2",
+        "text": "חוץ מבל תקיף ובל תשחית כו': בשלמא בל תטמא למתים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0084",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 36a:15",
+        "text": "מתני׳ הסמיכות והתנופות וההגשות והקמיצות והקטרות והמליקות והקבלות והזאות נוהגים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 36a:15",
+        "text": "מתני׳ הסמיכות והתנופות וההגשות והקמיצות והקטרות והמליקות והקבלות והזאות נוהגים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0085",
+      "original_start": {
+        "ref": "Kiddushin 36b:4",
+        "text": "חוץ ממנחת סוטה ונזירה א\"ל רבי אליעזר לרבי יאשיה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 36b:4",
+        "text": "חוץ ממנחת סוטה ונזירה א\"ל רבי אליעזר לרבי יאשיה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0086",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 37a:3",
+        "text": "אמר רב יהודה ה\"ק כל מצוה שהיא חובת הגוף"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 37a:3",
+        "text": "אמר רב יהודה ה\"ק כל מצוה שהיא חובת הגוף",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0087",
+      "original_start": {
+        "ref": "Kiddushin 37a:7",
+        "text": "חוץ מן הערלה והכלאים איבעיא להו ר\"א לקולא פליג"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 37a:7",
+        "text": "חוץ מן הערלה והכלאים איבעיא להו ר\"א לקולא פליג",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0088",
+      "original_start": {
+        "ref": "Kiddushin 38a:8",
+        "text": "תניא ר\"ש בן יוחי אומר שלש מצות נצטוו ישראל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 38a:8",
+        "text": "תניא ר\"ש בן יוחי אומר שלש מצות נצטוו ישראל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0089",
+      "original_start": {
+        "ref": "Kiddushin 38b:7",
+        "text": "התם החדש אסור מן התורה בכל מקום ערלה הלכה והכלאים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 38b:7",
+        "text": "התם החדש אסור מן התורה בכל מקום ערלה הלכה והכלאים",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0090",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 39b:2",
+        "text": "מתני׳ כל העושה מצוה אחת מטיבין לו ומאריכין לו ימיו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 39b:2",
+        "text": "מתני׳ כל העושה מצוה אחת מטיבין לו ומאריכין לו ימיו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0091",
+      "original_start": {
+        "ref": "Kiddushin 39b:14",
+        "text": "אמר פה שהפיק מרגליות ילחך עפר נפק חטא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 39b:14",
+        "text": "אמר פה שהפיק מרגליות ילחך עפר נפק חטא",
+        "word_index": 11
+      },
+      "word_index": 11
+    },
+    {
+      "boundary_id": "sugya-0092",
+      "original_start": {
+        "ref": "Kiddushin 40a:4",
+        "text": "רמי ליה רבא לרב נחמן תנן אלו דברים שאדם עושה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 40a:4",
+        "text": "רמי ליה רבא לרב נחמן תנן אלו דברים שאדם עושה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0093",
+      "original_start": {
+        "ref": "Kiddushin 40a:10",
+        "text": "יש לה קרן ויש לה פירות שנאמר אמרו צדיק כי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 40a:10",
+        "text": "יש לה קרן ויש לה פירות שנאמר אמרו צדיק כי",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0094",
+      "original_start": {
+        "ref": "Kiddushin 40a:16",
+        "text": "אמר רבי אבהו משום רבי חנינא נוח לו לאדם שיעבור"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 40a:16",
+        "text": "אמר רבי אבהו משום רבי חנינא נוח לו לאדם שיעבור",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0095",
+      "original_start": {
+        "ref": "Kiddushin 40b:1",
+        "text": "יראה אדם עצמו כאילו חציו חייב וחציו זכאי עשה מצוה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 40b:1",
+        "text": "יראה אדם עצמו כאילו חציו חייב וחציו זכאי עשה מצוה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0096",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 40b:5",
+        "text": "מתני׳ כל שישנו במקרא ובמשנה ובדרך ארץ לא במהרה הוא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 40b:5",
+        "text": "מתני׳ כל שישנו במקרא ובמשנה ובדרך ארץ לא במהרה הוא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0097",
+      "original_start": {
+        "ref": "Kiddushin 40b:8",
+        "text": "וכבר היה רבי טרפון וזקנים מסובין בעלית בית נתזה בלוד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 40b:8",
+        "text": "וכבר היה רבי טרפון וזקנים מסובין בעלית בית נתזה בלוד",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0098",
+      "original_start": {
+        "ref": "Kiddushin 40b:13",
+        "text": "כל שאינו לא במקרא ולא במשנה א\"ר יוחנן ופסול"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 40b:13",
+        "text": "כל שאינו לא במקרא ולא במשנה א\"ר יוחנן ופסול",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0099",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 41a:3",
+        "text": "מתני׳ האיש מקדש בו ובשלוחו האשה מתקדשת בה ובשלוחה האיש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 41a:3",
+        "text": "מתני׳ האיש מקדש בו ובשלוחו האשה מתקדשת בה ובשלוחה האיש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0100",
+      "original_start": {
+        "ref": "Kiddushin 41a:3",
+        "text": "האיש מקדש את בתו כשהיא נערה בו ובשלוחו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 41a:3",
+        "text": "האיש מקדש את בתו כשהיא נערה בו ובשלוחו",
+        "word_index": 9
+      },
+      "word_index": 9
+    },
+    {
+      "boundary_id": "sugya-0101",
+      "original_start": {
+        "ref": "Kiddushin 41a:9",
+        "text": "דתניא (דברים כד, א) ושלח מלמד שהוא עושה שליח"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 41a:9",
+        "text": "דתניא (דברים כד, א) ושלח מלמד שהוא עושה שליח",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0102",
+      "original_start": {
+        "ref": "Kiddushin 42a:9",
+        "text": "א\"ר נחמן אמר שמואל יתומים שבאו לחלוק בנכסי אביהם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 42a:9",
+        "text": "א\"ר נחמן אמר שמואל יתומים שבאו לחלוק בנכסי אביהם",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0103",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 46a:5",
+        "text": "מתני׳ האומר לאשה התקדשי לי בתמרה זו התקדשי לי בזו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 46a:5",
+        "text": "מתני׳ האומר לאשה התקדשי לי בתמרה זו התקדשי לי בזו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0104",
+      "original_start": {
+        "ref": "Kiddushin 46b:2",
+        "text": "איתמר המקדש אחותו רב אמר מעות חוזרים ושמואל אמר מעות"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 46b:2",
+        "text": "איתמר המקדש אחותו רב אמר מעות חוזרים ושמואל אמר מעות",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0105",
+      "original_start": {
+        "ref": "Kiddushin 47a:10",
+        "text": "אמר רב המקדש במלוה אינה מקודשת מלוה להוצאה ניתנה נימא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 47a:10",
+        "text": "אמר רב המקדש במלוה אינה מקודשת מלוה להוצאה ניתנה נימא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0106",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 48b:7",
+        "text": "מתני׳ התקדשי לי בכוס זה של יין ונמצא של דבש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 48b:7",
+        "text": "מתני׳ התקדשי לי בכוס זה של יין ונמצא של דבש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0107",
+      "original_start": {
+        "ref": "Kiddushin 48b:9",
+        "text": "אם הטעה לשבח הרי זו מקודשת ולית ליה לר\"ש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 48b:9",
+        "text": "אם הטעה לשבח הרי זו מקודשת ולית ליה לר\"ש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0110",
+      "original_start": {
+        "ref": "Kiddushin 49a:1",
+        "text": "גט פשוט עדיו מתוכו מקושר עדיו מאחוריו פשוט שכתבו עדיו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 49a:1",
+        "text": "גט פשוט עדיו מתוכו מקושר עדיו מאחוריו פשוט שכתבו עדיו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0108",
+      "original_start": {
+        "ref": "Kiddushin 49a:5",
+        "text": "אמר עולא מחלוקת בשבח ממון אבל בשבח יוחסין דברי הכל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 49a:5",
+        "text": "אמר עולא מחלוקת בשבח ממון אבל בשבח יוחסין דברי הכל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0111",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 49a:6",
+        "text": "אמר רב אשי מתניתין נמי דיקא דקתני ע\"מ שאני"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 49a:6",
+        "text": "אמר רב אשי מתניתין נמי דיקא דקתני ע\"מ שאני",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0109",
+      "original_start": {
+        "ref": "Kiddushin 49a:11",
+        "text": "מנת שאני קריינא כיון שקרא שלשה פסוקים בבית הכנסת הרי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 49a:11",
+        "text": "מנת שאני קריינא כיון שקרא שלשה פסוקים בבית הכנסת הרי",
+        "word_index": 3
+      },
+      "word_index": 3
+    },
+    {
+      "boundary_id": "sugya-0112",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 50a:12",
+        "text": "מתני׳ האומר לשלוחו צא וקדש לי אשה פלונית במקום פלוני"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 50a:12",
+        "text": "מתני׳ האומר לשלוחו צא וקדש לי אשה פלונית במקום פלוני",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0113",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 50a:16",
+        "text": "מתני׳ המקדש את האשה על מנת שאין עליה נדרים ונמצאו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 50a:16",
+        "text": "מתני׳ המקדש את האשה על מנת שאין עליה נדרים ונמצאו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0114",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 50b:2",
+        "text": "גמ׳ וצריכא דאי אשמעינן שוה פרוטה איידי דקא נפיק ממונא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 50b:2",
+        "text": "גמ׳ וצריכא דאי אשמעינן שוה פרוטה איידי דקא נפיק ממונא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0115",
+      "original_start": {
+        "ref": "Kiddushin 50b:4",
+        "text": "איתמר רב הונא אמר חוששין לסבלונות וכן אמר רבה חוששין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 50b:4",
+        "text": "איתמר רב הונא אמר חוששין לסבלונות וכן אמר רבה חוששין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0116",
+      "original_start": {
+        "ref": "Kiddushin 50b:9",
+        "text": "בעא מיניה רב אחא בר רב הונא מרבא הוחזק שטר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 50b:9",
+        "text": "בעא מיניה רב אחא בר רב הונא מרבא הוחזק שטר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0117",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 50b:11",
+        "text": "מתני׳ המקדש אשה ובתה או אשה ואחותה כאחת אינן מקודשות"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 50b:11",
+        "text": "מתני׳ המקדש אשה ובתה או אשה ואחותה כאחת אינן מקודשות",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0118",
+      "original_start": {
+        "ref": "Kiddushin 51a:10",
+        "text": "איתמר קידושין שאין מסורין לביאה אביי אמר הוו קידושין רבא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 51a:10",
+        "text": "איתמר קידושין שאין מסורין לביאה אביי אמר הוו קידושין רבא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0119",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 52b:8",
+        "text": "מתני׳ המקדש בחלקו בין קדשי קדשים בין קדשים קלים אינה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 52b:8",
+        "text": "מתני׳ המקדש בחלקו בין קדשי קדשים בין קדשים קלים אינה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0120",
+      "original_start": {
+        "ref": "Kiddushin 52b:13",
+        "text": "תנו רבנן לאחר פטירתו של ר' מאיר אמר להם רבי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 52b:13",
+        "text": "תנו רבנן לאחר פטירתו של ר' מאיר אמר להם רבי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0121",
+      "original_start": {
+        "ref": "Kiddushin 53a:11",
+        "text": "מעשר שני בין בשוגג בין במזיד לא קידש דברי ר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 53a:11",
+        "text": "מעשר שני בין בשוגג בין במזיד לא קידש דברי ר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0122",
+      "original_start": {
+        "ref": "Kiddushin 53b:2",
+        "text": "ובהקדש במזיד קידש בשוגג לא קידש דברי ר\"מ ר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 53b:2",
+        "text": "ובהקדש במזיד קידש בשוגג לא קידש דברי ר\"מ ר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0123",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 56b:3",
+        "text": "מתני׳ המקדש בערלה בכלאי הכרם בשור הנסקל ובעגלה ערופה בצפורי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 56b:3",
+        "text": "מתני׳ המקדש בערלה בכלאי הכרם בשור הנסקל ובעגלה ערופה בצפורי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0124",
+      "original_start": {
+        "ref": "Kiddushin 56b:5",
+        "text": "בכלאי הכרם מנלן אמר חזקיה אמר קרא (דברים כב, ט"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 56b:5",
+        "text": "בכלאי הכרם מנלן אמר חזקיה אמר קרא (דברים כב, ט",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0125",
+      "original_start": {
+        "ref": "Kiddushin 56b:7",
+        "text": "שור הנסקל מנין דתניא ממשמע שנאמר (שמות כא, כח) סקול"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 56b:7",
+        "text": "שור הנסקל מנין דתניא ממשמע שנאמר (שמות כא, כח) סקול",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0126",
+      "original_start": {
+        "ref": "Kiddushin 57a:3",
+        "text": "בעגלה ערופה מנלן אמרי דבי רבי ינאי כפרה כתיב בה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 57a:3",
+        "text": "בעגלה ערופה מנלן אמרי דבי רבי ינאי כפרה כתיב בה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0127",
+      "original_start": {
+        "ref": "Kiddushin 57a:4",
+        "text": "ציפורי מצורע מנלן דתנא דבי רבי ישמעאל נאמר מכשיר ומכפר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 57a:4",
+        "text": "ציפורי מצורע מנלן דתנא דבי רבי ישמעאל נאמר מכשיר ומכפר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0128",
+      "original_start": {
+        "ref": "Kiddushin 57a:6",
+        "text": "איתמר ציפורי מצורע מאימתי אסורים רבי יוחנן אמר משעת שחיטה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 57a:6",
+        "text": "איתמר ציפורי מצורע מאימתי אסורים רבי יוחנן אמר משעת שחיטה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0129",
+      "original_start": {
+        "ref": "Kiddushin 57b:6",
+        "text": "בשער נזיר מנלן דאמר קרא (במדבר ו, ה) קדש יהיה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 57b:6",
+        "text": "בשער נזיר מנלן דאמר קרא (במדבר ו, ה) קדש יהיה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0130",
+      "original_start": {
+        "ref": "Kiddushin 57b:8",
+        "text": "נימא מתניתין דלא כר' שמעון דתניא פטר חמור אסור בהנאה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 57b:8",
+        "text": "נימא מתניתין דלא כר' שמעון דתניא פטר חמור אסור בהנאה",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0131",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 58a:13",
+        "text": "מתני׳ המקדש בתרומות ובמעשרות ובמתנות ובמי חטאת ובאפר חטאת הרי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 58a:13",
+        "text": "מתני׳ המקדש בתרומות ובמעשרות ובמתנות ובמי חטאת ובאפר חטאת הרי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0132",
+      "original_start": {
+        "ref": "Kiddushin 58b:8",
+        "text": "תנן המקדש בתרומות ובמעשרות ובמתנות במי חטאת ובאפר פרה הרי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 58b:8",
+        "text": "תנן המקדש בתרומות ובמעשרות ובמתנות במי חטאת ובאפר פרה הרי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0134",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 60a:12",
+        "text": "מתני׳ האומר לאשה הרי את מקודשת לי על מנת שאתן"
+      },
+      "reason": "Menachmiyot division begins with the second betrothal discussion",
+      "selected_start": {
+        "ref": "Kiddushin 59b:13",
+        "text": "מקודשת לשני אמר רב מקודשת לשני לעולם ושמואל אמר מקודשת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0133",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 59b:20",
+        "text": "אמר אביי ולטעמיה דרב בא אחד ואמר לה הרי את"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 59b:20",
+        "text": "אמר אביי ולטעמיה דרב בא אחד ואמר לה הרי את",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0135",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 60a:12",
+        "text": "מתני׳ האומר לאשה הרי את מקודשת לי על מנת שאתן"
+      },
+      "reason": "Following division begins with the conditional-betrothal Mishnah",
+      "selected_start": {
+        "ref": "Kiddushin 60a:12",
+        "text": "מתני׳ האומר לאשה הרי את מקודשת לי על מנת שאתן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0136",
+      "original_start": {
+        "ref": "Kiddushin 60b:8",
+        "text": "רב הונא אמר רבי כל האומר על מנת כאומר מעכשיו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 60b:8",
+        "text": "רב הונא אמר רבי כל האומר על מנת כאומר מעכשיו",
+        "word_index": 23
+      },
+      "word_index": 23
+    },
+    {
+      "boundary_id": "sugya-0137",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 60b:17",
+        "text": "מתני׳ על מנת שיש לי בית כור עפר הרי זו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 60b:17",
+        "text": "מתני׳ על מנת שיש לי בית כור עפר הרי זו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0138",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 61a:9",
+        "text": "מתני׳ ר' מאיר אומר כל תנאי שאינו כתנאי בני גד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 61a:9",
+        "text": "מתני׳ ר' מאיר אומר כל תנאי שאינו כתנאי בני גד",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0139",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 62a:8",
+        "text": "מתני׳ המקדש את האשה ואמר כסבור הייתי שהיא כהנת והרי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 62a:8",
+        "text": "מתני׳ המקדש את האשה ואמר כסבור הייתי שהיא כהנת והרי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0140",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 63a:2",
+        "text": "רבי מאיר דתניא האומר לאשה הרי את מקודשת לי לאחר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 63a:2",
+        "text": "רבי מאיר דתניא האומר לאשה הרי את מקודשת לי לאחר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0141",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 63b:8",
+        "text": "תניא כוותיה דרב אסי קידשתי את בתי ואיני יודע למי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 63b:8",
+        "text": "תניא כוותיה דרב אסי קידשתי את בתי ואיני יודע למי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0142",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 64a:2",
+        "text": "מתני׳ קדשתי את בתי קדשתיה וגרשתיה כשהיא קטנה והרי היא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 64a:2",
+        "text": "מתני׳ קדשתי את בתי קדשתיה וגרשתיה כשהיא קטנה והרי היא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0143",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 64a:13",
+        "text": "מתני׳ מי שאמר בשעת מיתתו יש לי בנים נאמן יש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 64a:13",
+        "text": "מתני׳ מי שאמר בשעת מיתתו יש לי בנים נאמן יש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0145",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 64b:3",
+        "text": "מתני׳ המקדש את בתו סתם אין הבוגרות בכלל מי שיש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 64b:3",
+        "text": "מתני׳ המקדש את בתו סתם אין הבוגרות בכלל מי שיש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0144",
+      "original_start": {
+        "ref": "Kiddushin 64b:5",
+        "text": "הא קטנות בכלל שמעת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 64b:5",
+        "text": "הא קטנות בכלל שמעת",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0146",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 65a:7",
+        "text": "מתני׳ האומר לאשה קדשתיך והיא אומרת לא קדשתני הוא אסור"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 65a:7",
+        "text": "מתני׳ האומר לאשה קדשתיך והיא אומרת לא קדשתני הוא אסור",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0147",
+      "original_start": {
+        "ref": "Kiddushin 65a:14",
+        "text": "איתמר רב אמר כופין ושמואל אמר מבקשין אהייא אילימא ארישא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 65a:14",
+        "text": "איתמר רב אמר כופין ושמואל אמר מבקשין אהייא אילימא ארישא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0148",
+      "original_start": {
+        "ref": "Kiddushin 65a:18",
+        "text": "אמר רב יהודה המקדש בעד אחד אין חוששין לקידושיו בעו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 65a:18",
+        "text": "אמר רב יהודה המקדש בעד אחד אין חוששין לקידושיו בעו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0149",
+      "original_start": {
+        "ref": "Kiddushin 65b:11",
+        "text": "אמר אביי אמר לו עד אחד אכלת חלב והלה שותק"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 65b:11",
+        "text": "אמר אביי אמר לו עד אחד אכלת חלב והלה שותק",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0150",
+      "original_start": {
+        "ref": "Kiddushin 66a:5",
+        "text": "איבעיא להו אשתו זינתה בעד אחד ושותק מהו אמר אביי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 66a:5",
+        "text": "איבעיא להו אשתו זינתה בעד אחד ושותק מהו אמר אביי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0151",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 66b:14",
+        "text": "מתני׳ כל מקום שיש קידושין ואין עבירה הולד הולך אחר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 66b:14",
+        "text": "מתני׳ כל מקום שיש קידושין ואין עבירה הולד הולך אחר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0152",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 68a:13",
+        "text": "וכל מי שאין לה עליו וכו' שפחה כנענית מנלן אמר"
+      },
+      "reason": "Menachmiyot division on invalid betrothal begins here",
+      "selected_start": {
+        "ref": "Kiddushin 67b:8",
+        "text": "כל שאין לה עליו קידושין מנא הני מילי דאמר רבי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0153",
+      "original_start": {
+        "ref": "Kiddushin 68a:13",
+        "text": "וכל מי שאין לה עליו וכו' שפחה כנענית מנלן אמר"
+      },
+      "reason": "Following division begins with the Canaanite maidservant discussion",
+      "selected_start": {
+        "ref": "Kiddushin 68a:13",
+        "text": "וכל מי שאין לה עליו וכו' שפחה כנענית מנלן אמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0154",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 69a:3",
+        "text": "מתני׳ ר' טרפון אומר יכולין ממזרין ליטהר כיצד ממזר שנשא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 69a:3",
+        "text": "מתני׳ ר' טרפון אומר יכולין ממזרין ליטהר כיצד ממזר שנשא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0155",
+      "original_start": {
+        "ref": "Kiddushin 69a:3",
+        "text": "רבי אליעזר אומר הרי זה עבד ממזר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 69a:3",
+        "text": "רבי אליעזר אומר הרי זה עבד ממזר",
+        "word_index": 18
+      },
+      "word_index": 18
+    },
+    {
+      "boundary_id": "sugya-0156",
+      "original_start": {
+        "ref": "Kiddushin 69a:12",
+        "text": "עשרה יוחסים עלו מבבל כהני לויי ישראלי חללי גירי וחרורי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 69a:12",
+        "text": "עשרה יוחסים עלו מבבל כהני לויי ישראלי חללי גירי וחרורי",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0157",
+      "original_start": {
+        "ref": "Kiddushin 69b:8",
+        "text": "כהני לויי וישראלי מנלן דסליקו דכתיב (עזרא ב, ע) וישבו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 69b:8",
+        "text": "כהני לויי וישראלי מנלן דסליקו דכתיב (עזרא ב, ע) וישבו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0158",
+      "original_start": {
+        "ref": "Kiddushin 69b:9",
+        "text": "חללי גירי וחרורי חללי מנלן דתניא ר' יוסי אומר גדולה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 69b:9",
+        "text": "חללי גירי וחרורי חללי מנלן דתניא ר' יוסי אומר גדולה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0159",
+      "original_start": {
+        "ref": "Kiddushin 70a:2",
+        "text": "גירי וחרורי מנלן אמר רב חסדא דאמר קרא (עזרא ו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 70a:2",
+        "text": "גירי וחרורי מנלן אמר רב חסדא דאמר קרא (עזרא ו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0160",
+      "original_start": {
+        "ref": "Kiddushin 70a:3",
+        "text": "וישמע סנבלט החרוני וטוביה העבד העמוני וכתיב (נחמיה ו, יח"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 70a:3",
+        "text": "וישמע סנבלט החרוני וטוביה העבד העמוני וכתיב (נחמיה ו, יח",
+        "word_index": 6
+      },
+      "word_index": 6
+    },
+    {
+      "boundary_id": "sugya-0161",
+      "original_start": {
+        "ref": "Kiddushin 70a:7",
+        "text": "רבה בר בר חנה כל הנושא אשה שאינה הוגנת לו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 70a:7",
+        "text": "רבה בר בר חנה כל הנושא אשה שאינה הוגנת לו",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0162",
+      "original_start": {
+        "ref": "Kiddushin 70a:12",
+        "text": "ההוא גברא דמנהרדעא דעל לבי מטבחיא בפומבדיתא אמר להו הבו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 70a:12",
+        "text": "ההוא גברא דמנהרדעא דעל לבי מטבחיא בפומבדיתא אמר להו הבו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0163",
+      "original_start": {
+        "ref": "Kiddushin 70b:16",
+        "text": "אמר רבי חמא בר חנינא כשהקדוש ברוך הוא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 70b:16",
+        "text": "אמר רבי חמא בר חנינא כשהקדוש ברוך הוא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0164",
+      "original_start": {
+        "ref": "Kiddushin 72b:10",
+        "text": "אמר רב יהודה אמר שמואל זו דברי ר\"מ אבל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 72b:10",
+        "text": "אמר רב יהודה אמר שמואל זו דברי ר\"מ אבל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0165",
+      "original_start": {
+        "ref": "Kiddushin 72b:12",
+        "text": "ממזירי ונתיני טהורים לעתיד לבא דברי ר' יוסי ר' מאיר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 72b:12",
+        "text": "ממזירי ונתיני טהורים לעתיד לבא דברי ר' יוסי ר' מאיר",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0166",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 73a:8",
+        "text": "אלו הן שתוקי כל שמכיר אמר רבא דבר תורה שתוקי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 73a:8",
+        "text": "אלו הן שתוקי כל שמכיר אמר רבא דבר תורה שתוקי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0167",
+      "original_start": {
+        "ref": "Kiddushin 73a:18",
+        "text": "אמר רבא בר רב הונא מצאו מהול"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 73a:18",
+        "text": "אמר רבא בר רב הונא מצאו מהול",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0168",
+      "original_start": {
+        "ref": "Kiddushin 73b:8",
+        "text": "אמר רב חסדא שלשה נאמנים לאלתר אלו הן אסופי חיה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 73b:8",
+        "text": "אמר רב חסדא שלשה נאמנים לאלתר אלו הן אסופי חיה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0169",
+      "original_start": {
+        "ref": "Kiddushin 74a:6",
+        "text": "אבא שאול היה קורא לשתוקי בדוקי מאי בדוקי אילימא שבודקין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 74a:6",
+        "text": "אבא שאול היה קורא לשתוקי בדוקי מאי בדוקי אילימא שבודקין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0170",
+      "original_start": {
+        "ref": "Kiddushin 74a:12",
+        "text": "מאי כל האסורין לבא בקהל אילימא ממזירי ונתיני שתוקי ואסופי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 74a:12",
+        "text": "מאי כל האסורין לבא בקהל אילימא ממזירי ונתיני שתוקי ואסופי",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0171",
+      "original_start": {
+        "ref": "Kiddushin 74b:14",
+        "text": "בן תשע שנים ויום אחד גר עמוני ומואבי מצרי ואדומי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 74b:14",
+        "text": "בן תשע שנים ויום אחד גר עמוני ומואבי מצרי ואדומי",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0172",
+      "original_start": {
+        "ref": "Kiddushin 75a:10",
+        "text": "ודאן בודאן מותר אמר רב יהודה אמר רב הלכה כרבי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 75a:10",
+        "text": "ודאן בודאן מותר אמר רב יהודה אמר רב הלכה כרבי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0173",
+      "original_start": {
+        "ref": "Kiddushin 75a:19",
+        "text": "תניא וכן רבי אלעזר אומר כותי לא ישא כותית מאי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 75a:19",
+        "text": "תניא וכן רבי אלעזר אומר כותי לא ישא כותית מאי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0174",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 76a:8",
+        "text": "אין בודקין לא מן המזבח ולמעלה ולא מן הדוכן ולמעלה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 76a:8",
+        "text": "אין בודקין לא מן המזבח ולמעלה ולא מן הדוכן ולמעלה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0175",
+      "original_start": {
+        "ref": "Kiddushin 76a:12",
+        "text": "רב אדא בר אהבה תני ד' אמהות שהם שתים עשרה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 76a:12",
+        "text": "רב אדא בר אהבה תני ד' אמהות שהם שתים עשרה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0176",
+      "original_start": {
+        "ref": "Kiddushin 76b:3",
+        "text": "אמר רב יהודה אמר רב זו דברי ר' מאיר אבל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 76b:3",
+        "text": "אמר רב יהודה אמר רב זו דברי ר' מאיר אבל",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0177",
+      "original_start": {
+        "ref": "Kiddushin 76b:4",
+        "text": "אין בודקין מן המזבח ולמעלה מאי טעמא אי לאו דבדקוה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 76b:4",
+        "text": "אין בודקין מן המזבח ולמעלה מאי טעמא אי לאו דבדקוה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0178",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 77a:2",
+        "text": "רבי אליעזר בן יעקב אומר ישראל שנשא גיורת בתו כשירה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 77a:2",
+        "text": "רבי אליעזר בן יעקב אומר ישראל שנשא גיורת בתו כשירה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0179",
+      "original_start": {
+        "ref": "Kiddushin 77a:13",
+        "text": "כל שנולדה מן הפסולים מאי פסולים אילימא פסולים לו הרי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 77a:13",
+        "text": "כל שנולדה מן הפסולים מאי פסולים אילימא פסולים לו הרי",
+        "word_index": 5
+      },
+      "word_index": 5
+    },
+    {
+      "boundary_id": "sugya-0180",
+      "original_start": {
+        "ref": "Kiddushin 78a:10",
+        "text": "רבי יהודה אומר בת גר זכר כבת חלל תניא רבי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 78a:10",
+        "text": "רבי יהודה אומר בת גר זכר כבת חלל תניא רבי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0181",
+      "original_start": {
+        "ref": "Kiddushin 78a:19",
+        "text": "ר' אליעזר בן יעקב אומר גר תניא רבי שמעון בן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 78a:19",
+        "text": "ר' אליעזר בן יעקב אומר גר תניא רבי שמעון בן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0183",
+      "original_start": {
+        "ref": "Kiddushin 78b:7",
+        "text": "רבי יהודה אומר נאמנים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 78b:7",
+        "text": "רבי יהודה אומר נאמנים",
+        "word_index": 17
+      },
+      "word_index": 17
+    },
+    {
+      "boundary_id": "sugya-0182",
+      "original_start": {
+        "ref": "Kiddushin 78b:8",
+        "text": "מאי ואפילו שניהם לא מיבעיא קאמר לא מיבעיא איהו דלא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 78b:8",
+        "text": "מאי ואפילו שניהם לא מיבעיא קאמר לא מיבעיא איהו דלא",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0184",
+      "original_start": {
+        "ref": "Kiddushin 79a:3",
+        "text": "דאי אשמעינן גבי דידיה משום דגברא קים ליה ביוחסין אבל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 79a:3",
+        "text": "דאי אשמעינן גבי דידיה משום דגברא קים ליה ביוחסין אבל",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0185",
+      "original_start": {
+        "ref": "Kiddushin 79a:5",
+        "text": "איתמר קידשה אביה בדרך וקידשה עצמה בעיר והרי היא בוגרת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 79a:5",
+        "text": "איתמר קידשה אביה בדרך וקידשה עצמה בעיר והרי היא בוגרת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0186",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Kiddushin 79b:11",
+        "text": "אשה נשאתי במדינת הים הרי היא זו ואלו בניה מביא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 79b:11",
+        "text": "אשה נשאתי במדינת הים הרי היא זו ואלו בניה מביא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0188",
+      "original_start": {
+        "ref": "Kiddushin 80b:4",
+        "text": "אבל אשה אחת מתייחדת עם שני אנשים רבי שמעון אומר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 80b:4",
+        "text": "אבל אשה אחת מתייחדת עם שני אנשים רבי שמעון אומר",
+        "word_index": 7
+      },
+      "word_index": 7
+    },
+    {
+      "boundary_id": "sugya-0187",
+      "original_start": {
+        "ref": "Kiddushin 80b:5",
+        "text": "תנא דבי אליהו הואיל ונשים דעתן קלות עליהן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 80b:5",
+        "text": "תנא דבי אליהו הואיל ונשים דעתן קלות עליהן",
+        "word_index": 3
+      },
+      "word_index": 3
+    },
+    {
+      "boundary_id": "sugya-0189",
+      "original_start": {
+        "ref": "Kiddushin 81a:11",
+        "text": "הנך שבוייתא דאתאי לנהרדעא אסקינהו לבי רב עמרם חסידא אשקולו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 81a:11",
+        "text": "הנך שבוייתא דאתאי לנהרדעא אסקינהו לבי רב עמרם חסידא אשקולו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0190",
+      "original_start": {
+        "ref": "Kiddushin 81a:13",
+        "text": "רבי מאיר הוה מתלוצץ בעוברי עבירה יומא חד אידמי ליה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 81a:13",
+        "text": "רבי מאיר הוה מתלוצץ בעוברי עבירה יומא חד אידמי ליה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0191",
+      "original_start": {
+        "ref": "Kiddushin 81a:14",
+        "text": "ר' עקיבא הוה מתלוצץ בעוברי עבירה יומא חד אידמי ליה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 81a:14",
+        "text": "ר' עקיבא הוה מתלוצץ בעוברי עבירה יומא חד אידמי ליה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0192",
+      "original_start": {
+        "ref": "Kiddushin 81a:15",
+        "text": "פלימו הוה רגיל למימר כל יומא גירא בעיניה דשטן יומא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 81a:15",
+        "text": "פלימו הוה רגיל למימר כל יומא גירא בעיניה דשטן יומא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0193",
+      "original_start": {
+        "ref": "Kiddushin 81b:8",
+        "text": "מתייחד אדם עם אמו אמר רב יהודה אמר רב אסי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 81b:8",
+        "text": "מתייחד אדם עם אמו אמר רב יהודה אמר רב אסי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0194",
+      "original_start": {
+        "ref": "Kiddushin 81b:13",
+        "text": "הגדילו זה ישן בכסותו וכו' וכמה אמר רב אדא בר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 81b:13",
+        "text": "הגדילו זה ישן בכסותו וכו' וכמה אמר רב אדא בר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0195",
+      "original_start": {
+        "ref": "Kiddushin 82a:3",
+        "text": "מאי טעמא אילימא משום ינוקי והתניא אמרו לו לר' יהודה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 82a:3",
+        "text": "מאי טעמא אילימא משום ינוקי והתניא אמרו לו לר' יהודה",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0196",
+      "original_start": {
+        "ref": "Kiddushin 82a:4",
+        "text": "ר' אלעזר אומר אף מי שאין כו' איבעיא להו מי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 82a:4",
+        "text": "ר' אלעזר אומר אף מי שאין כו' איבעיא להו מי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0197",
+      "original_start": {
+        "ref": "Kiddushin 82a:5",
+        "text": "ר' יהודה אומר לא ירעה כו' תניא אמרו לו לרבי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 82a:5",
+        "text": "ר' יהודה אומר לא ירעה כו' תניא אמרו לו לרבי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0198",
+      "original_start": {
+        "ref": "Kiddushin 82a:11",
+        "text": "תנו רבנן כל שעסקיו עם הנשים סורו רע כגון הצורפים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 82a:11",
+        "text": "תנו רבנן כל שעסקיו עם הנשים סורו רע כגון הצורפים",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0199",
+      "original_start": {
+        "ref": "Kiddushin 82a:13",
+        "text": "דרש בר קפרא לעולם ילמד אדם את בנו אומנות נקיה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 82a:13",
+        "text": "דרש בר קפרא לעולם ילמד אדם את בנו אומנות נקיה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0200",
+      "original_start": {
+        "ref": "Kiddushin 82b:4",
+        "text": "ר\"ש בן אלעזר אומר אם ראית מימיך תניא ר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 82b:4",
+        "text": "ר\"ש בן אלעזר אומר אם ראית מימיך תניא ר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0201",
+      "original_start": {
+        "ref": "Kiddushin 82b:5",
+        "text": "רבי נהוראי אומר מניח אני כל אומנות וכו' תניא רבי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Kiddushin 82b:5",
+        "text": "רבי נהוראי אומר מניח אני כל אומנות וכו' תניא רבי",
+        "word_index": 0
+      },
+      "word_index": 0
+    }
+  ],
+  "input_count": 201,
+  "reordered": true,
+  "reviewed": 201,
+  "schema_version": 1,
+  "unresolved": 0,
+  "work": "Kiddushin"
+}

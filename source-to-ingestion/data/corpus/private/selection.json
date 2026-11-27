@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "works": [
+    {
+      "corpus": "bavli",
+      "title": "Kiddushin",
+      "version_title": "Wikisource Talmud Bavli",
+      "json_url": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Nashim/Kiddushin/Hebrew/Wikisource%20Talmud%20Bavli.json",
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Kiddushin.json",
+            "boundary_map": "boundaries/kiddushin-reviewed.json",
+      "license_review": {"status": "approved", "note": "CC-BY-SA base text; personal-study corpus."}
+    },
+    {
+      "corpus": "bavli",
+      "title": "Yevamot",
+      "version_title": "Wikisource Talmud Bavli",
+      "json_url": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Nashim/Yevamot/Hebrew/Wikisource%20Talmud%20Bavli.json",
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Yevamot.json",
+            "boundary_map": "boundaries/yevamot-reviewed.json",
+      "license_review": {"status": "approved", "note": "CC-BY-SA base text; personal-study corpus."}
+    },
+    {
+      "corpus": "mishnah",
+      "title": "Mishnah Kiddushin",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "json_url": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Seder%20Nashim/Mishnah%20Kiddushin/Hebrew/Mishnah%20based%20on%20the%20Kaufmann%20manuscript%2C%20edited%20by%20Dan%20Be%27eri.json",
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Kiddushin.json",
+      "license_review": {"status": "approved", "note": "Embedded PD license; personal-study corpus."}
+    },
+    {
+      "corpus": "mishnah",
+      "title": "Mishnah Yevamot",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "json_url": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Seder%20Nashim/Mishnah%20Yevamot/Hebrew/Mishnah%20based%20on%20the%20Kaufmann%20manuscript%2C%20edited%20by%20Dan%20Be%27eri.json",
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Mishnah_Yevamot.json",
+      "license_review": {"status": "approved", "note": "Embedded PD license; personal-study corpus."}
+    },
+    {
+      "corpus": "tosefta",
+      "title": "Tosefta Kiddushin",
+      "version_title": "Tosefta Kidushin - Machon Mamre",
+      "json_url": "https://storage.googleapis.com/sefaria-export/json/Tosefta/Vilna%20Edition/Seder%20Nashim/Tosefta%20Kiddushin/Hebrew/Tosefta%20Kidushin%20-%20Machon%20Mamre.json",
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Kiddushin.json",
+      "license_review": {"status": "approved", "note": "Approved by corpus owner for personal study only; do not redistribute."}
+    },
+    {
+      "corpus": "tosefta",
+      "title": "Tosefta Yevamot",
+      "version_title": "Tosefta Yevamot -- Machon Mamre",
+      "json_url": "https://storage.googleapis.com/sefaria-export/json/Tosefta/Vilna%20Edition/Seder%20Nashim/Tosefta%20Yevamot/Hebrew/Tosefta%20Yevamot%20--%20Machon%20Mamre.json",
+      "schema_url": "https://storage.googleapis.com/sefaria-export/schemas/Tosefta_Yevamot.json",
+      "license_review": {"status": "approved", "note": "Approved by corpus owner for personal study only; do not redistribute."}
+    }
+  ]
+}

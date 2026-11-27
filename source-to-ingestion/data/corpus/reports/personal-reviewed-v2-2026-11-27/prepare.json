@@ -1,0 +1,117 @@
+{
+  "complete": true,
+  "created_at": "2026-11-27T18:45:42+00:00",
+  "schema_version": 1,
+  "snapshot": "personal-reviewed-v2-2026-11-27",
+  "transformation_version": "1",
+  "works": [
+    {
+      "blocking_issue_count": 0,
+      "corpus": "bavli",
+      "issues": [
+        {
+          "code": "empty_position",
+          "indexes": [
+            0
+          ],
+          "source_ref": "Kiddushin index-1"
+        },
+        {
+          "code": "empty_position",
+          "indexes": [
+            1
+          ],
+          "source_ref": "Kiddushin index-2"
+        }
+      ],
+      "license": "CC-BY-SA",
+      "license_resolved": true,
+      "output": "bavli-kiddushin-wikisource-talmud-bavli-da4c368723.jsonl",
+      "output_sha256": "be67a0ffad6fb9f082bf03c11b61cfc2940d8b6ec142f03f87cb881cf10e79eb",
+      "provenance_id": "bavli-kiddushin-wikisource-talmud-bavli-da4c368723",
+      "record_count": 201,
+      "title": "Kiddushin",
+      "version_title": "Wikisource Talmud Bavli"
+    },
+    {
+      "blocking_issue_count": 0,
+      "corpus": "bavli",
+      "issues": [
+        {
+          "code": "empty_position",
+          "indexes": [
+            0
+          ],
+          "source_ref": "Yevamot index-1"
+        },
+        {
+          "code": "empty_position",
+          "indexes": [
+            1
+          ],
+          "source_ref": "Yevamot index-2"
+        }
+      ],
+      "license": "CC-BY-SA",
+      "license_resolved": true,
+      "output": "bavli-yevamot-wikisource-talmud-bavli-cb4313d14d.jsonl",
+      "output_sha256": "fbf476cc8a85c2d9eb95ccd2709261eb70a918d67fd0d48e6b5e74faac13abc1",
+      "provenance_id": "bavli-yevamot-wikisource-talmud-bavli-cb4313d14d",
+      "record_count": 380,
+      "title": "Yevamot",
+      "version_title": "Wikisource Talmud Bavli"
+    },
+    {
+      "blocking_issue_count": 0,
+      "corpus": "mishnah",
+      "issues": [],
+      "license": "PD",
+      "license_resolved": true,
+      "output": "mishnah-mishnah-kiddushin-mishnah-based-on-the-kau-b8ec353716.jsonl",
+      "output_sha256": "02cac5b58219917b656a60e1ffc2a5abf1da61bc6a7cfe52f3c02f8143dd2bba",
+      "provenance_id": "mishnah-mishnah-kiddushin-mishnah-based-on-the-kau-b8ec353716",
+      "record_count": 47,
+      "title": "Mishnah Kiddushin",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"
+    },
+    {
+      "blocking_issue_count": 0,
+      "corpus": "mishnah",
+      "issues": [],
+      "license": "PD",
+      "license_resolved": true,
+      "output": "mishnah-mishnah-yevamot-mishnah-based-on-the-kaufm-b97ad39a08.jsonl",
+      "output_sha256": "ac00931381ac6fdcd70017255c72b457e54ed1d6b06b4424ed435d5477a7151c",
+      "provenance_id": "mishnah-mishnah-yevamot-mishnah-based-on-the-kaufm-b97ad39a08",
+      "record_count": 128,
+      "title": "Mishnah Yevamot",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"
+    },
+    {
+      "blocking_issue_count": 0,
+      "corpus": "tosefta",
+      "issues": [],
+      "license": "Public Domain",
+      "license_resolved": true,
+      "output": "tosefta-tosefta-kiddushin-tosefta-kidushin---macho-6c23953c39.jsonl",
+      "output_sha256": "c7d277b29b5601adc0cb3528c8cba0c4ef43a8d33057f67d62ae876422a1c035",
+      "provenance_id": "tosefta-tosefta-kiddushin-tosefta-kidushin---macho-6c23953c39",
+      "record_count": 58,
+      "title": "Tosefta Kiddushin",
+      "version_title": "Tosefta Kidushin - Machon Mamre"
+    },
+    {
+      "blocking_issue_count": 0,
+      "corpus": "tosefta",
+      "issues": [],
+      "license": "Public Domain",
+      "license_resolved": true,
+      "output": "tosefta-tosefta-yevamot-tosefta-yevamot----machon--e451c51e12.jsonl",
+      "output_sha256": "cd77bd6a3fd309dc37dbd6b31f689d81421574656b9b78d7e8464f5dc89afcee",
+      "provenance_id": "tosefta-tosefta-yevamot-tosefta-yevamot----machon--e451c51e12",
+      "record_count": 103,
+      "title": "Tosefta Yevamot",
+      "version_title": "Tosefta Yevamot -- Machon Mamre"
+    }
+  ]
+}

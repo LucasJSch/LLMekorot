@@ -1,0 +1,2286 @@
+{
+  "schema_version": 1,
+  "work": "Yevamot",
+  "decisions": [
+    {
+      "boundary_id": "sugya-0001",
+      "ref": "Yevamot 2a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0002",
+      "ref": "Yevamot 3a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0003",
+      "ref": "Yevamot 3a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0004",
+      "ref": "Yevamot 3a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0005",
+      "ref": "Yevamot 4b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0006",
+      "ref": "Yevamot 9a:19",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0007",
+      "ref": "Yevamot 10b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0008",
+      "ref": "Yevamot 11a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0009",
+      "ref": "Yevamot 11b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0010",
+      "ref": "Yevamot 12a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0011",
+      "ref": "Yevamot 12a:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0012",
+      "ref": "Yevamot 12b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0013",
+      "ref": "Yevamot 13a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0014",
+      "ref": "Yevamot 13a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0015",
+      "ref": "Yevamot 13a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0016",
+      "ref": "Yevamot 13b:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0017",
+      "ref": "Yevamot 13b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0018",
+      "ref": "Yevamot 13b:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0019",
+      "ref": "Yevamot 14b:4",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0020",
+      "ref": "Yevamot 16a:7",
+      "word_index": 8,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0021",
+      "ref": "Yevamot 16a:3",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0022",
+      "ref": "Yevamot 17a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0023",
+      "ref": "Yevamot 17b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0024",
+      "ref": "Yevamot 17b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0025",
+      "ref": "Yevamot 18b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0026",
+      "ref": "Yevamot 19b:5",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0027",
+      "ref": "Yevamot 20a:6",
+      "word_index": 0,
+      "reason": "Menachmiyot division includes the opening Mishnah"
+    },
+    {
+      "boundary_id": "sugya-0028",
+      "ref": "Yevamot 20a:11",
+      "word_index": 3,
+      "reason": "Question begins after the repeated Mishnah phrase"
+    },
+    {
+      "boundary_id": "sugya-0029",
+      "ref": "Yevamot 20a:12",
+      "word_index": 0,
+      "reason": "Following prohibition-classification division"
+    },
+    {
+      "boundary_id": "sugya-0030",
+      "ref": "Yevamot 20a:13",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0031",
+      "ref": "Yevamot 20b:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0032",
+      "ref": "Yevamot 21a:4",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0033",
+      "ref": "Yevamot 21a:14",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0034",
+      "ref": "Yevamot 21a:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0035",
+      "ref": "Yevamot 21b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0036",
+      "ref": "Yevamot 21b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0037",
+      "ref": "Yevamot 22a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0038",
+      "ref": "Yevamot 22a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0039",
+      "ref": "Yevamot 22a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0040",
+      "ref": "Yevamot 22b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0041",
+      "ref": "Yevamot 22b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0042",
+      "ref": "Yevamot 22b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0043",
+      "ref": "Yevamot 22b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0044",
+      "ref": "Yevamot 22b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0045",
+      "ref": "Yevamot 23b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0046",
+      "ref": "Yevamot 23b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0047",
+      "ref": "Yevamot 24a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0048",
+      "ref": "Yevamot 24a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0049",
+      "ref": "Yevamot 24b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0050",
+      "ref": "Yevamot 24b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0051",
+      "ref": "Yevamot 25a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0052",
+      "ref": "Yevamot 25a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0053",
+      "ref": "Yevamot 25a:8",
+      "word_index": 14,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0054",
+      "ref": "Yevamot 25b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0055",
+      "ref": "Yevamot 25b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0056",
+      "ref": "Yevamot 25b:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0057",
+      "ref": "Yevamot 25b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0058",
+      "ref": "Yevamot 26a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0059",
+      "ref": "Yevamot 26a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0060",
+      "ref": "Yevamot 26a:3",
+      "word_index": 9,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0061",
+      "ref": "Yevamot 26a:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0062",
+      "ref": "Yevamot 26b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0063",
+      "ref": "Yevamot 27a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0064",
+      "ref": "Yevamot 27b:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0065",
+      "ref": "Yevamot 27b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0066",
+      "ref": "Yevamot 28a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0067",
+      "ref": "Yevamot 28a:8",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0068",
+      "ref": "Yevamot 28a:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0069",
+      "ref": "Yevamot 28b:4",
+      "word_index": 4,
+      "reason": "First occurrence of the repeated question"
+    },
+    {
+      "boundary_id": "sugya-0070",
+      "ref": "Yevamot 28b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0071",
+      "ref": "Yevamot 28b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0072",
+      "ref": "Yevamot 28b:21",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0073",
+      "ref": "Yevamot 28b:24",
+      "word_index": 4,
+      "reason": "Second occurrence of the repeated question"
+    },
+    {
+      "boundary_id": "sugya-0074",
+      "ref": "Yevamot 28b:26",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0075",
+      "ref": "Yevamot 29a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0076",
+      "ref": "Yevamot 29a:8",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0077",
+      "ref": "Yevamot 29b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0078",
+      "ref": "Yevamot 30a:1",
+      "word_index": 0,
+      "reason": "First three-brothers Mishnah division"
+    },
+    {
+      "boundary_id": "sugya-0079",
+      "ref": "Yevamot 30a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0080",
+      "ref": "Yevamot 30a:7",
+      "word_index": 0,
+      "reason": "Second three-brothers Mishnah division"
+    },
+    {
+      "boundary_id": "sugya-0081",
+      "ref": "Yevamot 30a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0082",
+      "ref": "Yevamot 30b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0083",
+      "ref": "Yevamot 31b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0084",
+      "ref": "Yevamot 32a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0085",
+      "ref": "Yevamot 32a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0086",
+      "ref": "Yevamot 32a:8",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0087",
+      "ref": "Yevamot 32b:6",
+      "word_index": 3,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0088",
+      "ref": "Yevamot 33a:5",
+      "word_index": 7,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0089",
+      "ref": "Yevamot 33b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0090",
+      "ref": "Yevamot 34a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0091",
+      "ref": "Yevamot 34a:12",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0092",
+      "ref": "Yevamot 34b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0093",
+      "ref": "Yevamot 35a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0094",
+      "ref": "Yevamot 35b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0095",
+      "ref": "Yevamot 36b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0096",
+      "ref": "Yevamot 37a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0097",
+      "ref": "Yevamot 37a:10",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0098",
+      "ref": "Yevamot 38a:3",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0099",
+      "ref": "Yevamot 38a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0100",
+      "ref": "Yevamot 39a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0101",
+      "ref": "Yevamot 39a:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0102",
+      "ref": "Yevamot 39a:19",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0103",
+      "ref": "Yevamot 39b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0104",
+      "ref": "Yevamot 39b:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0105",
+      "ref": "Yevamot 40a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0106",
+      "ref": "Yevamot 40a:12",
+      "word_index": 30,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0107",
+      "ref": "Yevamot 40a:17",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0108",
+      "ref": "Yevamot 40a:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0109",
+      "ref": "Yevamot 40a:27",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0110",
+      "ref": "Yevamot 40b:27",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0111",
+      "ref": "Yevamot 41a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0112",
+      "ref": "Yevamot 41a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0113",
+      "ref": "Yevamot 41a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0114",
+      "ref": "Yevamot 41b:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0115",
+      "ref": "Yevamot 41b:15",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0116",
+      "ref": "Yevamot 41b:19",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0117",
+      "ref": "Yevamot 41a:18",
+      "word_index": 11,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0118",
+      "ref": "Yevamot 42b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0119",
+      "ref": "Yevamot 43a:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0120",
+      "ref": "Yevamot 43b:13",
+      "word_index": 0,
+      "reason": "Four-brothers division includes its Mishnah"
+    },
+    {
+      "boundary_id": "sugya-0121",
+      "ref": "Yevamot 44a:3",
+      "word_index": 0,
+      "reason": "Permission discussion begins with the quoted phrase"
+    },
+    {
+      "boundary_id": "sugya-0122",
+      "ref": "Yevamot 44a:6",
+      "word_index": 4,
+      "reason": "Two-widows question begins after the repeated Mishnah phrase"
+    },
+    {
+      "boundary_id": "sugya-0123",
+      "ref": "Yevamot 44a:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0124",
+      "ref": "Yevamot 44b:13",
+      "word_index": 5,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0125",
+      "ref": "Yevamot 44b:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0126",
+      "ref": "Yevamot 45a:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0127",
+      "ref": "Yevamot 45b:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0128",
+      "ref": "Yevamot 46a:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0129",
+      "ref": "Yevamot 46a:20",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0130",
+      "ref": "Yevamot 46b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0131",
+      "ref": "Yevamot 46b:17",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0132",
+      "ref": "Yevamot 47a:7",
+      "word_index": 5,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0133",
+      "ref": "Yevamot 47a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0134",
+      "ref": "Yevamot 49a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0135",
+      "ref": "Yevamot 49b:6",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0136",
+      "ref": "Yevamot 50a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0137",
+      "ref": "Yevamot 50b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0138",
+      "ref": "Yevamot 50b:13",
+      "word_index": 0,
+      "reason": "Rava introduction precedes the question across the daf boundary"
+    },
+    {
+      "boundary_id": "sugya-0139",
+      "ref": "Yevamot 51a:8",
+      "word_index": 0,
+      "reason": "Baraita begins the next Rabban Gamliel division"
+    },
+    {
+      "boundary_id": "sugya-0140",
+      "ref": "Yevamot 51b:4",
+      "word_index": 0,
+      "reason": "Complete-acquisition doctrine begins with Rabbi Yohanan"
+    },
+    {
+      "boundary_id": "sugya-0141",
+      "ref": "Yevamot 51b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0142",
+      "ref": "Yevamot 52a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0143",
+      "ref": "Yevamot 52a:4",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0144",
+      "ref": "Yevamot 52a:11",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0145",
+      "ref": "Yevamot 52a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0146",
+      "ref": "Yevamot 52a:4",
+      "word_index": 11,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0147",
+      "ref": "Yevamot 52a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0148",
+      "ref": "Yevamot 53a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0149",
+      "ref": "Yevamot 53a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0150",
+      "ref": "Yevamot 53a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0151",
+      "ref": "Yevamot 53a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0152",
+      "ref": "Yevamot 53a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0153",
+      "ref": "Yevamot 53a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0154",
+      "ref": "Yevamot 53a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0155",
+      "ref": "Yevamot 53b:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0156",
+      "ref": "Yevamot 53b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0157",
+      "ref": "Yevamot 53b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0158",
+      "ref": "Yevamot 54a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0159",
+      "ref": "Yevamot 54a:7",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0160",
+      "ref": "Yevamot 54a:1",
+      "word_index": 9,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0161",
+      "ref": "Yevamot 54a:11",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0162",
+      "ref": "Yevamot 56a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0163",
+      "ref": "Yevamot 56a:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0164",
+      "ref": "Yevamot 56b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0165",
+      "ref": "Yevamot 58b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0166",
+      "ref": "Yevamot 58b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0167",
+      "ref": "Yevamot 58b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0168",
+      "ref": "Yevamot 59a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0169",
+      "ref": "Yevamot 59a:7",
+      "word_index": 14,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0170",
+      "ref": "Yevamot 59a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0171",
+      "ref": "Yevamot 59b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0172",
+      "ref": "Yevamot 59b:10",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0173",
+      "ref": "Yevamot 60a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0174",
+      "ref": "Yevamot 60b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0175",
+      "ref": "Yevamot 60b:20",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0176",
+      "ref": "Yevamot 61a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0177",
+      "ref": "Yevamot 61a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0178",
+      "ref": "Yevamot 61a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0179",
+      "ref": "Yevamot 61b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0180",
+      "ref": "Yevamot 61b:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0181",
+      "ref": "Yevamot 61b:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0182",
+      "ref": "Yevamot 62a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0183",
+      "ref": "Yevamot 62a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0184",
+      "ref": "Yevamot 62a:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0185",
+      "ref": "Yevamot 62b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0186",
+      "ref": "Yevamot 62b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0187",
+      "ref": "Yevamot 63b:16",
+      "word_index": 23,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0188",
+      "ref": "Yevamot 64a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0189",
+      "ref": "Yevamot 64b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0190",
+      "ref": "Yevamot 65b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0191",
+      "ref": "Yevamot 65b:3",
+      "word_index": 10,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0192",
+      "ref": "Yevamot 66a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0193",
+      "ref": "Yevamot 66a:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0194",
+      "ref": "Yevamot 66b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0195",
+      "ref": "Yevamot 67a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0196",
+      "ref": "Yevamot 67a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0197",
+      "ref": "Yevamot 67a:13",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0198",
+      "ref": "Yevamot 67b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0199",
+      "ref": "Yevamot 68a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0200",
+      "ref": "Yevamot 68a:6",
+      "word_index": 14,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0201",
+      "ref": "Yevamot 69b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0202",
+      "ref": "Yevamot 69b:12",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0203",
+      "ref": "Yevamot 70a:10",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0204",
+      "ref": "Yevamot 70a:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0205",
+      "ref": "Yevamot 71a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0206",
+      "ref": "Yevamot 71a:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0207",
+      "ref": "Yevamot 71b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0208",
+      "ref": "Yevamot 71b:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0209",
+      "ref": "Yevamot 72a:5",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0210",
+      "ref": "Yevamot 72a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0211",
+      "ref": "Yevamot 72b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0212",
+      "ref": "Yevamot 73a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0213",
+      "ref": "Yevamot 74a:19",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0214",
+      "ref": "Yevamot 74b:7",
+      "word_index": 5,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0215",
+      "ref": "Yevamot 75a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0216",
+      "ref": "Yevamot 75a:17",
+      "word_index": 4,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0217",
+      "ref": "Yevamot 75b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0218",
+      "ref": "Yevamot 75b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0219",
+      "ref": "Yevamot 75b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0220",
+      "ref": "Yevamot 75b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0221",
+      "ref": "Yevamot 76a:6",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0222",
+      "ref": "Yevamot 76a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0223",
+      "ref": "Yevamot 76b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0224",
+      "ref": "Yevamot 77a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0225",
+      "ref": "Yevamot 77a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0226",
+      "ref": "Yevamot 77b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0227",
+      "ref": "Yevamot 78a:4",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0228",
+      "ref": "Yevamot 78a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0229",
+      "ref": "Yevamot 78b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0230",
+      "ref": "Yevamot 78b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0231",
+      "ref": "Yevamot 79b:9",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0232",
+      "ref": "Yevamot 80a:6",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0233",
+      "ref": "Yevamot 81a:3",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0234",
+      "ref": "Yevamot 82b:12",
+      "word_index": 0,
+      "reason": "Rav introduction continues onto the next daf"
+    },
+    {
+      "boundary_id": "sugya-0235",
+      "ref": "Yevamot 83b:6",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0236",
+      "ref": "Yevamot 83b:9",
+      "word_index": 0,
+      "reason": "Distinct later amoraic discussion"
+    },
+    {
+      "boundary_id": "sugya-0237",
+      "ref": "Yevamot 83b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0238",
+      "ref": "Yevamot 84a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0239",
+      "ref": "Yevamot 84a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0240",
+      "ref": "Yevamot 84b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0241",
+      "ref": "Yevamot 84b:12",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0242",
+      "ref": "Yevamot 85a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0243",
+      "ref": "Yevamot 85a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0244",
+      "ref": "Yevamot 85b:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0245",
+      "ref": "Yevamot 86a:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0246",
+      "ref": "Yevamot 86b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0247",
+      "ref": "Yevamot 87a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0248",
+      "ref": "Yevamot 87a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0249",
+      "ref": "Yevamot 87a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0250",
+      "ref": "Yevamot 87b:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0251",
+      "ref": "Yevamot 88a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0252",
+      "ref": "Yevamot 88b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0253",
+      "ref": "Yevamot 88b:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0254",
+      "ref": "Yevamot 89a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0255",
+      "ref": "Yevamot 89a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0256",
+      "ref": "Yevamot 90b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0257",
+      "ref": "Yevamot 91a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0258",
+      "ref": "Yevamot 91a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0259",
+      "ref": "Yevamot 91b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0260",
+      "ref": "Yevamot 92a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0261",
+      "ref": "Yevamot 92a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0262",
+      "ref": "Yevamot 92a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0263",
+      "ref": "Yevamot 93b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0264",
+      "ref": "Yevamot 94a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0265",
+      "ref": "Yevamot 94b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0266",
+      "ref": "Yevamot 95b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0267",
+      "ref": "Yevamot 96a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0268",
+      "ref": "Yevamot 96a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0269",
+      "ref": "Yevamot 96b:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0270",
+      "ref": "Yevamot 96b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0271",
+      "ref": "Yevamot 97a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0272",
+      "ref": "Yevamot 97a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0273",
+      "ref": "Yevamot 97a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0274",
+      "ref": "Yevamot 97a:18",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0275",
+      "ref": "Yevamot 97b:1",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0276",
+      "ref": "Yevamot 97b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0277",
+      "ref": "Yevamot 98b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0278",
+      "ref": "Yevamot 98b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0279",
+      "ref": "Yevamot 98b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0280",
+      "ref": "Yevamot 99a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0281",
+      "ref": "Yevamot 99b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0282",
+      "ref": "Yevamot 99b:13",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0283",
+      "ref": "Yevamot 100a:10",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0284",
+      "ref": "Yevamot 100b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0285",
+      "ref": "Yevamot 100b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0286",
+      "ref": "Yevamot 101a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0287",
+      "ref": "Yevamot 101a:4",
+      "word_index": 0,
+      "reason": "First placeholder heading opens at ועולה במשמרו"
+    },
+    {
+      "boundary_id": "sugya-0288",
+      "ref": "Yevamot 101a:6",
+      "word_index": 0,
+      "reason": "Second placeholder heading opens at ואם היו"
+    },
+    {
+      "boundary_id": "sugya-0289",
+      "ref": "Yevamot 101a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0290",
+      "ref": "Yevamot 101b:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0291",
+      "ref": "Yevamot 102a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0292",
+      "ref": "Yevamot 102a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0293",
+      "ref": "Yevamot 102b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0294",
+      "ref": "Yevamot 102b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0295",
+      "ref": "Yevamot 102b:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0296",
+      "ref": "Yevamot 103a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0297",
+      "ref": "Yevamot 103a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0298",
+      "ref": "Yevamot 103a:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0299",
+      "ref": "Yevamot 103b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0300",
+      "ref": "Yevamot 103b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0301",
+      "ref": "Yevamot 103b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0302",
+      "ref": "Yevamot 104a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0303",
+      "ref": "Yevamot 104a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0304",
+      "ref": "Yevamot 104b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0305",
+      "ref": "Yevamot 104b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0306",
+      "ref": "Yevamot 105a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0307",
+      "ref": "Yevamot 105a:22",
+      "word_index": 0,
+      "reason": "First placeholder heading opens with חרש שנחלץ"
+    },
+    {
+      "boundary_id": "sugya-0308",
+      "ref": "Yevamot 105b:13",
+      "word_index": 0,
+      "reason": "Second placeholder heading opens with חלצה בשנים"
+    },
+    {
+      "boundary_id": "sugya-0309",
+      "ref": "Yevamot 105b:15",
+      "word_index": 0,
+      "reason": "Third placeholder heading opens with מעשה שחלצה"
+    },
+    {
+      "boundary_id": "sugya-0310",
+      "ref": "Yevamot 106a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0311",
+      "ref": "Yevamot 106a:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0312",
+      "ref": "Yevamot 106b:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0313",
+      "ref": "Yevamot 106b:6",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0314",
+      "ref": "Yevamot 106b:9",
+      "word_index": 7,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0315",
+      "ref": "Yevamot 106b:11",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0316",
+      "ref": "Yevamot 106b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0317",
+      "ref": "Yevamot 107a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0318",
+      "ref": "Yevamot 107a:12",
+      "word_index": 0,
+      "reason": "Memaenet-for-zikah division begins with the cited Mishnah phrase"
+    },
+    {
+      "boundary_id": "sugya-0319",
+      "ref": "Yevamot 107b:8",
+      "word_index": 0,
+      "reason": "Presence question begins with the cited Mishnah phrase"
+    },
+    {
+      "boundary_id": "sugya-0320",
+      "ref": "Yevamot 107b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0321",
+      "ref": "Yevamot 107b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0322",
+      "ref": "Yevamot 107b:17",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0323",
+      "ref": "Yevamot 108a:4",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0324",
+      "ref": "Yevamot 108a:10",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0325",
+      "ref": "Yevamot 108a:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0326",
+      "ref": "Yevamot 108b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0327",
+      "ref": "Yevamot 109a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0328",
+      "ref": "Yevamot 109a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0329",
+      "ref": "Yevamot 109b:9",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0330",
+      "ref": "Yevamot 110a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0331",
+      "ref": "Yevamot 110b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0332",
+      "ref": "Yevamot 111b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0333",
+      "ref": "Yevamot 111b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0334",
+      "ref": "Yevamot 111b:19",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0335",
+      "ref": "Yevamot 112a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0336",
+      "ref": "Yevamot 112b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0337",
+      "ref": "Yevamot 113a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0338",
+      "ref": "Yevamot 113b:4",
+      "word_index": 3,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0339",
+      "ref": "Yevamot 113b:10",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0340",
+      "ref": "Yevamot 113b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0341",
+      "ref": "Yevamot 113b:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0342",
+      "ref": "Yevamot 114a:8",
+      "word_index": 26,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0343",
+      "ref": "Yevamot 114b:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0344",
+      "ref": "Yevamot 114b:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0345",
+      "ref": "Yevamot 114b:19",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0346",
+      "ref": "Yevamot 115a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0347",
+      "ref": "Yevamot 116a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0348",
+      "ref": "Yevamot 116b:3",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0349",
+      "ref": "Yevamot 116b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0350",
+      "ref": "Yevamot 117a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0351",
+      "ref": "Yevamot 117a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0352",
+      "ref": "Yevamot 117b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0353",
+      "ref": "Yevamot 117b:4",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0354",
+      "ref": "Yevamot 117b:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0355",
+      "ref": "Yevamot 118a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0356",
+      "ref": "Yevamot 118a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0357",
+      "ref": "Yevamot 118a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0358",
+      "ref": "Yevamot 118b:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0359",
+      "ref": "Yevamot 118b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0360",
+      "ref": "Yevamot 119a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0361",
+      "ref": "Yevamot 119a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0362",
+      "ref": "Yevamot 119b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0363",
+      "ref": "Yevamot 119b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0364",
+      "ref": "Yevamot 120a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0365",
+      "ref": "Yevamot 120b:2",
+      "word_index": 8,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0366",
+      "ref": "Yevamot 120b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0367",
+      "ref": "Yevamot 120b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0368",
+      "ref": "Yevamot 121a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0369",
+      "ref": "Yevamot 121a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0370",
+      "ref": "Yevamot 121a:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0371",
+      "ref": "Yevamot 121a:21",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0372",
+      "ref": "Yevamot 121b:3",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0373",
+      "ref": "Yevamot 121b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0374",
+      "ref": "Yevamot 121b:13",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0375",
+      "ref": "Yevamot 122a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0376",
+      "ref": "Yevamot 122b:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0377",
+      "ref": "Yevamot 122a:14",
+      "word_index": 1,
+      "reason": "Question begins after the Gemara marker"
+    },
+    {
+      "boundary_id": "sugya-0378",
+      "ref": "Yevamot 122b:1",
+      "word_index": 1,
+      "reason": "Innkeeper discussion begins after the Gemara marker"
+    },
+    {
+      "boundary_id": "sugya-0379",
+      "ref": "Yevamot 122b:3",
+      "word_index": 0,
+      "reason": "Examination-of-witnesses division begins with its baraita"
+    },
+    {
+      "boundary_id": "sugya-0380",
+      "ref": "Yevamot 122b:11",
+      "word_index": 0,
+      "reason": "Final division begins with the tractate conclusion"
+    }
+  ]
+}

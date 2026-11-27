@@ -1,0 +1,5426 @@
+{
+  "collision_count": 0,
+  "decisions": [
+    {
+      "boundary_id": "sugya-0001",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 2a:1",
+        "text": "מתני׳ חמש עשרה נשים פוטרות צרותיהן וצרות צרותיהן מן החליצה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 2a:1",
+        "text": "מתני׳ חמש עשרה נשים פוטרות צרותיהן וצרות צרותיהן מן החליצה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0002",
+      "original_start": {
+        "ref": "Yevamot 3a:8",
+        "text": "ומאי איריא דתנא פוטרות ליתני אוסרות אי תנא אוסרות הוה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 3a:8",
+        "text": "ומאי איריא דתנא פוטרות ליתני אוסרות אי תנא אוסרות הוה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0003",
+      "original_start": {
+        "ref": "Yevamot 3a:11",
+        "text": "ומאי איריא דתני מן החליצה ומן הייבום ליתני מן הייבום"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 3a:11",
+        "text": "ומאי איריא דתני מן החליצה ומן הייבום ליתני מן הייבום",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0004",
+      "original_start": {
+        "ref": "Yevamot 3a:13",
+        "text": "מנינא דרישא למעוטי מאי ומנינא דסיפא למעוטי מאי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 3a:13",
+        "text": "מנינא דרישא למעוטי מאי ומנינא דסיפא למעוטי מאי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0005",
+      "original_start": {
+        "ref": "Yevamot 4b:3",
+        "text": "הני מצרך צריכי דאי כתב רחמנא לא יעלה עליך הוה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 4b:3",
+        "text": "הני מצרך צריכי דאי כתב רחמנא לא יעלה עליך הוה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0006",
+      "original_start": {
+        "ref": "Yevamot 9a:19",
+        "text": "ל לוי לרבי מאי איריא דתני ט\"ו ליתני ט"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 9a:19",
+        "text": "ל לוי לרבי מאי איריא דתני ט\"ו ליתני ט",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0007",
+      "original_start": {
+        "ref": "Yevamot 10b:6",
+        "text": "איתמר החולץ ליבמתו וחזר וקדשה אמר ר\"ל הוא אין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 10b:6",
+        "text": "איתמר החולץ ליבמתו וחזר וקדשה אמר ר\"ל הוא אין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0008",
+      "original_start": {
+        "ref": "Yevamot 11a:9",
+        "text": "אמר רב יהודה אמר רב צרת סוטה אסורה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 11a:9",
+        "text": "אמר רב יהודה אמר רב צרת סוטה אסורה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0009",
+      "original_start": {
+        "ref": "Yevamot 11b:7",
+        "text": "בעא מיניה רב יהודה מרב ששת המחזיר גרושתו משניסת ומת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 11b:7",
+        "text": "בעא מיניה רב יהודה מרב ששת המחזיר גרושתו משניסת ומת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0010",
+      "original_start": {
+        "ref": "Yevamot 12a:5",
+        "text": "אמר רב לילי בר ממל אמר מר עוקבא אמר שמואל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 12a:5",
+        "text": "אמר רב לילי בר ממל אמר מר עוקבא אמר שמואל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0011",
+      "original_start": {
+        "ref": "Yevamot 12a:14",
+        "text": "אמר רב אסי צרת אילונית אסורה שנאמר (דברים כה, ו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 12a:14",
+        "text": "אמר רב אסי צרת אילונית אסורה שנאמר (דברים כה, ו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0012",
+      "original_start": {
+        "ref": "Yevamot 12b:3",
+        "text": "תני רב ביבי קמיה דרב נחמן שלש נשים משמשות במוך"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 12b:3",
+        "text": "תני רב ביבי קמיה דרב נחמן שלש נשים משמשות במוך",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0013",
+      "original_start": {
+        "ref": "Yevamot 13a:3",
+        "text": "כיצד פוטרות צרותיהן וכו': מנהני מילי אמר רב יהודה דאמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 13a:3",
+        "text": "כיצד פוטרות צרותיהן וכו': מנהני מילי אמר רב יהודה דאמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0014",
+      "original_start": {
+        "ref": "Yevamot 13a:5",
+        "text": "כיצד אם מתו הן כו': ואפילו כנס ולבסוף גירש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 13a:5",
+        "text": "כיצד אם מתו הן כו': ואפילו כנס ולבסוף גירש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0015",
+      "original_start": {
+        "ref": "Yevamot 13a:11",
+        "text": "וכל שיכולה למאן: ותמאן השתא ותתייבם לימא מסייעא ליה לרבי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 13a:11",
+        "text": "וכל שיכולה למאן: ותמאן השתא ותתייבם לימא מסייעא ליה לרבי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0016",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 13b:1",
+        "text": "חלצו ב\"ש פוסלין מן הכהונה ובית הלל מכשירין נתייבמו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 13b:1",
+        "text": "חלצו ב\"ש פוסלין מן הכהונה ובית הלל מכשירין נתייבמו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0017",
+      "original_start": {
+        "ref": "Yevamot 13b:13",
+        "text": "חלצו בית שמאי פוסלים וכו': פשיטא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 13b:13",
+        "text": "חלצו בית שמאי פוסלים וכו': פשיטא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0018",
+      "original_start": {
+        "ref": "Yevamot 13b:16",
+        "text": "תנן התם מגילה נקראת באחד עשר ובשנים עשר ובשלשה עשר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 13b:16",
+        "text": "תנן התם מגילה נקראת באחד עשר ובשנים עשר ובשלשה עשר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0019",
+      "original_start": {
+        "ref": "Yevamot 14b:4",
+        "text": "אמר רבי אלעזר אע\"פ שנחלקו ב\"ש וב\"ה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 14b:4",
+        "text": "אמר רבי אלעזר אע\"פ שנחלקו ב\"ש וב\"ה",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0021",
+      "original_start": {
+        "ref": "Yevamot 16a:3",
+        "text": "בימי רבי דוסא בן הרכינס התירו צרת הבת לאחין והיה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 16a:3",
+        "text": "בימי רבי דוסא בן הרכינס התירו צרת הבת לאחין והיה",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0020",
+      "original_start": {
+        "ref": "Yevamot 16a:7",
+        "text": "אמרו ליה צרת הבת מהו אמר להן מחלוקת בית שמאי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 16a:7",
+        "text": "אמרו ליה צרת הבת מהו אמר להן מחלוקת בית שמאי",
+        "word_index": 8
+      },
+      "word_index": 8
+    },
+    {
+      "boundary_id": "sugya-0022",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 17a:11",
+        "text": "מתני׳ כיצד אשת אחיו שלא היה בעולמו שני אחים ומת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 17a:11",
+        "text": "מתני׳ כיצד אשת אחיו שלא היה בעולמו שני אחים ומת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0023",
+      "original_start": {
+        "ref": "Yevamot 17b:2",
+        "text": "אשת אחיו שלא היה בעולמו היכא כתיבא אמר רב יהודה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 17b:2",
+        "text": "אשת אחיו שלא היה בעולמו היכא כתיבא אמר רב יהודה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0024",
+      "original_start": {
+        "ref": "Yevamot 17b:13",
+        "text": "תנן יבמתו שמתה מותר באחותה באחותה אין באמה לא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 17b:13",
+        "text": "תנן יבמתו שמתה מותר באחותה באחותה אין באמה לא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0025",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 18b:5",
+        "text": "מתני׳ שני אחים ומת אחד מהן ויבם השני את אשת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 18b:5",
+        "text": "מתני׳ שני אחים ומת אחד מהן ויבם השני את אשת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0026",
+      "original_start": {
+        "ref": "Yevamot 19b:5",
+        "text": "עמד השני לעשות מאמר ביבמתו ולא הספיק לעשות מאמר ביבמתו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 19b:5",
+        "text": "עמד השני לעשות מאמר ביבמתו ולא הספיק לעשות מאמר ביבמתו",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0027",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 20a:8",
+        "text": "איסור מצוה שניות מדברי סופרים איסור קדושה אלמנה לכ\"ג"
+      },
+      "reason": "Menachmiyot division includes the opening Mishnah",
+      "selected_start": {
+        "ref": "Yevamot 20a:6",
+        "text": "מתני׳ כלל אמרו ביבמה כל שהיא איסור ערוה לא חולצת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0028",
+      "original_start": {
+        "ref": "Yevamot 20a:7",
+        "text": "אחותה שהיא יבמתה חולצת או מתייבמת"
+      },
+      "reason": "Question begins after the repeated Mishnah phrase",
+      "selected_start": {
+        "ref": "Yevamot 20a:11",
+        "text": "אחותה דמאן אילימא דאיסור מצוה כיון דמדאורייתא רמיא קמיה פגע",
+        "word_index": 3
+      },
+      "word_index": 3
+    },
+    {
+      "boundary_id": "sugya-0029",
+      "original_start": {
+        "ref": "Yevamot 20a:8",
+        "text": "איסור מצוה שניות מדברי סופרים איסור קדושה אלמנה לכ\"ג"
+      },
+      "reason": "Following prohibition-classification division",
+      "selected_start": {
+        "ref": "Yevamot 20a:12",
+        "text": "איסור מצוה שניות: אמאי קרי ליה איסור מצוה אמר אביי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0030",
+      "original_start": {
+        "ref": "Yevamot 20a:13",
+        "text": "אלמנה לכהן גדול גרושה וחלוצה לכהן הדיוט: ואמאי קרי להו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 20a:13",
+        "text": "אלמנה לכהן גדול גרושה וחלוצה לכהן הדיוט: ואמאי קרי להו",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0031",
+      "original_start": {
+        "ref": "Yevamot 20b:18",
+        "text": "איתמר ביאת כהן גדול באלמנה רבי יוחנן ור' אלעזר חד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 20b:18",
+        "text": "איתמר ביאת כהן גדול באלמנה רבי יוחנן ור' אלעזר חד",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0032",
+      "original_start": {
+        "ref": "Yevamot 21a:4",
+        "text": "רבא רמז לשניות מן התורה מנין שנאמר (ויקרא יח, כז"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 21a:4",
+        "text": "רבא רמז לשניות מן התורה מנין שנאמר (ויקרא יח, כז",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0033",
+      "original_start": {
+        "ref": "Yevamot 21a:14",
+        "text": "מה הם שניות אם אמו ואם אביו ואשת אבי אביו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 21a:14",
+        "text": "מה הם שניות אם אמו ואם אביו ואשת אבי אביו",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0034",
+      "original_start": {
+        "ref": "Yevamot 21a:18",
+        "text": "אמר רב ארבע נשים יש להן הפסק נקיט רב בידיה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 21a:18",
+        "text": "אמר רב ארבע נשים יש להן הפסק נקיט רב בידיה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0035",
+      "original_start": {
+        "ref": "Yevamot 21b:5",
+        "text": "איבעיא להו אשת אחי האם מן האם מהו אשת אחי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 21b:5",
+        "text": "איבעיא להו אשת אחי האם מן האם מהו אשת אחי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0036",
+      "original_start": {
+        "ref": "Yevamot 21b:13",
+        "text": "שלח ליה רב משרשיא מתוסנייא לרב פפי ילמדנו רבינו אשת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 21b:13",
+        "text": "שלח ליה רב משרשיא מתוסנייא לרב פפי ילמדנו רבינו אשת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0037",
+      "original_start": {
+        "ref": "Yevamot 22a:2",
+        "text": "תני דבי רבי חייא שלישי שבבנו ושבבתו ושבבן אשתו ושבבת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 22a:2",
+        "text": "תני דבי רבי חייא שלישי שבבנו ושבבתו ושבבן אשתו ושבבת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0038",
+      "original_start": {
+        "ref": "Yevamot 22a:7",
+        "text": "אמר ליה רבא לרב נחמן חזי מר האי מרבנן דאתא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 22a:7",
+        "text": "אמר ליה רבא לרב נחמן חזי מר האי מרבנן דאתא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0039",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 22a:11",
+        "text": "מתני׳ מי שיש לו אח מכל מקום זוקק את אשת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 22a:11",
+        "text": "מתני׳ מי שיש לו אח מכל מקום זוקק את אשת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0040",
+      "original_start": {
+        "ref": "Yevamot 22b:2",
+        "text": "ואחיו הוא לכל דבר: למאי הלכתא ליורשו וליטמא לו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 22b:2",
+        "text": "ואחיו הוא לכל דבר: למאי הלכתא ליורשו וליטמא לו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0041",
+      "original_start": {
+        "ref": "Yevamot 22b:5",
+        "text": "חוץ ממי שיש לו אח מן השפחה ומן העובדת כוכבים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 22b:5",
+        "text": "חוץ ממי שיש לו אח מן השפחה ומן העובדת כוכבים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0042",
+      "original_start": {
+        "ref": "Yevamot 22b:6",
+        "text": "מי שיש לו בן מ\"מ פוטר וכו': מכל מקום"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 22b:6",
+        "text": "מי שיש לו בן מ\"מ פוטר וכו': מכל מקום",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0043",
+      "original_start": {
+        "ref": "Yevamot 22b:7",
+        "text": "וחייב על מכתו: אמאי קרי כאן (שמות כב, כז) ונשיא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 22b:7",
+        "text": "וחייב על מכתו: אמאי קרי כאן (שמות כב, כז) ונשיא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0044",
+      "original_start": {
+        "ref": "Yevamot 22b:10",
+        "text": "תנו רבנן הבא על אחותו והיא בת אשת אביו חייב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 22b:10",
+        "text": "תנו רבנן הבא על אחותו והיא בת אשת אביו חייב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0045",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 23b:3",
+        "text": "שנים שקדשו שתי אחיות זה אינו יודע אי זו קידש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 23b:3",
+        "text": "שנים שקדשו שתי אחיות זה אינו יודע אי זו קידש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0046",
+      "original_start": {
+        "ref": "Yevamot 23b:13",
+        "text": "לזה שנים ולזה שנים וכו': הא תו למה לי היינו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 23b:13",
+        "text": "לזה שנים ולזה שנים וכו': הא תו למה לי היינו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0047",
+      "original_start": {
+        "ref": "Yevamot 24a:2",
+        "text": "קדמו וכנסו אין מוציאין כו': תני שילא ואפי' שניהם כהנים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 24a:2",
+        "text": "קדמו וכנסו אין מוציאין כו': תני שילא ואפי' שניהם כהנים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0048",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 24a:4",
+        "text": "מתני׳ מצוה בגדול לייבם ואם קדם הקטן זכה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 24a:4",
+        "text": "מתני׳ מצוה בגדול לייבם ואם קדם הקטן זכה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0049",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 24b:2",
+        "text": "מתני׳ הנטען על השפחה ונשתחררה או על העובדת כוכבים ונתגיירה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 24b:2",
+        "text": "מתני׳ הנטען על השפחה ונשתחררה או על העובדת כוכבים ונתגיירה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0050",
+      "original_start": {
+        "ref": "Yevamot 24b:9",
+        "text": "הנטען על אשת איש וכו': אמר רב ובעדים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 24b:9",
+        "text": "הנטען על אשת איש וכו': אמר רב ובעדים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0051",
+      "original_start": {
+        "ref": "Yevamot 25a:4",
+        "text": "תנן התם המוציא את אשתו משום שם רע לא יחזיר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 25a:4",
+        "text": "תנן התם המוציא את אשתו משום שם רע לא יחזיר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0052",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 25a:8",
+        "text": "מתני׳ המביא גט ממדינת הים ואמר בפני נכתב ובפני נחתם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 25a:8",
+        "text": "מתני׳ המביא גט ממדינת הים ואמר בפני נכתב ובפני נחתם",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0053",
+      "original_start": {
+        "ref": "Yevamot 25a:8",
+        "text": "מת הרגתיו הרגנוהו לא ישא את אשתו רבי יהודה אומר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 25a:8",
+        "text": "מת הרגתיו הרגנוהו לא ישא את אשתו רבי יהודה אומר",
+        "word_index": 14
+      },
+      "word_index": 14
+    },
+    {
+      "boundary_id": "sugya-0054",
+      "original_start": {
+        "ref": "Yevamot 25b:4",
+        "text": "הרגתיו כו' הרגנוהו תנשא כו': מאי שנא הרגתיו ומאי שנא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 25b:4",
+        "text": "הרגתיו כו' הרגנוהו תנשא כו': מאי שנא הרגתיו ומאי שנא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0055",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 25b:7",
+        "text": "מתני׳ החכם שאסר את האשה בנדר על בעלה הרי זה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 25b:7",
+        "text": "מתני׳ החכם שאסר את האשה בנדר על בעלה הרי זה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0056",
+      "original_start": {
+        "ref": "Yevamot 25b:11",
+        "text": "מיאנה או שחלצה וכו': טעמא דב\"ד הא בתרי לא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 25b:11",
+        "text": "מיאנה או שחלצה וכו': טעמא דב\"ד הא בתרי לא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0057",
+      "original_start": {
+        "ref": "Yevamot 25b:13",
+        "text": "איבעיא להו כנס מהו שיוציא רב כהנא אמר כנס מוציא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 25b:13",
+        "text": "איבעיא להו כנס מהו שיוציא רב כהנא אמר כנס מוציא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0058",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 26a:2",
+        "text": "מתני׳ וכולם שהיו להם נשים ומתו מותרות לינשא להם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 26a:2",
+        "text": "מתני׳ וכולם שהיו להם נשים ומתו מותרות לינשא להם",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0060",
+      "original_start": {
+        "ref": "Yevamot 26a:3",
+        "text": "וכולן מותרות לבניהם או לאחיהם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 26a:3",
+        "text": "וכולן מותרות לבניהם או לאחיהם",
+        "word_index": 9
+      },
+      "word_index": 9
+    },
+    {
+      "boundary_id": "sugya-0059",
+      "original_start": {
+        "ref": "Yevamot 26a:7",
+        "text": "וכולן שנישאו וכו': קס\"ד מיתה אמיתה וגירושין אגירושין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 26a:7",
+        "text": "וכולן שנישאו וכו': קס\"ד מיתה אמיתה וגירושין אגירושין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0061",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 26a:18",
+        "text": "היתה אחת מהן אסורה על זה איסור ערוה והשניה אסורה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 26a:18",
+        "text": "היתה אחת מהן אסורה על זה איסור ערוה והשניה אסורה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0062",
+      "original_start": {
+        "ref": "Yevamot 26b:2",
+        "text": "אמר רבא בר רב הונא אמר רב שלש אחיות יבמות"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 26b:2",
+        "text": "אמר רבא בר רב הונא אמר רב שלש אחיות יבמות",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0063",
+      "original_start": {
+        "ref": "Yevamot 27a:3",
+        "text": "גופא אמר שמואל חלץ לאחיות לא נפטרו צרות לצרות נפטרו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 27a:3",
+        "text": "גופא אמר שמואל חלץ לאחיות לא נפטרו צרות לצרות נפטרו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0064",
+      "original_start": {
+        "ref": "Yevamot 27b:1",
+        "text": "בעלת הגט ובעלת מאמר איזו מהן קודמת בעלת הגט עדיפא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 27b:1",
+        "text": "בעלת הגט ובעלת מאמר איזו מהן קודמת בעלת הגט עדיפא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0065",
+      "original_start": {
+        "ref": "Yevamot 27b:4",
+        "text": "אמר רב הונא אמר רב ב' אחיות יבמות שנפלו לפני"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 27b:4",
+        "text": "אמר רב הונא אמר רב ב' אחיות יבמות שנפלו לפני",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0067",
+      "original_start": {
+        "ref": "Yevamot 28a:8",
+        "text": "היתה אחת מהן אסורה על האחד איסור ערוה אסור בה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 28a:8",
+        "text": "היתה אחת מהן אסורה על האחד איסור ערוה אסור בה",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0066",
+      "original_start": {
+        "ref": "Yevamot 28a:11",
+        "text": "ר\"א אומר בש\"א וכו': תניא ר\"א אומר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 28a:11",
+        "text": "ר\"א אומר בש\"א וכו': תניא ר\"א אומר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0068",
+      "original_start": {
+        "ref": "Yevamot 28a:16",
+        "text": "איסור מצוה כו': הא נמי תנינא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 28a:16",
+        "text": "איסור מצוה כו': הא נמי תנינא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0069",
+      "original_start": {
+        "ref": "Yevamot 28b:4",
+        "text": "היתה אחת מהן כו': הא תו ל\"ל היינו הך"
+      },
+      "reason": "First occurrence of the repeated question",
+      "selected_start": {
+        "ref": "Yevamot 28b:4",
+        "text": "הא תו ל\"ל היינו הך מה לי לחד מה",
+        "word_index": 4
+      },
+      "word_index": 4
+    },
+    {
+      "boundary_id": "sugya-0070",
+      "original_start": {
+        "ref": "Yevamot 28b:7",
+        "text": "זו היא שאמרו וכו': זו היא למעוטי מאי למעוטי איסור"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 28b:7",
+        "text": "זו היא שאמרו וכו': זו היא למעוטי מאי למעוטי איסור",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0071",
+      "original_start": {
+        "ref": "Yevamot 28b:10",
+        "text": "אמר רב יהודה אמר רב וכן תני ר' חייא בכולן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 28b:10",
+        "text": "אמר רב יהודה אמר רב וכן תני ר' חייא בכולן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0072",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 28b:21",
+        "text": "מתני׳ שלשה אחין שנים מהן נשואין שתי אחיות או אשה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 28b:21",
+        "text": "מתני׳ שלשה אחין שנים מהן נשואין שתי אחיות או אשה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0073",
+      "original_start": {
+        "ref": "Yevamot 28b:4",
+        "text": "היתה אחת מהן כו': הא תו ל\"ל היינו הך"
+      },
+      "reason": "Second occurrence of the repeated question",
+      "selected_start": {
+        "ref": "Yevamot 28b:24",
+        "text": "הא תו למה לי היינו הך",
+        "word_index": 4
+      },
+      "word_index": 4
+    },
+    {
+      "boundary_id": "sugya-0074",
+      "original_start": {
+        "ref": "Yevamot 28b:26",
+        "text": "איסור מצוה כו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 28b:26",
+        "text": "איסור מצוה כו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0075",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 29a:5",
+        "text": "מתני׳ שלשה אחין שנים נשואים שתי אחיות ואחד מופנה מת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 29a:5",
+        "text": "מתני׳ שלשה אחין שנים נשואים שתי אחיות ואחד מופנה מת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0076",
+      "original_start": {
+        "ref": "Yevamot 29a:8",
+        "text": "ר אלעזר לא תימא מאמר לב\"ש קונה קנין גמור"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 29a:8",
+        "text": "ר אלעזר לא תימא מאמר לב\"ש קונה קנין גמור",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0077",
+      "original_start": {
+        "ref": "Yevamot 29b:7",
+        "text": "בעי רבה מאמר לב\"ש נישואין עושה או אירוסין עושה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 29b:7",
+        "text": "בעי רבה מאמר לב\"ש נישואין עושה או אירוסין עושה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0078",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 30a:1",
+        "text": "מתני׳ שלשה אחין שנים מהם נשואים שתי אחיות ואחד נשוי"
+      },
+      "reason": "First three-brothers Mishnah division",
+      "selected_start": {
+        "ref": "Yevamot 30a:1",
+        "text": "מתני׳ שלשה אחין שנים מהם נשואים שתי אחיות ואחד נשוי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0079",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 30a:3",
+        "text": "מתני' שלשה אחים שנים מהם נשואים שתי אחיות ואחד נשוי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 30a:3",
+        "text": "מתני' שלשה אחים שנים מהם נשואים שתי אחיות ואחד נשוי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0080",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 30a:1",
+        "text": "מתני׳ שלשה אחין שנים מהם נשואים שתי אחיות ואחד נשוי"
+      },
+      "reason": "Second three-brothers Mishnah division",
+      "selected_start": {
+        "ref": "Yevamot 30a:7",
+        "text": "מתני׳ שלשה אחין שנים מהם נשואים שתי אחיות ואחד נשוי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0081",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 30a:12",
+        "text": "מתני׳ שלשה אחים שנים מהם נשואין שתי אחיות ואחד נשוי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 30a:12",
+        "text": "מתני׳ שלשה אחים שנים מהם נשואין שתי אחיות ואחד נשוי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0082",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 30b:7",
+        "text": "מתני׳ וכולן שהיו בהן קדושין או גרושין בספק הרי אלו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 30b:7",
+        "text": "מתני׳ וכולן שהיו בהן קדושין או גרושין בספק הרי אלו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0083",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 31b:12",
+        "text": "מתני׳ ג' אחין נשואין ג' נכריות ומת אחד מהן ועשה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 31b:12",
+        "text": "מתני׳ ג' אחין נשואין ג' נכריות ומת אחד מהן ועשה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0084",
+      "original_start": {
+        "ref": "Yevamot 32a:4",
+        "text": "אמר רבא נתן גט למאמרו הותרה צרתה אבל היא אסורה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 32a:4",
+        "text": "אמר רבא נתן גט למאמרו הותרה צרתה אבל היא אסורה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0085",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 32a:6",
+        "text": "מתני׳ שני אחין נשואין שתי אחיות ומת אחד מהן ואחר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 32a:6",
+        "text": "מתני׳ שני אחין נשואין שתי אחיות ומת אחד מהן ואחר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0086",
+      "original_start": {
+        "ref": "Yevamot 32a:8",
+        "text": "בא עליה חייב עליה משום אשת אח ומשום אחות אשה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 32a:8",
+        "text": "בא עליה חייב עליה משום אשת אח ומשום אחות אשה",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0087",
+      "original_start": {
+        "ref": "Yevamot 32b:6",
+        "text": "ששימש בשבת רבי חייא אומר חייב שתים בר קפרא אומר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 32b:6",
+        "text": "ששימש בשבת רבי חייא אומר חייב שתים בר קפרא אומר",
+        "word_index": 3
+      },
+      "word_index": 3
+    },
+    {
+      "boundary_id": "sugya-0088",
+      "original_start": {
+        "ref": "Yevamot 33a:5",
+        "text": "זר ששימש בשבת כגון דאייתי שתי שערות בשבת דהויא להו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 33a:5",
+        "text": "זר ששימש בשבת כגון דאייתי שתי שערות בשבת דהויא להו",
+        "word_index": 7
+      },
+      "word_index": 7
+    },
+    {
+      "boundary_id": "sugya-0089",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 33b:9",
+        "text": "מתני׳ שנים שקידשו שתי נשים ובשעת כניסתן לחופה החליפו את"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 33b:9",
+        "text": "מתני׳ שנים שקידשו שתי נשים ובשעת כניסתן לחופה החליפו את",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0090",
+      "original_start": {
+        "ref": "Yevamot 34a:1",
+        "text": "ומאן האי תנא דאית ליה איסור כולל ואיסור מוסיף ואיסור"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 34a:1",
+        "text": "ומאן האי תנא דאית ליה איסור כולל ואיסור מוסיף ואיסור",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0091",
+      "original_start": {
+        "ref": "Yevamot 34a:12",
+        "text": "והא אין אשה מתעברת בביאה ראשונה אמר ר\"נ אמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 34a:12",
+        "text": "והא אין אשה מתעברת בביאה ראשונה אמר ר\"נ אמר",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0092",
+      "original_start": {
+        "ref": "Yevamot 34b:7",
+        "text": "כי אתא רבין א\"ר יוחנן כל ששהתה אחר בעלה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 34b:7",
+        "text": "כי אתא רבין א\"ר יוחנן כל ששהתה אחר בעלה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0093",
+      "original_start": {
+        "ref": "Yevamot 35a:8",
+        "text": "ואם היו כהנות כו': כהנות אין ישראלית לא אימא אם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 35a:8",
+        "text": "ואם היו כהנות כו': כהנות אין ישראלית לא אימא אם",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0094",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 35b:3",
+        "text": "הכונס את יבמתו ונמצאת מעוברת וילדה בזמן שהולד של קיימא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 35b:3",
+        "text": "הכונס את יבמתו ונמצאת מעוברת וילדה בזמן שהולד של קיימא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0095",
+      "original_start": {
+        "ref": "Yevamot 36b:6",
+        "text": "אין הולד של קיימא כו': תנא משום רבי אליעזר אמרו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 36b:6",
+        "text": "אין הולד של קיימא כו': תנא משום רבי אליעזר אמרו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0096",
+      "original_start": {
+        "ref": "Yevamot 37a:6",
+        "text": "ספק בן תשע וכו': אמר ליה רבא לרב נחמן לימא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 37a:6",
+        "text": "ספק בן תשע וכו': אמר ליה רבא לרב נחמן לימא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0097",
+      "original_start": {
+        "ref": "Yevamot 37a:10",
+        "text": "ראשון ראוי להיות כהן גדול ושני ממזר מספק רבי אליעזר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 37a:10",
+        "text": "ראשון ראוי להיות כהן גדול ושני ממזר מספק רבי אליעזר",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0098",
+      "original_start": {
+        "ref": "Yevamot 38a:3",
+        "text": "ויבם שבאו לחלוק בנכסי סבא ספק אמר האי גברא בר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 38a:3",
+        "text": "ויבם שבאו לחלוק בנכסי סבא ספק אמר האי גברא בר",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0099",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 38a:11",
+        "text": "כנסה הרי היא כאשתו לכל דבר ובלבד שתהא כתובה על"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 38a:11",
+        "text": "כנסה הרי היא כאשתו לכל דבר ובלבד שתהא כתובה על",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0100",
+      "original_start": {
+        "ref": "Yevamot 39a:12",
+        "text": "כנסה הרי היא כו': למאי הלכתא א\"ר יוסי בר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 39a:12",
+        "text": "כנסה הרי היא כו': למאי הלכתא א\"ר יוסי בר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0101",
+      "original_start": {
+        "ref": "Yevamot 39a:16",
+        "text": "ובלבד שתהא כתובתה כו': מ\"ט אשה הקנו לו מן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 39a:16",
+        "text": "ובלבד שתהא כתובתה כו': מ\"ט אשה הקנו לו מן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0102",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 39a:19",
+        "text": "תלה בקטן עד שיגדיל או בגדול עד שיבא ממדינת הים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 39a:19",
+        "text": "תלה בקטן עד שיגדיל או בגדול עד שיבא ממדינת הים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0103",
+      "original_start": {
+        "ref": "Yevamot 39b:8",
+        "text": "תנן התם מצות יבום קודמת למצות חליצה בראשונה שהיו מתכוונין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 39b:8",
+        "text": "תנן התם מצות יבום קודמת למצות חליצה בראשונה שהיו מתכוונין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0104",
+      "original_start": {
+        "ref": "Yevamot 39b:14",
+        "text": "בראשונה שהיו מתכוונין לשם מצוה מצות יבום קודמת למצות חליצה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 39b:14",
+        "text": "בראשונה שהיו מתכוונין לשם מצוה מצות יבום קודמת למצות חליצה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0105",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 40a:12",
+        "text": "מתני׳ החולץ ליבמתו הרי הוא כאחד מן האחין לנחלה ואם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 40a:12",
+        "text": "מתני׳ החולץ ליבמתו הרי הוא כאחד מן האחין לנחלה ואם",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0106",
+      "original_start": {
+        "ref": "Yevamot 40a:12",
+        "text": "אם יש שם אב נכסים של אב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 40a:12",
+        "text": "אם יש שם אב נכסים של אב",
+        "word_index": 30
+      },
+      "word_index": 30
+    },
+    {
+      "boundary_id": "sugya-0107",
+      "original_start": {
+        "ref": "Yevamot 40a:17",
+        "text": "הכונס את יבמתו וכו': מ\"ט (דברים כה, ו) יקום"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 40a:17",
+        "text": "הכונס את יבמתו וכו': מ\"ט (דברים כה, ו) יקום",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0108",
+      "original_start": {
+        "ref": "Yevamot 40a:18",
+        "text": "ר' יהודה אומר וכו': אמר עולא הלכה כר' יהודה וכן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 40a:18",
+        "text": "ר' יהודה אומר וכו': אמר עולא הלכה כר' יהודה וכן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0109",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 40a:27",
+        "text": "מתני׳ החולץ ליבמתו הוא אסור בקרובותיה והיא אסורה בקרוביו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 40a:27",
+        "text": "מתני׳ החולץ ליבמתו הוא אסור בקרובותיה והיא אסורה בקרוביו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0110",
+      "original_start": {
+        "ref": "Yevamot 40b:27",
+        "text": "מותר אדם וכו': אמר רב טובי בר קיסנא אמר שמואל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 40b:27",
+        "text": "מותר אדם וכו': אמר רב טובי בר קיסנא אמר שמואל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0111",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 41a:3",
+        "text": "שומרת יבם שקידש אחיו את אחותה משום רבי יהודה בן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 41a:3",
+        "text": "שומרת יבם שקידש אחיו את אחותה משום רבי יהודה בן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0112",
+      "original_start": {
+        "ref": "Yevamot 41a:7",
+        "text": "שומרת יבם שקידש וכו': אמר שמואל הלכה כדברי רבי יהודה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 41a:7",
+        "text": "שומרת יבם שקידש וכו': אמר שמואל הלכה כדברי רבי יהודה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0113",
+      "original_start": {
+        "ref": "Yevamot 41a:8",
+        "text": "איבעיא להו מתה אשתו מהו ביבמתו רב ורבי חנינא דאמרי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 41a:8",
+        "text": "איבעיא להו מתה אשתו מהו ביבמתו רב ורבי חנינא דאמרי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0117",
+      "original_start": {
+        "ref": "Yevamot 41a:18",
+        "text": "וכן כל שאר הנשים לא יתארסו ולא ינשאו עד שיהו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 41a:18",
+        "text": "וכן כל שאר הנשים לא יתארסו ולא ינשאו עד שיהו",
+        "word_index": 11
+      },
+      "word_index": 11
+    },
+    {
+      "boundary_id": "sugya-0114",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 41b:15",
+        "text": "ת\"ר יבמה שלשה חדשים הראשונים נזונת משל בעל מכאן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 41b:15",
+        "text": "ת\"ר יבמה שלשה חדשים הראשונים נזונת משל בעל מכאן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0115",
+      "original_start": {
+        "ref": "Yevamot 41b:15",
+        "text": "יבמה שלשה חדשים הראשונים נזונת משל בעל מכאן ואילך אינה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 41b:15",
+        "text": "יבמה שלשה חדשים הראשונים נזונת משל בעל מכאן ואילך אינה",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0116",
+      "original_start": {
+        "ref": "Yevamot 41b:19",
+        "text": "ר יבמה שחלצו לה אחים בתוך שלשה צריכה להמתין שלשה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 41b:19",
+        "text": "ר יבמה שחלצו לה אחים בתוך שלשה צריכה להמתין שלשה",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0118",
+      "original_start": {
+        "ref": "Yevamot 42b:2",
+        "text": "אחת בתולות ואחת בעולות: הי ניהו בתולות והי ניהו ארוסות"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 42b:2",
+        "text": "אחת בתולות ואחת בעולות: הי ניהו בתולות והי ניהו ארוסות",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0119",
+      "original_start": {
+        "ref": "Yevamot 43a:16",
+        "text": "חוץ מן האלמנה וכו': אמר רב חסדא ק\"ו ומה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 43a:16",
+        "text": "חוץ מן האלמנה וכו': אמר רב חסדא ק\"ו ומה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0120",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 44a:6",
+        "text": "מי שהיה נשוי וכו': ונייבם לתרוייהו א\"ר חייא בר"
+      },
+      "reason": "Four-brothers division includes its Mishnah",
+      "selected_start": {
+        "ref": "Yevamot 43b:13",
+        "text": "מתני׳ ארבעה אחין נשואין ארבע נשים ומתו אם רצה הגדול",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0121",
+      "original_start": {
+        "ref": "Yevamot 44a:3",
+        "text": "ח) וקראו לו זקני עירו הן ולא שלוחן ודברו אליו"
+      },
+      "reason": "Permission discussion begins with the quoted phrase",
+      "selected_start": {
+        "ref": "Yevamot 44a:3",
+        "text": "הרשות בידו: ושבקי ליה והתניא (דברים כה, ח) וקראו לו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0122",
+      "original_start": {
+        "ref": "Yevamot 44a:6",
+        "text": "מי שהיה נשוי וכו': ונייבם לתרוייהו א\"ר חייא בר"
+      },
+      "reason": "Two-widows question begins after the repeated Mishnah phrase",
+      "selected_start": {
+        "ref": "Yevamot 44a:6",
+        "text": "ונייבם לתרוייהו א\"ר חייא בר אבא א\"ר יוחנן",
+        "word_index": 4
+      },
+      "word_index": 4
+    },
+    {
+      "boundary_id": "sugya-0123",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 44a:15",
+        "text": "מתני׳ המחזיר גרושתו והנושא חלוצתו והנושא קרובת חלוצתו יוציא והולד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 44a:15",
+        "text": "מתני׳ המחזיר גרושתו והנושא חלוצתו והנושא קרובת חלוצתו יוציא והולד",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0124",
+      "original_start": {
+        "ref": "Yevamot 44b:13",
+        "text": "אמר רב יוסף אמר ר' שמעון ברבי הכל מודים בבא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 44b:13",
+        "text": "אמר רב יוסף אמר ר' שמעון ברבי הכל מודים בבא",
+        "word_index": 5
+      },
+      "word_index": 5
+    },
+    {
+      "boundary_id": "sugya-0125",
+      "original_start": {
+        "ref": "Yevamot 44b:16",
+        "text": "אמר רבה בר בר חנה א\"ר יוחנן הכל מודים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 44b:16",
+        "text": "אמר רבה בר בר חנה א\"ר יוחנן הכל מודים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0126",
+      "original_start": {
+        "ref": "Yevamot 45a:18",
+        "text": "שלחו ליה בני בי מיכסי לרבה מי שחציו עבד וחציו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 45a:18",
+        "text": "שלחו ליה בני בי מיכסי לרבה מי שחציו עבד וחציו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0127",
+      "original_start": {
+        "ref": "Yevamot 45b:14",
+        "text": "אמר רב חמא בר גוריא אמר רב הלוקח עבד מן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 45b:14",
+        "text": "אמר רב חמא בר גוריא אמר רב הלוקח עבד מן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0128",
+      "original_start": {
+        "ref": "Yevamot 46a:14",
+        "text": "ר' חייא בר אבא איקלע לגבלא חזא בנות ישראל דמעברן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 46a:14",
+        "text": "ר' חייא בר אבא איקלע לגבלא חזא בנות ישראל דמעברן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0129",
+      "original_start": {
+        "ref": "Yevamot 46a:20",
+        "text": "גר שמל ולא טבל ר\"א אומר הרי זה גר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 46a:20",
+        "text": "גר שמל ולא טבל ר\"א אומר הרי זה גר",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0130",
+      "original_start": {
+        "ref": "Yevamot 46b:10",
+        "text": "אמר מר לפיכך מטבילין גר בשבת פשיטא כיון דא\"ר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 46b:10",
+        "text": "אמר מר לפיכך מטבילין גר בשבת פשיטא כיון דא\"ר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0131",
+      "original_start": {
+        "ref": "Yevamot 46b:17",
+        "text": "מי שבא ואמר גר אני יכול נקבלנו ת\"ל אתך"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 46b:17",
+        "text": "מי שבא ואמר גר אני יכול נקבלנו ת\"ל אתך",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0132",
+      "original_start": {
+        "ref": "Yevamot 47a:7",
+        "text": "ושפטתם צדק בין איש ובין אחיו ובין גרו מכאן א"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 47a:7",
+        "text": "ושפטתם צדק בין איש ובין אחיו ובין גרו מכאן א",
+        "word_index": 5
+      },
+      "word_index": 5
+    },
+    {
+      "boundary_id": "sugya-0133",
+      "original_start": {
+        "ref": "Yevamot 47a:13",
+        "text": "תנו רבנן גר שבא להתגייר בזמן הזה אומרים לו מה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 47a:13",
+        "text": "תנו רבנן גר שבא להתגייר בזמן הזה אומרים לו מה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0134",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 49a:1",
+        "text": "מתני׳ איזהו ממזר כל שאר בשר שהוא בלא יבא דברי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 49a:1",
+        "text": "מתני׳ איזהו ממזר כל שאר בשר שהוא בלא יבא דברי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0135",
+      "original_start": {
+        "ref": "Yevamot 49b:6",
+        "text": "ר שמעון בן עזאי כו': תני שמעון בן עזאי אומר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 49b:6",
+        "text": "ר שמעון בן עזאי כו': תני שמעון בן עזאי אומר",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0136",
+      "original_start": {
+        "ref": "Yevamot 50a:4",
+        "text": "אשתו שמתה וכו' יבמתו שמתה וכו': אמר רב יוסף כאן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 50a:4",
+        "text": "אשתו שמתה וכו' יבמתו שמתה וכו': אמר רב יוסף כאן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0137",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 50b:4",
+        "text": "חלץ ועשה מאמר נתן גט ובעל או בעל ועשה מאמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 50b:4",
+        "text": "חלץ ועשה מאמר נתן גט ובעל או בעל ועשה מאמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0138",
+      "original_start": {
+        "ref": "Yevamot 51b:4",
+        "text": "אמר רבי יוחנן רבן גמליאל וב\"ש ור\"ש ובן"
+      },
+      "reason": "Rava introduction precedes the question across the daf boundary",
+      "selected_start": {
+        "ref": "Yevamot 50b:13",
+        "text": "אמר רבא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0139",
+      "original_start": {
+        "ref": "Yevamot 51a:8",
+        "text": "כיצד אר\"ג אין גט אחר גט שתי יבמות שנפלו"
+      },
+      "reason": "Baraita begins the next Rabban Gamliel division",
+      "selected_start": {
+        "ref": "Yevamot 51a:8",
+        "text": "ת\"ר כיצד אר\"ג אין גט אחר גט שתי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0140",
+      "original_start": {
+        "ref": "Yevamot 51b:4",
+        "text": "אמר רבי יוחנן רבן גמליאל וב\"ש ור\"ש ובן"
+      },
+      "reason": "Complete-acquisition doctrine begins with Rabbi Yohanan",
+      "selected_start": {
+        "ref": "Yevamot 51b:4",
+        "text": "אמר רבי יוחנן רבן גמליאל וב\"ש ור\"ש ובן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0141",
+      "original_start": {
+        "ref": "Yevamot 51b:8",
+        "text": "כיצד עשה מאמר כו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 51b:8",
+        "text": "כיצד עשה מאמר כו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0147",
+      "original_start": {
+        "ref": "Yevamot 52a:1",
+        "text": "האי גט אחר גט הוא אמר רב יהודה הכי קאמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 52a:1",
+        "text": "האי גט אחר גט הוא אמר רב יהודה הכי קאמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0142",
+      "original_start": {
+        "ref": "Yevamot 52a:2",
+        "text": "עשה מאמר ובעל הרי זו כמצותה: לימא מסייע ליה לרב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 52a:2",
+        "text": "עשה מאמר ובעל הרי זו כמצותה: לימא מסייע ליה לרב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0143",
+      "original_start": {
+        "ref": "Yevamot 52a:4",
+        "text": "אמר רב הונא מצות יבמין מקדש ואחר כך בועל ואם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 52a:4",
+        "text": "אמר רב הונא מצות יבמין מקדש ואחר כך בועל ואם",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0146",
+      "original_start": {
+        "ref": "Yevamot 52a:4",
+        "text": "בעל ועשה מאמר קנה אם בעל ועשה מאמר פשיטא דהא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 52a:4",
+        "text": "בעל ועשה מאמר קנה אם בעל ועשה מאמר פשיטא דהא",
+        "word_index": 11
+      },
+      "word_index": 11
+    },
+    {
+      "boundary_id": "sugya-0144",
+      "original_start": {
+        "ref": "Yevamot 52a:11",
+        "text": "כיצד מאמר נתן לה כסף או שוה כסף ובשטר כיצד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 52a:11",
+        "text": "כיצד מאמר נתן לה כסף או שוה כסף ובשטר כיצד",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0145",
+      "original_start": {
+        "ref": "Yevamot 52a:13",
+        "text": "בעא מיניה אביי מרבה נתן לה גט ואמר הרי את"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 52a:13",
+        "text": "בעא מיניה אביי מרבה נתן לה גט ואמר הרי את",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0148",
+      "original_start": {
+        "ref": "Yevamot 53a:5",
+        "text": "חלץ ועשה מאמר ונתן גט ובעל וכו': וניתני נמי אין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 53a:5",
+        "text": "חלץ ועשה מאמר ונתן גט ובעל וכו': וניתני נמי אין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0149",
+      "original_start": {
+        "ref": "Yevamot 53a:6",
+        "text": "אחד יבמה אחת אחד שתי יבמות: מתני' דלא כבן עזאי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 53a:6",
+        "text": "אחד יבמה אחת אחד שתי יבמות: מתני' דלא כבן עזאי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0150",
+      "original_start": {
+        "ref": "Yevamot 53a:7",
+        "text": "כיצד מאמר לזו וכו': לימא מסייע ליה לשמואל דאמר שמואל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 53a:7",
+        "text": "כיצד מאמר לזו וכו': לימא מסייע ליה לשמואל דאמר שמואל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0151",
+      "original_start": {
+        "ref": "Yevamot 53a:9",
+        "text": "גט לזו וגט לזו כו': לימא מסייע ליה לרבה בר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 53a:9",
+        "text": "גט לזו וגט לזו כו': לימא מסייע ליה לרבה בר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0152",
+      "original_start": {
+        "ref": "Yevamot 53a:10",
+        "text": "גט לזו וחלץ לזו: לימא מסייע ליה לשמואל ותהוי תיובתא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 53a:10",
+        "text": "גט לזו וחלץ לזו: לימא מסייע ליה לשמואל ותהוי תיובתא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0153",
+      "original_start": {
+        "ref": "Yevamot 53a:11",
+        "text": "חלץ וחלץ או חלץ וכו': וליתני נמי אין אחר ביאה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 53a:11",
+        "text": "חלץ וחלץ או חלץ וכו': וליתני נמי אין אחר ביאה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0154",
+      "original_start": {
+        "ref": "Yevamot 53a:12",
+        "text": "בין יבם אחד לשתי יבמות כו': בשלמא לרבי יוחנן דאמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 53a:12",
+        "text": "בין יבם אחד לשתי יבמות כו': בשלמא לרבי יוחנן דאמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0155",
+      "original_start": {
+        "ref": "Yevamot 53b:1",
+        "text": "חלץ ועשה מאמר ונתן וכו': בשלמא חלץ ועשה מאמר איצטריך"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 53b:1",
+        "text": "חלץ ועשה מאמר ונתן וכו': בשלמא חלץ ועשה מאמר איצטריך",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0156",
+      "original_start": {
+        "ref": "Yevamot 53b:4",
+        "text": "בזמן שהיא וכו': מתניתין דלא כי האי תנא דתניא אבא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 53b:4",
+        "text": "בזמן שהיא וכו': מתניתין דלא כי האי תנא דתניא אבא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0157",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 53b:9",
+        "text": "וכן הבא על אחת מכל העריות שבתורה או פסולות כגון"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 53b:9",
+        "text": "וכן הבא על אחת מכל העריות שבתורה או פסולות כגון",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0160",
+      "original_start": {
+        "ref": "Yevamot 54a:1",
+        "text": "נפל מן הגג ונתקע חייב בארבעה דברים וביבמתו לא קנה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 54a:1",
+        "text": "נפל מן הגג ונתקע חייב בארבעה דברים וביבמתו לא קנה",
+        "word_index": 9
+      },
+      "word_index": 9
+    },
+    {
+      "boundary_id": "sugya-0158",
+      "original_start": {
+        "ref": "Yevamot 54a:3",
+        "text": "מנא הני מילי דתנו רבנן (דברים כה, ה) יבמה יבא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 54a:3",
+        "text": "מנא הני מילי דתנו רבנן (דברים כה, ה) יבמה יבא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0159",
+      "original_start": {
+        "ref": "Yevamot 54a:7",
+        "text": "אמר רב יהודה ישן לא קנה ביבמתו דאמר קרא יבמה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 54a:7",
+        "text": "אמר רב יהודה ישן לא קנה ביבמתו דאמר קרא יבמה",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0161",
+      "original_start": {
+        "ref": "Yevamot 54a:11",
+        "text": "אמר עולא מנין להעראה מן התורה שנאמר (ויקרא כ, יח"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 54a:11",
+        "text": "אמר עולא מנין להעראה מן התורה שנאמר (ויקרא כ, יח",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0162",
+      "original_start": {
+        "ref": "Yevamot 56a:2",
+        "text": "אחד המערה ואחד הגומר קנה: מאי קנה רב אמר קנה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 56a:2",
+        "text": "אחד המערה ואחד הגומר קנה: מאי קנה רב אמר קנה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0163",
+      "original_start": {
+        "ref": "Yevamot 56a:18",
+        "text": "וכן הבא על אחת מכל העריות: אמר רב עמרם הא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 56a:18",
+        "text": "וכן הבא על אחת מכל העריות: אמר רב עמרם הא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0164",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 56b:13",
+        "text": "מתני׳ אלמנה לכהן גדול גרושה וחלוצה לכהן הדיוט מן האירוסין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 56b:13",
+        "text": "מתני׳ אלמנה לכהן גדול גרושה וחלוצה לכהן הדיוט מן האירוסין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0165",
+      "original_start": {
+        "ref": "Yevamot 58b:4",
+        "text": "רב פפא אמר האי תנא הוא דתניא אין מקנין לה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 58b:4",
+        "text": "רב פפא אמר האי תנא הוא דתניא אין מקנין לה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0166",
+      "original_start": {
+        "ref": "Yevamot 58b:6",
+        "text": "שלח רב חנינא משמיה דרבי יוחנן העושה מאמר ביבמתו [ויש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 58b:6",
+        "text": "שלח רב חנינא משמיה דרבי יוחנן העושה מאמר ביבמתו [ויש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0167",
+      "original_start": {
+        "ref": "Yevamot 58b:12",
+        "text": "נתארמלו או נתגרשו וכו': בעא מיניה רבי חייא בר יוסף"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 58b:12",
+        "text": "נתארמלו או נתגרשו וכו': בעא מיניה רבי חייא בר יוסף",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0168",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 59a:7",
+        "text": "מתני׳ כהן גדול לא ישא אלמנה בין אלמנה מן האירוסין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 59a:7",
+        "text": "מתני׳ כהן גדול לא ישא אלמנה בין אלמנה מן האירוסין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0169",
+      "original_start": {
+        "ref": "Yevamot 59a:7",
+        "text": "ולא ישא את הבוגרת ר' אלעזר ור' שמעון מכשירין בבוגרת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 59a:7",
+        "text": "ולא ישא את הבוגרת ר' אלעזר ור' שמעון מכשירין בבוגרת",
+        "word_index": 14
+      },
+      "word_index": 14
+    },
+    {
+      "boundary_id": "sugya-0170",
+      "original_start": {
+        "ref": "Yevamot 59a:13",
+        "text": "אמר רב יהודה אמר רב נבעלה שלא כדרכה פסולה לכהונה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 59a:13",
+        "text": "אמר רב יהודה אמר רב נבעלה שלא כדרכה פסולה לכהונה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0171",
+      "original_start": {
+        "ref": "Yevamot 59b:6",
+        "text": "אמר רב שימי בר חייא נבעלה לבהמה כשרה לכהונה תניא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 59b:6",
+        "text": "אמר רב שימי בר חייא נבעלה לבהמה כשרה לכהונה תניא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0172",
+      "original_start": {
+        "ref": "Yevamot 59b:10",
+        "text": "אנוסת עצמו ומפותת עצמו לא ישא ואם נשא נשוי אנוסת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 59b:10",
+        "text": "אנוסת עצמו ומפותת עצמו לא ישא ואם נשא נשוי אנוסת",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0173",
+      "original_start": {
+        "ref": "Yevamot 60a:11",
+        "text": "תנו רבנן אחותו ארוסה רבי מאיר ור' יהודה אומרים מטמא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 60a:11",
+        "text": "תנו רבנן אחותו ארוסה רבי מאיר ור' יהודה אומרים מטמא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0174",
+      "original_start": {
+        "ref": "Yevamot 60b:6",
+        "text": "תניא ר' שמעון בן יוחי אומר גיורת פחותה מבת שלש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 60b:6",
+        "text": "תניא ר' שמעון בן יוחי אומר גיורת פחותה מבת שלש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0175",
+      "original_start": {
+        "ref": "Yevamot 60b:20",
+        "text": "וכן היה ר\"ש בן יוחאי אומר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 60b:20",
+        "text": "וכן היה ר\"ש בן יוחאי אומר",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0176",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 61a:6",
+        "text": "מתני׳ אירס את האלמנה ונתמנה להיות כהן גדול יכנוס ומעשה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 61a:6",
+        "text": "מתני׳ אירס את האלמנה ונתמנה להיות כהן גדול יכנוס ומעשה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0177",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 61a:9",
+        "text": "מתני׳ כהן גדול שמת אחיו חולץ ולא מייבם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 61a:9",
+        "text": "מתני׳ כהן גדול שמת אחיו חולץ ולא מייבם",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0178",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 61a:12",
+        "text": "מתני׳ כהן הדיוט לא ישא אילונית אלא א\"כ יש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 61a:12",
+        "text": "מתני׳ כהן הדיוט לא ישא אילונית אלא א\"כ יש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0179",
+      "original_start": {
+        "ref": "Yevamot 61b:3",
+        "text": "תניא רבי אליעזר אומר כהן לא ישא את הקטנה אמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 61b:3",
+        "text": "תניא רבי אליעזר אומר כהן לא ישא את הקטנה אמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0180",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 61b:15",
+        "text": "מתני׳ לא יבטל אדם מפריה ורביה אלא א\"כ יש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 61b:15",
+        "text": "מתני׳ לא יבטל אדם מפריה ורביה אלא א\"כ יש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0181",
+      "original_start": {
+        "ref": "Yevamot 61b:18",
+        "text": "בית שמאי אומרים שני זכרים: מאי טעמייהו דבית שמאי ילפינן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 61b:18",
+        "text": "בית שמאי אומרים שני זכרים: מאי טעמייהו דבית שמאי ילפינן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0182",
+      "original_start": {
+        "ref": "Yevamot 62a:6",
+        "text": "תניא רבי נתן אומר ב\"ש אומרים שני זכרים ושתי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 62a:6",
+        "text": "תניא רבי נתן אומר ב\"ש אומרים שני זכרים ושתי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0183",
+      "original_start": {
+        "ref": "Yevamot 62a:9",
+        "text": "איתמר היו לו בנים בהיותו עובד כוכבים ונתגייר ר' יוחנן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 62a:9",
+        "text": "איתמר היו לו בנים בהיותו עובד כוכבים ונתגייר ר' יוחנן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0184",
+      "original_start": {
+        "ref": "Yevamot 62a:16",
+        "text": "איתמר היו לו בנים ומתו רב הונא אמר קיים פריה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 62a:16",
+        "text": "איתמר היו לו בנים ומתו רב הונא אמר קיים פריה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0185",
+      "original_start": {
+        "ref": "Yevamot 62b:8",
+        "text": "מתניתין דלאו כרבי יהושע דתניא רבי יהושע אומר נשא אדם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 62b:8",
+        "text": "מתניתין דלאו כרבי יהושע דתניא רבי יהושע אומר נשא אדם",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0186",
+      "original_start": {
+        "ref": "Yevamot 62b:13",
+        "text": "אמר רבי תנחום א\"ר חנילאי כל אדם שאין לו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 62b:13",
+        "text": "אמר רבי תנחום א\"ר חנילאי כל אדם שאין לו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0187",
+      "original_start": {
+        "ref": "Yevamot 63b:16",
+        "text": "תניא רבי אליעזר אומר כל מי שאין עוסק בפריה ורביה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 63b:16",
+        "text": "תניא רבי אליעזר אומר כל מי שאין עוסק בפריה ורביה",
+        "word_index": 23
+      },
+      "word_index": 23
+    },
+    {
+      "boundary_id": "sugya-0188",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 64a:3",
+        "text": "מתני׳ נשא אשה ושהה עמה עשר שנים ולא ילדה אינו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 64a:3",
+        "text": "מתני׳ נשא אשה ושהה עמה עשר שנים ולא ילדה אינו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0189",
+      "original_start": {
+        "ref": "Yevamot 64b:8",
+        "text": "גירשה מותרת וכו': שני אין שלישי לא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 64b:8",
+        "text": "גירשה מותרת וכו': שני אין שלישי לא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0190",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 65b:3",
+        "text": "מתני׳ האיש מצווה על פריה ורביה אבל לא האשה רבי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 65b:3",
+        "text": "מתני׳ האיש מצווה על פריה ורביה אבל לא האשה רבי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0191",
+      "original_start": {
+        "ref": "Yevamot 65b:3",
+        "text": "יוחנן בן ברוקה אומר על שניהם הוא אומר (בראשית א"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 65b:3",
+        "text": "יוחנן בן ברוקה אומר על שניהם הוא אומר (בראשית א",
+        "word_index": 10
+      },
+      "word_index": 10
+    },
+    {
+      "boundary_id": "sugya-0192",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 66a:6",
+        "text": "בת ישראל שניסת לכהן והכניסה לו עבדים בין עבדי מלוג"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 66a:6",
+        "text": "בת ישראל שניסת לכהן והכניסה לו עבדים בין עבדי מלוג",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0193",
+      "original_start": {
+        "ref": "Yevamot 66a:18",
+        "text": "איתמר המכנסת שום לבעלה היא אומרת כלי אני נוטלת והוא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 66a:18",
+        "text": "איתמר המכנסת שום לבעלה היא אומרת כלי אני נוטלת והוא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0194",
+      "original_start": {
+        "ref": "Yevamot 66b:8",
+        "text": "ההיא איתתא דעיילה ליה לגברא איצטלא דמילתא בכתובתה שכיב שקלוה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 66b:8",
+        "text": "ההיא איתתא דעיילה ליה לגברא איצטלא דמילתא בכתובתה שכיב שקלוה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0195",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 67a:4",
+        "text": "מתני׳ בת ישראל שניסת לכהן ומת והניחה מעוברת לא יאכלו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 67a:4",
+        "text": "מתני׳ בת ישראל שניסת לכהן ומת והניחה מעוברת לא יאכלו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0196",
+      "original_start": {
+        "ref": "Yevamot 67a:10",
+        "text": "אמר רב יהודה אמר שמואל זו דברי ר' יוסי אבל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 67a:10",
+        "text": "אמר רב יהודה אמר שמואל זו דברי ר' יוסי אבל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0197",
+      "original_start": {
+        "ref": "Yevamot 67a:13",
+        "text": "הניח בנים אלו ואלו אוכלים הניחה מעוברת אלו ואלו אין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 67a:13",
+        "text": "הניח בנים אלו ואלו אוכלים הניחה מעוברת אלו ואלו אין",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0198",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 67b:10",
+        "text": "מתני׳ העובר והיבם והאירוסין והחרש ובן תשע שנים ויום אחד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 67b:10",
+        "text": "מתני׳ העובר והיבם והאירוסין והחרש ובן תשע שנים ויום אחד",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0199",
+      "original_start": {
+        "ref": "Yevamot 68a:3",
+        "text": "ובן תשע שנים וכו': קס\"ד בשומרת יבם לבן תשע"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 68a:3",
+        "text": "ובן תשע שנים וכו': קס\"ד בשומרת יבם לבן תשע",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0200",
+      "original_start": {
+        "ref": "Yevamot 68a:6",
+        "text": "בן תשע שנים ויום אחד גר עמוני ומואבי מצרי ואדומי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 68a:6",
+        "text": "בן תשע שנים ויום אחד גר עמוני ומואבי מצרי ואדומי",
+        "word_index": 14
+      },
+      "word_index": 14
+    },
+    {
+      "boundary_id": "sugya-0201",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 69b:4",
+        "text": "כהן גדול פעמים שהוא פוסל כיצד בת כהן לישראל וילדה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 69b:4",
+        "text": "כהן גדול פעמים שהוא פוסל כיצד בת כהן לישראל וילדה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0202",
+      "original_start": {
+        "ref": "Yevamot 69b:12",
+        "text": "הבא על ארוסתו בבית חמיו רב אמר הולד ממזר ושמואל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 69b:12",
+        "text": "הבא על ארוסתו בבית חמיו רב אמר הולד ממזר ושמואל",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0203",
+      "original_start": {
+        "ref": "Yevamot 70a:10",
+        "text": "ג פעמים שפוסל: ת\"ר הריני כפרת בן בתי כוזא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 70a:10",
+        "text": "ג פעמים שפוסל: ת\"ר הריני כפרת בן בתי כוזא",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0204",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 70a:14",
+        "text": "ואי זהו פצוע דכא כל שנפצעו הביצים שלו ואפילו אחת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 70a:14",
+        "text": "ואי זהו פצוע דכא כל שנפצעו הביצים שלו ואפילו אחת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0205",
+      "original_start": {
+        "ref": "Yevamot 71a:5",
+        "text": "אמר מר ר\"ע אומר אינו צריך הרי הוא אומר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 71a:5",
+        "text": "אמר מר ר\"ע אומר אינו צריך הרי הוא אומר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0206",
+      "original_start": {
+        "ref": "Yevamot 71a:15",
+        "text": "בעי רב חמא בר עוקבא קטן ערל מהו לסוכו בשמן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 71a:15",
+        "text": "בעי רב חמא בר עוקבא קטן ערל מהו לסוכו בשמן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0207",
+      "original_start": {
+        "ref": "Yevamot 71b:10",
+        "text": "אמר ר' יוחנן משום רבי בנאה ערל מקבל הזאה שכן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 71b:10",
+        "text": "אמר ר' יוחנן משום רבי בנאה ערל מקבל הזאה שכן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0208",
+      "original_start": {
+        "ref": "Yevamot 71b:14",
+        "text": "אמר רבה בר יצחק אמר רב לא ניתנה פריעת מילה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 71b:14",
+        "text": "אמר רבה בר יצחק אמר רב לא ניתנה פריעת מילה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0209",
+      "original_start": {
+        "ref": "Yevamot 72a:5",
+        "text": "הונא דבר תורה משוך אוכל בתרומה ומדבריהם גזרו עליו מפני"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 72a:5",
+        "text": "הונא דבר תורה משוך אוכל בתרומה ומדבריהם גזרו עליו מפני",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0210",
+      "original_start": {
+        "ref": "Yevamot 72a:12",
+        "text": "אמר מר טומטום אינו אוכל בתרומה נשיו ועבדיו אוכלים נשיו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 72a:12",
+        "text": "אמר מר טומטום אינו אוכל בתרומה נשיו ועבדיו אוכלים נשיו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0211",
+      "original_start": {
+        "ref": "Yevamot 72b:8",
+        "text": "אמר רבי אלעזר ערל שהזה הזאתו כשרה מידי דהוה אטבול"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 72b:8",
+        "text": "אמר רבי אלעזר ערל שהזה הזאתו כשרה מידי דהוה אטבול",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0212",
+      "original_start": {
+        "ref": "Yevamot 73a:2",
+        "text": "בעו מיניה מרב ששת ערל מהו במעשר כי היכי דיליף"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 73a:2",
+        "text": "בעו מיניה מרב ששת ערל מהו במעשר כי היכי דיליף",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0213",
+      "original_start": {
+        "ref": "Yevamot 74a:19",
+        "text": "וכל הטמאים כו': מנא הני מילי א\"ר יוחנן משום"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 74a:19",
+        "text": "וכל הטמאים כו': מנא הני מילי א\"ר יוחנן משום",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0214",
+      "original_start": {
+        "ref": "Yevamot 74b:7",
+        "text": "תלתא קראי כתיבי כתיב (ויקרא כב, ו) ולא יאכל מן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 74b:7",
+        "text": "תלתא קראי כתיבי כתיב (ויקרא כב, ו) ולא יאכל מן",
+        "word_index": 5
+      },
+      "word_index": 5
+    },
+    {
+      "boundary_id": "sugya-0215",
+      "original_start": {
+        "ref": "Yevamot 75a:13",
+        "text": "פצוע דכא וכו': מאן תנא משתמרת לביאה פסולה דאורייתא אכלה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 75a:13",
+        "text": "פצוע דכא וכו': מאן תנא משתמרת לביאה פסולה דאורייתא אכלה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0216",
+      "original_start": {
+        "ref": "Yevamot 75a:17",
+        "text": "איזהו פצוע דכא כל שנפצעו ביצים שלו ואפילו אחת מהן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 75a:17",
+        "text": "איזהו פצוע דכא כל שנפצעו ביצים שלו ואפילו אחת מהן",
+        "word_index": 4
+      },
+      "word_index": 4
+    },
+    {
+      "boundary_id": "sugya-0217",
+      "original_start": {
+        "ref": "Yevamot 75b:2",
+        "text": "אמר רב יהודה אמר שמואל פצוע דכא בידי שמים כשר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 75b:2",
+        "text": "אמר רב יהודה אמר שמואל פצוע דכא בידי שמים כשר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0218",
+      "original_start": {
+        "ref": "Yevamot 75b:4",
+        "text": "אמר רבא פצוע בכולן דך בכולן כרות בכולן פצוע בכולן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 75b:4",
+        "text": "אמר רבא פצוע בכולן דך בכולן כרות בכולן פצוע בכולן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0219",
+      "original_start": {
+        "ref": "Yevamot 75b:5",
+        "text": "אמר ליה ההוא מרבנן לרבא ממאי דהאי פצוע דכא באותו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 75b:5",
+        "text": "אמר ליה ההוא מרבנן לרבא ממאי דהאי פצוע דכא באותו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0220",
+      "original_start": {
+        "ref": "Yevamot 75b:12",
+        "text": "ואם נשתייר מעטרה כו': יתיב רבינא וקמיבעיא ליה מלא החוט"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 75b:12",
+        "text": "ואם נשתייר מעטרה כו': יתיב רבינא וקמיבעיא ליה מלא החוט",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0221",
+      "original_start": {
+        "ref": "Yevamot 76a:6",
+        "text": "ניקב פסול מפני שהוא שותת נסתם כשר מפני שהוא מוליד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 76a:6",
+        "text": "ניקב פסול מפני שהוא שותת נסתם כשר מפני שהוא מוליד",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0222",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 76a:10",
+        "text": "מתני׳ פצוע דכא וכרות שפכה מותרין בגיורת ומשוחררת ואינן אסורין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 76a:10",
+        "text": "מתני׳ פצוע דכא וכרות שפכה מותרין בגיורת ומשוחררת ואינן אסורין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0223",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 76b:8",
+        "text": "מתני׳ עמוני ומואבי אסורים ואיסורן איסור עולם אבל נקבותיהם מותרות"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 76b:8",
+        "text": "מתני׳ עמוני ומואבי אסורים ואיסורן איסור עולם אבל נקבותיהם מותרות",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0224",
+      "original_start": {
+        "ref": "Yevamot 77a:5",
+        "text": "דרש רבא מאי דכתיב (תהלים קטז, טז) פתחת למוסרי אמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 77a:5",
+        "text": "דרש רבא מאי דכתיב (תהלים קטז, טז) פתחת למוסרי אמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0225",
+      "original_start": {
+        "ref": "Yevamot 77a:8",
+        "text": "אמר עולא א\"ר יוחנן בת גר עמוני כשרה לכהונה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 77a:8",
+        "text": "אמר עולא א\"ר יוחנן בת גר עמוני כשרה לכהונה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0226",
+      "original_start": {
+        "ref": "Yevamot 77b:13",
+        "text": "מצרי ואדומי אינן אסורין וכו': מאי תשובה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 77b:13",
+        "text": "מצרי ואדומי אינן אסורין וכו': מאי תשובה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0227",
+      "original_start": {
+        "ref": "Yevamot 78a:4",
+        "text": "אם נאמר בנים למה נאמר דורות ואם נאמר דורות למה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 78a:4",
+        "text": "אם נאמר בנים למה נאמר דורות ואם נאמר דורות למה",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0228",
+      "original_start": {
+        "ref": "Yevamot 78a:11",
+        "text": "אמר רבה בר בר חנה א\"ר יוחנן מצרי שני"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 78a:11",
+        "text": "אמר רבה בר בר חנה א\"ר יוחנן מצרי שני",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0229",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 78b:5",
+        "text": "מתני׳ ממזרין ונתינין אסורין ואיסורן איסור עולם אחד זכרים ואחד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 78b:5",
+        "text": "מתני׳ ממזרין ונתינין אסורין ואיסורן איסור עולם אחד זכרים ואחד",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0230",
+      "original_start": {
+        "ref": "Yevamot 78b:13",
+        "text": "אמר רב חנא בר אדא נתינים דוד גזר עליהם שנאמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 78b:13",
+        "text": "אמר רב חנא בר אדא נתינים דוד גזר עליהם שנאמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0231",
+      "original_start": {
+        "ref": "Yevamot 79b:9",
+        "text": "מכדי שמעינן לר\"ע דאמר חייבי לאוין כחייבי כריתות דמו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 79b:9",
+        "text": "מכדי שמעינן לר\"ע דאמר חייבי לאוין כחייבי כריתות דמו",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0232",
+      "original_start": {
+        "ref": "Yevamot 80a:6",
+        "text": "אליעזר אומר לא כי וכו': ורמינהו בן עשרים שנה ולא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 80a:6",
+        "text": "אליעזר אומר לא כי וכו': ורמינהו בן עשרים שנה ולא",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0233",
+      "original_start": {
+        "ref": "Yevamot 81a:3",
+        "text": "סריס חמה כהן שנשא בת ישראל מאכילה בתרומה רבי יוסי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 81a:3",
+        "text": "סריס חמה כהן שנשא בת ישראל מאכילה בתרומה רבי יוסי",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0234",
+      "original_start": {
+        "ref": "Yevamot 83b:9",
+        "text": "אמר רב שמואל בר יהודה א\"ר אבא אחוה דר"
+      },
+      "reason": "Rav introduction continues onto the next daf",
+      "selected_start": {
+        "ref": "Yevamot 82b:12",
+        "text": "אמר רב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0235",
+      "original_start": {
+        "ref": "Yevamot 83b:6",
+        "text": "יהודה אומר טומטום וכו': א\"ר אמי מאי עביד ליה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 83b:6",
+        "text": "יהודה אומר טומטום וכו': א\"ר אמי מאי עביד ליה",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0236",
+      "original_start": {
+        "ref": "Yevamot 83b:9",
+        "text": "אמר רב שמואל בר יהודה א\"ר אבא אחוה דר"
+      },
+      "reason": "Distinct later amoraic discussion",
+      "selected_start": {
+        "ref": "Yevamot 83b:9",
+        "text": "אמר רב שמואל בר יהודה א\"ר אבא אחוה דר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0237",
+      "original_start": {
+        "ref": "Yevamot 83b:13",
+        "text": "אמר רב שזבי אמר רב חסדא לא לכל א\"ר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 83b:13",
+        "text": "אמר רב שזבי אמר רב חסדא לא לכל א\"ר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0238",
+      "original_start": {
+        "ref": "Yevamot 84a:3",
+        "text": "ר' אליעזר אומר חייבין עליו סקילה כזכר: תניא א\"ר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 84a:3",
+        "text": "ר' אליעזר אומר חייבין עליו סקילה כזכר: תניא א\"ר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0239",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 84a:10",
+        "text": "שניות מד\"ס שנייה לבעל ולא שנייה ליבם אסורה לבעל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 84a:10",
+        "text": "שניות מד\"ס שנייה לבעל ולא שנייה ליבם אסורה לבעל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0240",
+      "original_start": {
+        "ref": "Yevamot 84b:3",
+        "text": "מתקיף לה רב פפא אם איתא להא דכי אתא רב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 84b:3",
+        "text": "מתקיף לה רב פפא אם איתא להא דכי אתא רב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0241",
+      "original_start": {
+        "ref": "Yevamot 84b:12",
+        "text": "אמר רב יהודה אמר רב לא הוזהרו כשרות להנשא לפסולין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 84b:12",
+        "text": "אמר רב יהודה אמר רב לא הוזהרו כשרות להנשא לפסולין",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0242",
+      "original_start": {
+        "ref": "Yevamot 85a:7",
+        "text": "שניות מדברי סופרים וכו': בעו מיניה בני בירי מרב ששת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 85a:7",
+        "text": "שניות מדברי סופרים וכו': בעו מיניה בני בירי מרב ששת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0243",
+      "original_start": {
+        "ref": "Yevamot 85a:11",
+        "text": "בעא מיניה רבי אלעזר מרבי יוחנן אלמנה לכ\"ג גרושה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 85a:11",
+        "text": "בעא מיניה רבי אלעזר מרבי יוחנן אלמנה לכ\"ג גרושה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0244",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 85b:11",
+        "text": "מתני׳ בת ישראל מאורסת לכהן מעוברת מכהן שומרת יבם לכהן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 85b:11",
+        "text": "מתני׳ בת ישראל מאורסת לכהן מעוברת מכהן שומרת יבם לכהן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0245",
+      "original_start": {
+        "ref": "Yevamot 86a:14",
+        "text": "תנו רבנן תרומה לכהן ומעשר ראשון ללוי דברי רבי עקיבא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 86a:14",
+        "text": "תנו רבנן תרומה לכהן ומעשר ראשון ללוי דברי רבי עקיבא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0246",
+      "original_start": {
+        "ref": "Yevamot 86b:4",
+        "text": "איתמר מפני מה קנסו לוים במעשר פליגי בה רבי יונתן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 86b:4",
+        "text": "איתמר מפני מה קנסו לוים במעשר פליגי בה רבי יונתן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0247",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 87a:1",
+        "text": "בת כהן שניסת לישראל לא תאכל בתרומה מת ולה הימנו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 87a:1",
+        "text": "בת כהן שניסת לישראל לא תאכל בתרומה מת ולה הימנו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0248",
+      "original_start": {
+        "ref": "Yevamot 87a:5",
+        "text": "תנו רבנן כשהיא חוזרת חוזרת לתרומה ואינה חוזרת לחזה ושוק"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 87a:5",
+        "text": "תנו רבנן כשהיא חוזרת חוזרת לתרומה ואינה חוזרת לחזה ושוק",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0249",
+      "original_start": {
+        "ref": "Yevamot 87a:12",
+        "text": "בת כהן שניסת לישראל וכו': ת\"ר ושבה אל בית"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 87a:12",
+        "text": "בת כהן שניסת לישראל וכו': ת\"ר ושבה אל בית",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0250",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 87b:14",
+        "text": "ואם ניסת שלא ברשות מותרת לחזור לו ניסת על פי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 87b:14",
+        "text": "ואם ניסת שלא ברשות מותרת לחזור לו ניסת על פי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0251",
+      "original_start": {
+        "ref": "Yevamot 88a:12",
+        "text": "תצא מזה ומזה וכו': אמר רב לא שנו אלא שניסת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 88a:12",
+        "text": "תצא מזה ומזה וכו': אמר רב לא שנו אלא שניסת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0252",
+      "original_start": {
+        "ref": "Yevamot 88b:10",
+        "text": "אמר שמואל לא שנו אלא שלא מכחשתו אבל מכחשתו לא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 88b:10",
+        "text": "אמר שמואל לא שנו אלא שלא מכחשתו אבל מכחשתו לא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0253",
+      "original_start": {
+        "ref": "Yevamot 88b:15",
+        "text": "צריכה גט מזה ומזה: בשלמא מראשון תבעי גט אלא משני"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 88b:15",
+        "text": "צריכה גט מזה ומזה: בשלמא מראשון תבעי גט אלא משני",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0254",
+      "original_start": {
+        "ref": "Yevamot 89a:3",
+        "text": "אין לה כתובה: מאי טעמא תקינו לה רבנן כתובה כדי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 89a:3",
+        "text": "אין לה כתובה: מאי טעמא תקינו לה רבנן כתובה כדי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0255",
+      "original_start": {
+        "ref": "Yevamot 89a:5",
+        "text": "נטלה מזה ומזה: פשיטא מהו דתימא כיון דתפשה לא מפקינן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 89a:5",
+        "text": "נטלה מזה ומזה: פשיטא מהו דתימא כיון דתפשה לא מפקינן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0256",
+      "original_start": {
+        "ref": "Yevamot 90b:12",
+        "text": "ולא זה וזה מטמאין לה: מנלן דכתיב (ויקרא כא, ב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 90b:12",
+        "text": "ולא זה וזה מטמאין לה: מנלן דכתיב (ויקרא כא, ב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0257",
+      "original_start": {
+        "ref": "Yevamot 91a:7",
+        "text": "ר' יוסי אומר כתובתה על נכסי בעלה וכו': אמר רב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 91a:7",
+        "text": "ר' יוסי אומר כתובתה על נכסי בעלה וכו': אמר רב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0258",
+      "original_start": {
+        "ref": "Yevamot 91a:13",
+        "text": "נשאת שלא ברשות וכו': אמר רב הונא אמר רב הכי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 91a:13",
+        "text": "נשאת שלא ברשות וכו': אמר רב הונא אמר רב הכי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0259",
+      "original_start": {
+        "ref": "Yevamot 91b:13",
+        "text": "אמר רב אשי ולקלא לא חיישינן הי קלא אילימא קלא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 91b:13",
+        "text": "אמר רב אשי ולקלא לא חיישינן הי קלא אילימא קלא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0260",
+      "original_start": {
+        "ref": "Yevamot 92a:2",
+        "text": "ניסת ע\"פ ב\"ד תצא וכו': אמר זעירי ליתא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 92a:2",
+        "text": "ניסת ע\"פ ב\"ד תצא וכו': אמר זעירי ליתא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0261",
+      "original_start": {
+        "ref": "Yevamot 92a:8",
+        "text": "הורוה ב\"ד להנשא כו': מאי קלקלה ר' אליעזר אומר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 92a:8",
+        "text": "הורוה ב\"ד להנשא כו': מאי קלקלה ר' אליעזר אומר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0262",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 92a:12",
+        "text": "מתני׳ האשה שהלך בעלה ובנה למדינת הים ובאו ואמרו לה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 92a:12",
+        "text": "מתני׳ האשה שהלך בעלה ובנה למדינת הים ובאו ואמרו לה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0263",
+      "original_start": {
+        "ref": "Yevamot 93b:7",
+        "text": "בעו מיניה מרב ששת עד אחד ביבמה מהו טעמא דעד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 93b:7",
+        "text": "בעו מיניה מרב ששת עד אחד ביבמה מהו טעמא דעד",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0264",
+      "original_start": {
+        "ref": "Yevamot 94a:10",
+        "text": "זה מדרש דרש רבי אלעזר בן מתיא וכו': אמר רב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 94a:10",
+        "text": "זה מדרש דרש רבי אלעזר בן מתיא וכו': אמר רב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0265",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 94b:2",
+        "text": "אמרו לו מתה אשתו ונשא את אחותה ואחר כך אמרו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 94b:2",
+        "text": "אמרו לו מתה אשתו ונשא את אחותה ואחר כך אמרו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0266",
+      "original_start": {
+        "ref": "Yevamot 95b:12",
+        "text": "אמר רב יהודה אמר שמואל הלכה כרבי יוסי מתקיף לה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 95b:12",
+        "text": "אמר רב יהודה אמר שמואל הלכה כרבי יוסי מתקיף לה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0267",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 96a:7",
+        "text": "בן תשע שנים ויום אחד הוא פוסל ע\"י אחין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 96a:7",
+        "text": "בן תשע שנים ויום אחד הוא פוסל ע\"י אחין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0268",
+      "original_start": {
+        "ref": "Yevamot 96a:10",
+        "text": "בן תשע שנים וכו': בן תשע שנים ויום אחד תחלה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 96a:10",
+        "text": "בן תשע שנים וכו': בן תשע שנים ויום אחד תחלה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0269",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 96b:1",
+        "text": "מתני׳ בן ט' שנים ויום אחד שבא על יבמתו ואח"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 96b:1",
+        "text": "מתני׳ בן ט' שנים ויום אחד שבא על יבמתו ואח",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0270",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 96b:5",
+        "text": "מתני׳ בן תשע שנים ויום אחד שבא על יבמתו ומת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 96b:5",
+        "text": "מתני׳ בן תשע שנים ויום אחד שבא על יבמתו ומת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0271",
+      "original_start": {
+        "ref": "Yevamot 97a:3",
+        "text": "אחד בן ט' שנים וכו': ורמינהו בן עשרים שנה שלא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 97a:3",
+        "text": "אחד בן ט' שנים וכו': ורמינהו בן עשרים שנה שלא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0272",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 97a:9",
+        "text": "מתני׳ נושאין על האנוסה ועל המפותה האונס והמפתה על הנשואה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 97a:9",
+        "text": "מתני׳ נושאין על האנוסה ועל המפותה האונס והמפתה על הנשואה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0273",
+      "original_start": {
+        "ref": "Yevamot 97a:12",
+        "text": "מנא הני מילי דת\"ר בכולן נאמר שכיבה וכאן נאמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 97a:12",
+        "text": "מנא הני מילי דת\"ר בכולן נאמר שכיבה וכאן נאמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0274",
+      "original_start": {
+        "ref": "Yevamot 97a:18",
+        "text": "יהודה אוסר באנוסת אביו וכו': אמר רב גידל אמר רב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 97a:18",
+        "text": "יהודה אוסר באנוסת אביו וכו': אמר רב גידל אמר רב",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0275",
+      "original_start": {
+        "ref": "Yevamot 97b:1",
+        "text": "מאב ולא מאם והוא בעלה דאם ואנא ברתה דאנתתיה אמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 97b:1",
+        "text": "מאב ולא מאם והוא בעלה דאם ואנא ברתה דאנתתיה אמר",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0276",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 97b:8",
+        "text": "מתני׳ הגיורת שנתגיירו בניה עמה לא חולצין ולא מייבמין אפילו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 97b:8",
+        "text": "מתני׳ הגיורת שנתגיירו בניה עמה לא חולצין ולא מייבמין אפילו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0277",
+      "original_start": {
+        "ref": "Yevamot 98b:5",
+        "text": "אמר מר נשא אשה ובתה כונס אחת ומוציא אחת לכתחלה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 98b:5",
+        "text": "אמר מר נשא אשה ובתה כונס אחת ומוציא אחת לכתחלה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0278",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 98b:8",
+        "text": "מתני׳ חמש נשים שנתערבו ולדותיהן הגדילו התערובות ונשאו נשים ומתו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 98b:8",
+        "text": "מתני׳ חמש נשים שנתערבו ולדותיהן הגדילו התערובות ונשאו נשים ומתו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0279",
+      "original_start": {
+        "ref": "Yevamot 98b:12",
+        "text": "מקצתן אחין ומקצתן שאין אחין האחין חולצין ושאין אחין מייבמין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 98b:12",
+        "text": "מקצתן אחין ומקצתן שאין אחין האחין חולצין ושאין אחין מייבמין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0280",
+      "original_start": {
+        "ref": "Yevamot 99a:1",
+        "text": "תנו רבנן יש חולץ לאמו מספק לאחותו מספק לבתו מספק"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 99a:1",
+        "text": "תנו רבנן יש חולץ לאמו מספק לאחותו מספק לבתו מספק",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0281",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 99b:7",
+        "text": "כהנת שנתערב וכו': חלק אחד פשיטא אימא חלק כאחד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 99b:7",
+        "text": "כהנת שנתערב וכו': חלק אחד פשיטא אימא חלק כאחד",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0282",
+      "original_start": {
+        "ref": "Yevamot 99b:13",
+        "text": "עשרה אין חולקין להם תרומה בבית הגרנות ואלו הן חרש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 99b:13",
+        "text": "עשרה אין חולקין להם תרומה בבית הגרנות ואלו הן חרש",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0283",
+      "original_start": {
+        "ref": "Yevamot 100a:10",
+        "text": "עליהם חומרי וכו': למאי הלכתא אמר רב פפא למנחתם נקמצת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 100a:10",
+        "text": "עליהם חומרי וכו': למאי הלכתא אמר רב פפא למנחתם נקמצת",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0284",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 100b:2",
+        "text": "היה אחד ישראל ואחד כהן נושא אשה ראויה לכהן ואין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 100b:2",
+        "text": "היה אחד ישראל ואחד כהן נושא אשה ראויה לכהן ואין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0285",
+      "original_start": {
+        "ref": "Yevamot 100b:7",
+        "text": "אמר שמואל עשרה כהנים עומדים ופירש אחד מהם ובעל הולד"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 100b:7",
+        "text": "אמר שמואל עשרה כהנים עומדים ופירש אחד מהם ובעל הולד",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0286",
+      "original_start": {
+        "ref": "Yevamot 101a:1",
+        "text": "היו שניהם כהנים וכו': תנו רבנן הכה זה וחזר והכה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 101a:1",
+        "text": "היו שניהם כהנים וכו': תנו רבנן הכה זה וחזר והכה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0287",
+      "original_start": {
+        "ref": "Yevamot 101a:6",
+        "text": "ואם היו שניהם במשמר כו': מאי שנא שני משמרות דלא"
+      },
+      "reason": "First placeholder heading opens at ועולה במשמרו",
+      "selected_start": {
+        "ref": "Yevamot 101a:4",
+        "text": "ועולה במשמרו וכו': וכי מאחר דאינו חולק למה עולה למה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0288",
+      "original_start": {
+        "ref": "Yevamot 101a:6",
+        "text": "ואם היו שניהם במשמר כו': מאי שנא שני משמרות דלא"
+      },
+      "reason": "Second placeholder heading opens at ואם היו",
+      "selected_start": {
+        "ref": "Yevamot 101a:6",
+        "text": "ואם היו שניהם במשמר כו': מאי שנא שני משמרות דלא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0289",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 101a:10",
+        "text": "מן הארכובה ולמטה חליצה כשרה מן הארכובה ולמעלה חליצה פסולה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 101a:10",
+        "text": "מן הארכובה ולמטה חליצה כשרה מן הארכובה ולמעלה חליצה פסולה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0290",
+      "original_start": {
+        "ref": "Yevamot 101b:14",
+        "text": "אמר רבא צריכי דייני למיקבע דוכתא דכתיב (דברים כה, ז"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 101b:14",
+        "text": "אמר רבא צריכי דייני למיקבע דוכתא דכתיב (דברים כה, ז",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0291",
+      "original_start": {
+        "ref": "Yevamot 102a:1",
+        "text": "גר דן את חבירו דבר תורה שנאמר (דברים יז, טו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 102a:1",
+        "text": "גר דן את חבירו דבר תורה שנאמר (דברים יז, טו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0292",
+      "original_start": {
+        "ref": "Yevamot 102a:3",
+        "text": "אמר רבה אמר רב כהנא אמר רב אם יבא אליהו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 102a:3",
+        "text": "אמר רבה אמר רב כהנא אמר רב אם יבא אליהו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0293",
+      "original_start": {
+        "ref": "Yevamot 102b:2",
+        "text": "אמר רב יהודה אמר רב יבמה שהגדילה בין האחין מותרת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 102b:2",
+        "text": "אמר רב יהודה אמר רב יבמה שהגדילה בין האחין מותרת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0294",
+      "original_start": {
+        "ref": "Yevamot 102b:5",
+        "text": "אמר רב יהודה אמר רב סנדל התפור בפשתן אין חולצין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 102b:5",
+        "text": "אמר רב יהודה אמר רב סנדל התפור בפשתן אין חולצין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0295",
+      "original_start": {
+        "ref": "Yevamot 102b:16",
+        "text": "באנפיליא חליצתה פסולה כו': למימרא דאנפיליא לאו מנעל הוא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 102b:16",
+        "text": "באנפיליא חליצתה פסולה כו': למימרא דאנפיליא לאו מנעל הוא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0296",
+      "original_start": {
+        "ref": "Yevamot 103a:7",
+        "text": "אמר אמימר האי מאן דחליץ צריך למדחסיה לכרעיה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 103a:7",
+        "text": "אמר אמימר האי מאן דחליץ צריך למדחסיה לכרעיה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0297",
+      "original_start": {
+        "ref": "Yevamot 103a:11",
+        "text": "מן הארכובה ולמטה כו': ורמינהי רגלים פרט לבעלי קבין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 103a:11",
+        "text": "מן הארכובה ולמטה כו': ורמינהי רגלים פרט לבעלי קבין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0298",
+      "original_start": {
+        "ref": "Yevamot 103a:14",
+        "text": "מן הארכובה ולמעלה: מתיב רב כהנא (דברים כח, נז) ובשליתה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 103a:14",
+        "text": "מן הארכובה ולמעלה: מתיב רב כהנא (דברים כח, נז) ובשליתה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0299",
+      "original_start": {
+        "ref": "Yevamot 103b:4",
+        "text": "חלצה במנעל שאינו שלו וכו': תנו רבנן נעלו אין לי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 103b:4",
+        "text": "חלצה במנעל שאינו שלו וכו': תנו רבנן נעלו אין לי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0300",
+      "original_start": {
+        "ref": "Yevamot 103b:8",
+        "text": "סנדל של עץ: מאן תנא אמר שמואל ר\"מ היא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 103b:8",
+        "text": "סנדל של עץ: מאן תנא אמר שמואל ר\"מ היא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0301",
+      "original_start": {
+        "ref": "Yevamot 103b:9",
+        "text": "אמר רב פפי משמיה דרבא סנדל המוסגר לא תחלוץ בו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 103b:9",
+        "text": "אמר רב פפי משמיה דרבא סנדל המוסגר לא תחלוץ בו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0302",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 104a:4",
+        "text": "מתני׳ חלצה בלילה חליצתה כשרה ורבי אלעזר פוסל בשמאל חליצתה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 104a:4",
+        "text": "מתני׳ חלצה בלילה חליצתה כשרה ורבי אלעזר פוסל בשמאל חליצתה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0303",
+      "original_start": {
+        "ref": "Yevamot 104a:11",
+        "text": "בשמאל חליצתה כו': מ\"ט דרבנן אמר עולא ילפינן רגל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 104a:11",
+        "text": "בשמאל חליצתה כו': מ\"ט דרבנן אמר עולא ילפינן רגל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0304",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 104b:2",
+        "text": "החרש שנחלץ והחרשת שחלצה וחולצת לקטן חליצתה פסולה קטנה שחלצה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 104b:2",
+        "text": "החרש שנחלץ והחרשת שחלצה וחולצת לקטן חליצתה פסולה קטנה שחלצה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0305",
+      "original_start": {
+        "ref": "Yevamot 104b:9",
+        "text": "שלחו ליה לאבוה דשמואל יבמה שרקקה תחלוץ מכלל דאיפסלא לה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 104b:9",
+        "text": "שלחו ליה לאבוה דשמואל יבמה שרקקה תחלוץ מכלל דאיפסלא לה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0306",
+      "original_start": {
+        "ref": "Yevamot 105a:9",
+        "text": "לוי נפק לקרייתא בעו מינה גידמת מהו שתחלוץ יבמה שרקקה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 105a:9",
+        "text": "לוי נפק לקרייתא בעו מינה גידמת מהו שתחלוץ יבמה שרקקה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0307",
+      "original_start": {
+        "ref": "Yevamot 105b:2",
+        "text": "קטנה שחלצה וכו': אמר רב יהודה אמר רב זו דברי"
+      },
+      "reason": "First placeholder heading opens with חרש שנחלץ",
+      "selected_start": {
+        "ref": "Yevamot 105a:22",
+        "text": "חרש שנחלץ וכו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0308",
+      "original_start": {
+        "ref": "Yevamot 105b:13",
+        "text": "חלצה בשנים וכו': אמר רב יוסף בר מניומי אמר רב"
+      },
+      "reason": "Second placeholder heading opens with חלצה בשנים",
+      "selected_start": {
+        "ref": "Yevamot 105b:13",
+        "text": "חלצה בשנים וכו': אמר רב יוסף בר מניומי אמר רב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0309",
+      "original_start": {
+        "ref": "Yevamot 105b:2",
+        "text": "קטנה שחלצה וכו': אמר רב יהודה אמר רב זו דברי"
+      },
+      "reason": "Third placeholder heading opens with מעשה שחלצה",
+      "selected_start": {
+        "ref": "Yevamot 105b:15",
+        "text": "מעשה שחלצו כו': בינו לבינה מי ידענא אמר רב יהודה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0310",
+      "original_start": {
+        "ref": "Yevamot 106a:1",
+        "text": "תנו רבנן חליצה מוטעת כשרה אי זו היא חליצה מוטעת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 106a:1",
+        "text": "תנו רבנן חליצה מוטעת כשרה אי זו היא חליצה מוטעת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0311",
+      "original_start": {
+        "ref": "Yevamot 106a:15",
+        "text": "אמר רבא אמר רב סחורה אמר רב הונא חולצין אע"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 106a:15",
+        "text": "אמר רבא אמר רב סחורה אמר רב הונא חולצין אע",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0312",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 106b:1",
+        "text": "מתני׳ מצות חליצה בא הוא ויבמתו לבית דין והן משיאין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 106b:1",
+        "text": "מתני׳ מצות חליצה בא הוא ויבמתו לבית דין והן משיאין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0313",
+      "original_start": {
+        "ref": "Yevamot 106b:6",
+        "text": "אביי האי מאן דמקרי גט חליצה לא ליקרי לדידה לא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 106b:6",
+        "text": "אביי האי מאן דמקרי גט חליצה לא ליקרי לדידה לא",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0314",
+      "original_start": {
+        "ref": "Yevamot 106b:9",
+        "text": "אמר אביי האי מאן דכתב גיטא דחליצתא ליכתוב הכי אקרינוה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 106b:9",
+        "text": "אמר אביי האי מאן דכתב גיטא דחליצתא ליכתוב הכי אקרינוה",
+        "word_index": 7
+      },
+      "word_index": 7
+    },
+    {
+      "boundary_id": "sugya-0315",
+      "original_start": {
+        "ref": "Yevamot 106b:11",
+        "text": "אביי רקקה וקלטתו הרוח לא עשתה ולא כלום מאי טעמא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 106b:11",
+        "text": "אביי רקקה וקלטתו הרוח לא עשתה ולא כלום מאי טעמא",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0316",
+      "original_start": {
+        "ref": "Yevamot 106b:13",
+        "text": "ונקרא שמו בישראל בית חלוץ הנעל מצוה בדיינין ולא בתלמידים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 106b:13",
+        "text": "ונקרא שמו בישראל בית חלוץ הנעל מצוה בדיינין ולא בתלמידים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0317",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 107a:1",
+        "text": "מתני׳ בית שמאי אומרים אין ממאנין אלא ארוסות ובית הלל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 107a:1",
+        "text": "מתני׳ בית שמאי אומרים אין ממאנין אלא ארוסות ובית הלל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0318",
+      "original_start": {
+        "ref": "Yevamot 107b:8",
+        "text": "בית שמאי אומרים בפניו וכו': תניא אמרו להן בית הלל"
+      },
+      "reason": "Memaenet-for-zikah division begins with the cited Mishnah phrase",
+      "selected_start": {
+        "ref": "Yevamot 107a:12",
+        "text": "ב\"ש אומרים בבעל וכו': אמר רבי אושעיא ממאנת למאמרו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0319",
+      "original_start": {
+        "ref": "Yevamot 107b:8",
+        "text": "בית שמאי אומרים בפניו וכו': תניא אמרו להן בית הלל"
+      },
+      "reason": "Presence question begins with the cited Mishnah phrase",
+      "selected_start": {
+        "ref": "Yevamot 107b:8",
+        "text": "בית שמאי אומרים בפניו וכו': תניא אמרו להן בית הלל",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0320",
+      "original_start": {
+        "ref": "Yevamot 107b:10",
+        "text": "בית שמאי אומרים בפני בית דין וכו': תנן התם החליצה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 107b:10",
+        "text": "בית שמאי אומרים בפני בית דין וכו': תנן התם החליצה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0321",
+      "original_start": {
+        "ref": "Yevamot 107b:12",
+        "text": "בית שמאי אומרים תמאן וכו': והא מיאנה חדא זימנא אמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 107b:12",
+        "text": "בית שמאי אומרים תמאן וכו': והא מיאנה חדא זימנא אמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0322",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 107b:17",
+        "text": "רבי אליעזר בן יעקב אומר כל עכבה שהיא מן האיש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 107b:17",
+        "text": "רבי אליעזר בן יעקב אומר כל עכבה שהיא מן האיש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0323",
+      "original_start": {
+        "ref": "Yevamot 108a:4",
+        "text": "חנינא בן אנטיגנוס אומר כל תינוקת וכו': אמר רב יהודה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 108a:4",
+        "text": "חנינא בן אנטיגנוס אומר כל תינוקת וכו': אמר רב יהודה",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0324",
+      "original_start": {
+        "ref": "Yevamot 108a:10",
+        "text": "אלעזר אומר וכו': אמר רב יהודה אמר שמואל חוזרני על"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 108a:10",
+        "text": "אלעזר אומר וכו': אמר רב יהודה אמר שמואל חוזרני על",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0325",
+      "original_start": {
+        "ref": "Yevamot 108a:15",
+        "text": "ר\"א בן יעקב אומר וכו': ה\"ד עכבה שהיא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 108a:15",
+        "text": "ר\"א בן יעקב אומר וכו': ה\"ד עכבה שהיא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0326",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 108b:2",
+        "text": "הממאנת באיש ונשאת לאחר וגירשה לאחר ומיאנה בו לאחר וגירשה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 108b:2",
+        "text": "הממאנת באיש ונשאת לאחר וגירשה לאחר ומיאנה בו לאחר וגירשה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0327",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 109a:1",
+        "text": "ורבי אלעזר אוסר וכן המגרש את היתומה והחזירה מותרת ליבם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 109a:1",
+        "text": "ורבי אלעזר אוסר וכן המגרש את היתומה והחזירה מותרת ליבם",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0328",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 109a:13",
+        "text": "מתני׳ שני אחין נשואין לשתי אחיות קטנות ומת בעלה של"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 109a:13",
+        "text": "מתני׳ שני אחין נשואין לשתי אחיות קטנות ומת בעלה של",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0329",
+      "original_start": {
+        "ref": "Yevamot 109b:9",
+        "text": "אומר אם מיאנה וכו': בעא מיניה רבי אלעזר מרב מאי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 109b:9",
+        "text": "אומר אם מיאנה וכו': בעא מיניה רבי אלעזר מרב מאי",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0330",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 110a:8",
+        "text": "מתני׳ מי שהיה נשוי לשתי יתומות קטנות ומת ביאתה או"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 110a:8",
+        "text": "מתני׳ מי שהיה נשוי לשתי יתומות קטנות ומת ביאתה או",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0331",
+      "original_start": {
+        "ref": "Yevamot 110b:12",
+        "text": "קטנה וחרשת וכו': אמר רב נחמן אשכחתיה לרב אדא בר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 110b:12",
+        "text": "קטנה וחרשת וכו': אמר רב נחמן אשכחתיה לרב אדא בר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0332",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 111b:6",
+        "text": "גדולה וקטנה בא יבם על הגדולה וחזר ובא על הקטנה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 111b:6",
+        "text": "גדולה וקטנה בא יבם על הגדולה וחזר ובא על הקטנה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0333",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 111b:12",
+        "text": "הנודרת הנאה מיבמה בחיי בעלה כופין אותו שיחלוץ לה לאחר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 111b:12",
+        "text": "הנודרת הנאה מיבמה בחיי בעלה כופין אותו שיחלוץ לה לאחר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0334",
+      "original_start": {
+        "ref": "Yevamot 111b:19",
+        "text": "יבמה שאמרה בתוך שלשים יום וכו': מאן תנא דעד תלתין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 111b:19",
+        "text": "יבמה שאמרה בתוך שלשים יום וכו': מאן תנא דעד תלתין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0335",
+      "original_start": {
+        "ref": "Yevamot 112a:9",
+        "text": "הנודרת הנאה וכו': תנן התם בראשונה היו אומרים שלש נשים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 112a:9",
+        "text": "הנודרת הנאה וכו': תנן התם בראשונה היו אומרים שלש נשים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0336",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 112b:10",
+        "text": "שני אחין אחד חרש ואחד פקח נשואין לשתי אחיות פקחות"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 112b:10",
+        "text": "שני אחין אחד חרש ואחד פקח נשואין לשתי אחיות פקחות",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0337",
+      "original_start": {
+        "ref": "Yevamot 113a:11",
+        "text": "אמר רב חייא בר אשי אמר שמואל אשת חרש אין"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 113a:11",
+        "text": "אמר רב חייא בר אשי אמר שמואל אשת חרש אין",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0338",
+      "original_start": {
+        "ref": "Yevamot 113b:4",
+        "text": "ר יצחק דבר תורה שוטה מתגרשת מידי דהוה אפקחת בעל"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 113b:4",
+        "text": "ר יצחק דבר תורה שוטה מתגרשת מידי דהוה אפקחת בעל",
+        "word_index": 3
+      },
+      "word_index": 3
+    },
+    {
+      "boundary_id": "sugya-0339",
+      "original_start": {
+        "ref": "Yevamot 113b:10",
+        "text": "ר יוחנן בן נורי וכו': איבעיא להו רבי יוחנן בן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 113b:10",
+        "text": "ר יוחנן בן נורי וכו': איבעיא להו רבי יוחנן בן",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0340",
+      "original_start": {
+        "ref": "Yevamot 113b:13",
+        "text": "העיד רבי יוחנן וכו': אמר רבא מעדותו של רבי יוחנן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 113b:13",
+        "text": "העיד רבי יוחנן וכו': אמר רבא מעדותו של רבי יוחנן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0341",
+      "original_start": {
+        "ref": "Yevamot 113b:16",
+        "text": "רב יצחק בר ביסנא אירכסו ליה מפתחי דבי מדרשא ברשות"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 113b:16",
+        "text": "רב יצחק בר ביסנא אירכסו ליה מפתחי דבי מדרשא ברשות",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0342",
+      "original_start": {
+        "ref": "Yevamot 114a:8",
+        "text": "אבא שאול אומר נוהגין היינו שיונקים מבהמה טהורה ביום טוב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 114a:8",
+        "text": "אבא שאול אומר נוהגין היינו שיונקים מבהמה טהורה ביום טוב",
+        "word_index": 26
+      },
+      "word_index": 26
+    },
+    {
+      "boundary_id": "sugya-0343",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 114b:11",
+        "text": "מתני׳ האשה שהלכה היא ובעלה למדינת הים שלום בינו לבינה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 114b:11",
+        "text": "מתני׳ האשה שהלכה היא ובעלה למדינת הים שלום בינו לבינה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0344",
+      "original_start": {
+        "ref": "Yevamot 114b:14",
+        "text": "אמר רבא מאי טעמא דמלחמה משום דאמרה בדדמי סלקא דעתא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 114b:14",
+        "text": "אמר רבא מאי טעמא דמלחמה משום דאמרה בדדמי סלקא דעתא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0345",
+      "original_start": {
+        "ref": "Yevamot 114b:19",
+        "text": "איבעיא להו החזיקה היא מלחמה בעולם מהו מי אמרינן מה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 114b:19",
+        "text": "איבעיא להו החזיקה היא מלחמה בעולם מהו מי אמרינן מה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0346",
+      "original_start": {
+        "ref": "Yevamot 115a:7",
+        "text": "איבעיא להו עד אחד במלחמה מהו טעמא דעד אחד מהימן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 115a:7",
+        "text": "איבעיא להו עד אחד במלחמה מהו טעמא דעד אחד מהימן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0347",
+      "original_start": {
+        "ref": "Yevamot 116a:8",
+        "text": "קטטה בינו לבינה וכו': היכי דמי קטטה בינו לבינה אמר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 116a:8",
+        "text": "קטטה בינו לבינה וכו': היכי דמי קטטה בינו לבינה אמר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0348",
+      "original_start": {
+        "ref": "Yevamot 116b:3",
+        "text": "יהודה אומר לעולם אינה וכו': תניא אמרו לו לרבי יהודה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 116b:3",
+        "text": "יהודה אומר לעולם אינה וכו': תניא אמרו לו לרבי יהודה",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0349",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 116b:5",
+        "text": "מתני׳ בית הלל אומרים לא שמענו אלא בבאה מן הקציר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 116b:5",
+        "text": "מתני׳ בית הלל אומרים לא שמענו אלא בבאה מן הקציר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0350",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 117a:2",
+        "text": "אמרו להם בית שמאי והלא מספר כתובה נלמוד שהוא כותב"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 117a:2",
+        "text": "אמרו להם בית שמאי והלא מספר כתובה נלמוד שהוא כותב",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0351",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 117a:8",
+        "text": "מתני׳ הכל נאמנין להעידה חוץ מחמותה ובת חמותה וצרתה ויבמתה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 117a:8",
+        "text": "מתני׳ הכל נאמנין להעידה חוץ מחמותה ובת חמותה וצרתה ויבמתה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0352",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 117b:4",
+        "text": "מתני׳ עד אומר מת ונשאת ובא אחד ואמר לא מת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 117b:4",
+        "text": "מתני׳ עד אומר מת ונשאת ובא אחד ואמר לא מת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0353",
+      "original_start": {
+        "ref": "Yevamot 117b:4",
+        "text": "עד אומר מת ונשאת ובא אחד ואמר לא מת הרי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 117b:4",
+        "text": "עד אומר מת ונשאת ובא אחד ואמר לא מת הרי",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0354",
+      "original_start": {
+        "ref": "Yevamot 117b:11",
+        "text": "שנים אומרים מת וכו': מאי קמשמע לן בפסולי עדות וכדר"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 117b:11",
+        "text": "שנים אומרים מת וכו': מאי קמשמע לן בפסולי עדות וכדר",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0355",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 118a:1",
+        "text": "אשה אומרת מת ואשה אומרת לא מת הרי זו לא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 118a:1",
+        "text": "אשה אומרת מת ואשה אומרת לא מת הרי זו לא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0356",
+      "original_start": {
+        "ref": "Yevamot 118a:4",
+        "text": "אחת אומרת מת כו': וליפלוג רבי מאיר ברישא אמר רבי"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 118a:4",
+        "text": "אחת אומרת מת כו': וליפלוג רבי מאיר ברישא אמר רבי",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0357",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 118a:8",
+        "text": "אמרה מת לי בעלי ואחר כך מת חמי תנשא ותטול"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 118a:8",
+        "text": "אמרה מת לי בעלי ואחר כך מת חמי תנשא ותטול",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0358",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 118b:1",
+        "text": "מתני׳ קידש אחת מחמש נשים ואין יודע אי זו קידש"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 118b:1",
+        "text": "מתני׳ קידש אחת מחמש נשים ואין יודע אי זו קידש",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0359",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 118b:12",
+        "text": "ניתן לי יבם במדינת הים אמרה מת בעלי ואחר כך"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 118b:12",
+        "text": "ניתן לי יבם במדינת הים אמרה מת בעלי ואחר כך",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0360",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 119a:1",
+        "text": "מתני׳ האשה שהלך בעלה וצרתה למדינת הים ובאו ואמרו לה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 119a:1",
+        "text": "מתני׳ האשה שהלך בעלה וצרתה למדינת הים ובאו ואמרו לה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0361",
+      "original_start": {
+        "ref": "Yevamot 119a:4",
+        "text": "לא תנשא ולא תתייבם וכו': בשלמא יבומי לא דדלמא מיעברא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 119a:4",
+        "text": "לא תנשא ולא תתייבם וכו': בשלמא יבומי לא דדלמא מיעברא",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0362",
+      "original_start": {
+        "ref": "Yevamot 119b:3",
+        "text": "לא תנשא ולא תתייבם וכו': ולעולם"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 119b:3",
+        "text": "לא תנשא ולא תתייבם וכו': ולעולם",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0363",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 119b:10",
+        "text": "מתני׳ שתי יבמות זו אומרת מת בעלי וזו אומרת מת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 119b:10",
+        "text": "מתני׳ שתי יבמות זו אומרת מת בעלי וזו אומרת מת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0364",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 120a:8",
+        "text": "מתני׳ אין מעידין אלא על פרצוף פנים עם החוטם אע"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 120a:8",
+        "text": "מתני׳ אין מעידין אלא על פרצוף פנים עם החוטם אע",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0365",
+      "original_start": {
+        "ref": "Yevamot 120b:2",
+        "text": "אף על פי שיש סימנין בגופו ובכליו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 120b:2",
+        "text": "אף על פי שיש סימנין בגופו ובכליו",
+        "word_index": 8
+      },
+      "word_index": 8
+    },
+    {
+      "boundary_id": "sugya-0366",
+      "original_start": {
+        "ref": "Yevamot 120b:6",
+        "text": "ואפילו ראוהו מגוייד וכו': למימרא דמגוייד חיי ורמינהי אדם אינו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 120b:6",
+        "text": "ואפילו ראוהו מגוייד וכו': למימרא דמגוייד חיי ורמינהי אדם אינו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0367",
+      "original_start": {
+        "ref": "Yevamot 120b:12",
+        "text": "והחיה אוכלת וכו': אמר רב יהודה אמר שמואל לא שנו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 120b:12",
+        "text": "והחיה אוכלת וכו': אמר רב יהודה אמר שמואל לא שנו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0368",
+      "original_start": {
+        "ref": "Yevamot 121a:3",
+        "text": "רבי יהודה אומר לא כל וכו': איבעיא להו רבי יהודה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 121a:3",
+        "text": "רבי יהודה אומר לא כל וכו': איבעיא להו רבי יהודה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0369",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 121a:7",
+        "text": "מתני׳ נפל למים בין שיש להן סוף בין שאין להן"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 121a:7",
+        "text": "מתני׳ נפל למים בין שיש להן סוף בין שאין להן",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0370",
+      "original_start": {
+        "ref": "Yevamot 121a:18",
+        "text": "תניא אר\"ג פעם אחת הייתי מהלך בספינה וראיתי ספינה"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 121a:18",
+        "text": "תניא אר\"ג פעם אחת הייתי מהלך בספינה וראיתי ספינה",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0371",
+      "original_start": {
+        "ref": "Yevamot 121a:21",
+        "text": "נפל לגוב אריות אין מעידין עליו לחפורה מלאה נחשים ועקרבים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 121a:21",
+        "text": "נפל לגוב אריות אין מעידין עליו לחפורה מלאה נחשים ועקרבים",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0372",
+      "original_start": {
+        "ref": "Yevamot 121b:3",
+        "text": "ר מאיר מעשה באחד שנפל לבור הגדול וכו': תניא אמרו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 121b:3",
+        "text": "ר מאיר מעשה באחד שנפל לבור הגדול וכו': תניא אמרו",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0373",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 121b:9",
+        "text": "מתני׳ אפילו שמע מן הנשים אומרות מת איש פלוני דיו"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 121b:9",
+        "text": "מתני׳ אפילו שמע מן הנשים אומרות מת איש פלוני דיו",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0374",
+      "original_start": {
+        "ref": "Yevamot 121b:13",
+        "text": "אם היה מתכוין וכו': אמר רב יהודה אמר שמואל לא"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 121b:13",
+        "text": "אם היה מתכוין וכו': אמר רב יהודה אמר שמואל לא",
+        "word_index": 2
+      },
+      "word_index": 2
+    },
+    {
+      "boundary_id": "sugya-0375",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 122a:5",
+        "text": "מתני׳ מעידין לאור הנר ולאור הלבנה ומשיאין על פי בת"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 122a:5",
+        "text": "מתני׳ מעידין לאור הנר ולאור הלבנה ומשיאין על פי בת",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0377",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 122b:3",
+        "text": "תנו רבנן מעשה באדם אחד שבא להעיד על האשה לפני"
+      },
+      "reason": "Question begins after the Gemara marker",
+      "selected_start": {
+        "ref": "Yevamot 122a:14",
+        "text": "וסבר רבי עקיבא ע\"פ אשה לא והתניא רבי שמעון",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0376",
+      "original_start": {
+        "ref": "Yevamot 122b:1",
+        "text": "גמ׳ מאי גריעותא דפונדקית אמר רב כהנא פונדקית עובדת כוכבים"
+      },
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review",
+      "selected_start": {
+        "ref": "Yevamot 122b:1",
+        "text": "גמ׳ מאי גריעותא דפונדקית אמר רב כהנא פונדקית עובדת כוכבים",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0378",
+      "original_start": {
+        "include_segment_start": true,
+        "ref": "Yevamot 122b:3",
+        "text": "תנו רבנן מעשה באדם אחד שבא להעיד על האשה לפני"
+      },
+      "reason": "Innkeeper discussion begins after the Gemara marker",
+      "selected_start": {
+        "ref": "Yevamot 122b:1",
+        "text": "מאי גריעותא דפונדקית אמר רב כהנא פונדקית עובדת כוכבים היתה",
+        "word_index": 1
+      },
+      "word_index": 1
+    },
+    {
+      "boundary_id": "sugya-0379",
+      "original_start": {
+        "ref": "Yevamot 122b:3",
+        "text": "תנו רבנן מעשה באדם אחד שבא להעיד על האשה לפני"
+      },
+      "reason": "Examination-of-witnesses division begins with its baraita",
+      "selected_start": {
+        "ref": "Yevamot 122b:3",
+        "text": "תנו רבנן מעשה באדם אחד שבא להעיד על האשה לפני",
+        "word_index": 0
+      },
+      "word_index": 0
+    },
+    {
+      "boundary_id": "sugya-0380",
+      "original_start": {
+        "ref": "Yevamot 122b:11",
+        "text": "אמר רבי אלעזר אמר רבי חנינא תלמידי חכמים מרבים שלום"
+      },
+      "reason": "Final division begins with the tractate conclusion",
+      "selected_start": {
+        "ref": "Yevamot 122b:11",
+        "text": "אמר רבי אלעזר אמר רבי חנינא תלמידי חכמים מרבים שלום",
+        "word_index": 0
+      },
+      "word_index": 0
+    }
+  ],
+  "input_count": 380,
+  "reordered": true,
+  "reviewed": 380,
+  "schema_version": 1,
+  "unresolved": 0,
+  "work": "Yevamot"
+}

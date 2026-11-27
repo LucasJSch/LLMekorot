@@ -1,0 +1,27 @@
+{
+  "boundary_map": null,
+  "corpus": "mishnah",
+  "downloaded_at": "2026-11-27T18:45:35+00:00",
+  "he_title": "משנה קידושין",
+  "json_url": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Seder%20Nashim/Mishnah%20Kiddushin/Hebrew/Mishnah%20based%20on%20the%20Kaufmann%20manuscript%2C%20edited%20by%20Dan%20Be%27eri.json",
+  "license": "PD",
+  "license_resolved": true,
+  "license_review": {
+    "note": "Embedded PD license; personal-study corpus.",
+    "status": "approved"
+  },
+  "provenance_id": "mishnah-mishnah-kiddushin-mishnah-based-on-the-kau-b8ec353716",
+  "schema": {
+    "path": "items/mishnah-mishnah-kiddushin-mishnah-based-on-the-kau-b8ec353716/schema.json",
+    "sha256": "02454a992599209fd365e3814977a18a4700d3a71c4fe5d8ca49a3ed67e25acc"
+  },
+  "text": {
+    "etag": "\"80814d0865f1f7134c0faa7540bc6e14\"",
+    "last_modified": "Sun, 01 Nov 2026 03:48:10 GMT",
+    "path": "items/mishnah-mishnah-kiddushin-mishnah-based-on-the-kau-b8ec353716/text.json",
+    "sha256": "596c1b88aed64ca8d2e789fa72febbef925778b21cc65533fc0dde22bc5ea9ed"
+  },
+  "title": "Mishnah Kiddushin",
+  "version_source": "https://archive.org/details/MishnaCorrectedKaufman00WHOLE",
+  "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"
+}

@@ -1,0 +1,39 @@
+{
+  "boundary_map": {
+    "boundary_count": 201,
+    "license": "private-study",
+    "license_resolved": true,
+    "license_review": {
+      "note": "Approved by corpus owner for personal study only; do not redistribute.",
+      "status": "approved"
+    },
+    "path": "items/bavli-kiddushin-wikisource-talmud-bavli-da4c368723/boundaries.json",
+    "sha256": "0f21edbb47441e354bd1ebbf98d78cb0d83b338f5bc9740bf6b11137b0f0c327",
+    "source_title": "מחברות מנחמיות — קידושין",
+    "source_url": "https://assets.talmudyerushalmi.com/documents/research/bavli_qiddushin.pdf"
+  },
+  "corpus": "bavli",
+  "downloaded_at": "2026-11-27T18:45:33+00:00",
+  "he_title": "קידושין",
+  "json_url": "https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Nashim/Kiddushin/Hebrew/Wikisource%20Talmud%20Bavli.json",
+  "license": "CC-BY-SA",
+  "license_resolved": true,
+  "license_review": {
+    "note": "CC-BY-SA base text; personal-study corpus.",
+    "status": "approved"
+  },
+  "provenance_id": "bavli-kiddushin-wikisource-talmud-bavli-da4c368723",
+  "schema": {
+    "path": "items/bavli-kiddushin-wikisource-talmud-bavli-da4c368723/schema.json",
+    "sha256": "10707f1af7f454d479c0f6292552eb2a8c4176a5b44eb1a76d747c104adb409f"
+  },
+  "text": {
+    "etag": "\"5d1cc6f0b450a7a4574c53795c44d1e9\"",
+    "last_modified": "Sun, 01 Nov 2026 03:48:57 GMT",
+    "path": "items/bavli-kiddushin-wikisource-talmud-bavli-da4c368723/text.json",
+    "sha256": "daf594dcc08ac2763187d84655f905d14fe94be566b723bff6bb95e6c33f138f"
+  },
+  "title": "Kiddushin",
+  "version_source": "http://he.wikisource.org/wiki/%D7%AA%D7%9C%D7%9E%D7%95%D7%93_%D7%91%D7%91%D7%9C%D7%99",
+  "version_title": "Wikisource Talmud Bavli"
+}

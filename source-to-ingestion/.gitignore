@@ -2,9 +2,18 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
-data/corpus/raw/
-data/corpus/prepared/
-data/corpus/ingestion/
-data/corpus/reports/
-data/corpus/private/
+# Keep transient and failed snapshots out of Git, while retaining the reviewed
+# v2 corpus and its private alignment audit trail in this repository.
+data/corpus/raw/*
+!data/corpus/raw/personal-reviewed-v2-2026-11-27/
+!data/corpus/raw/personal-reviewed-v2-2026-11-27/**
+data/corpus/prepared/*
+!data/corpus/prepared/personal-reviewed-v2-2026-11-27/
+!data/corpus/prepared/personal-reviewed-v2-2026-11-27/**
+data/corpus/ingestion/*
+!data/corpus/ingestion/personal-reviewed-v2-2026-11-27/
+!data/corpus/ingestion/personal-reviewed-v2-2026-11-27/**
+data/corpus/reports/*
+!data/corpus/reports/personal-reviewed-v2-2026-11-27/
+!data/corpus/reports/personal-reviewed-v2-2026-11-27/**
 

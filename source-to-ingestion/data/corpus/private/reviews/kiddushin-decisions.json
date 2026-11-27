@@ -1,0 +1,1212 @@
+{
+  "schema_version": 1,
+  "work": "Kiddushin",
+  "decisions": [
+    {
+      "boundary_id": "sugya-0001",
+      "ref": "Kiddushin 2a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0002",
+      "ref": "Kiddushin 3a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0003",
+      "ref": "Kiddushin 3b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0004",
+      "ref": "Kiddushin 4b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0005",
+      "ref": "Kiddushin 5a:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0006",
+      "ref": "Kiddushin 5b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0007",
+      "ref": "Kiddushin 6b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0008",
+      "ref": "Kiddushin 6b:10",
+      "word_index": 0,
+      "reason": "Distinct Rava unit: returned-gift acquisition"
+    },
+    {
+      "boundary_id": "sugya-0009",
+      "ref": "Kiddushin 6b:15",
+      "word_index": 0,
+      "reason": "Distinct Rava unit: third-party transfer"
+    },
+    {
+      "boundary_id": "sugya-0010",
+      "ref": "Kiddushin 7a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0011",
+      "ref": "Kiddushin 7b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0012",
+      "ref": "Kiddushin 8a:23",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0013",
+      "ref": "Kiddushin 8b:4",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0014",
+      "ref": "Kiddushin 8b:15",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0015",
+      "ref": "Kiddushin 9a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0016",
+      "ref": "Kiddushin 9a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0017",
+      "ref": "Kiddushin 9b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0018",
+      "ref": "Kiddushin 10a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0019",
+      "ref": "Kiddushin 10a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0020",
+      "ref": "Kiddushin 11a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0021",
+      "ref": "Kiddushin 12a:5",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0022",
+      "ref": "Kiddushin 12a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0023",
+      "ref": "Kiddushin 13a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0024",
+      "ref": "Kiddushin 13b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0025",
+      "ref": "Kiddushin 13b:17",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0026",
+      "ref": "Kiddushin 14a:3",
+      "word_index": 6,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0027",
+      "ref": "Kiddushin 14a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0028",
+      "ref": "Kiddushin 14b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0029",
+      "ref": "Kiddushin 16a:2",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0030",
+      "ref": "Kiddushin 16a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0031",
+      "ref": "Kiddushin 16a:11",
+      "word_index": 14,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0032",
+      "ref": "Kiddushin 16a:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0033",
+      "ref": "Kiddushin 16b:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0034",
+      "ref": "Kiddushin 16b:17",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0035",
+      "ref": "Kiddushin 17a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0036",
+      "ref": "Kiddushin 17a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0037",
+      "ref": "Kiddushin 17b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0038",
+      "ref": "Kiddushin 17b:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0039",
+      "ref": "Kiddushin 18a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0040",
+      "ref": "Kiddushin 18b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0041",
+      "ref": "Kiddushin 19a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0042",
+      "ref": "Kiddushin 19b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0043",
+      "ref": "Kiddushin 20b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0044",
+      "ref": "Kiddushin 21b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0045",
+      "ref": "Kiddushin 21b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0046",
+      "ref": "Kiddushin 21b:17",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0047",
+      "ref": "Kiddushin 22b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0048",
+      "ref": "Kiddushin 22b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0049",
+      "ref": "Kiddushin 22b:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0050",
+      "ref": "Kiddushin 22b:19",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0051",
+      "ref": "Kiddushin 23a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0052",
+      "ref": "Kiddushin 23a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0053",
+      "ref": "Kiddushin 23b:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0054",
+      "ref": "Kiddushin 23b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0055",
+      "ref": "Kiddushin 24a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0056",
+      "ref": "Kiddushin 24b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0057",
+      "ref": "Kiddushin 24b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0058",
+      "ref": "Kiddushin 24b:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0059",
+      "ref": "Kiddushin 25a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0060",
+      "ref": "Kiddushin 25a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0061",
+      "ref": "Kiddushin 29a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0062",
+      "ref": "Kiddushin 29a:11",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0063",
+      "ref": "Kiddushin 29a:15",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0064",
+      "ref": "Kiddushin 29a:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0065",
+      "ref": "Kiddushin 29b:8",
+      "word_index": 3,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0066",
+      "ref": "Kiddushin 29b:11",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0067",
+      "ref": "Kiddushin 29b:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0068",
+      "ref": "Kiddushin 30a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0069",
+      "ref": "Kiddushin 30b:9",
+      "word_index": 7,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0070",
+      "ref": "Kiddushin 30b:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0071",
+      "ref": "Kiddushin 31a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0072",
+      "ref": "Kiddushin 31a:13",
+      "word_index": 17,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0073",
+      "ref": "Kiddushin 31b:10",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0074",
+      "ref": "Kiddushin 31b:14",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0075",
+      "ref": "Kiddushin 32a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0076",
+      "ref": "Kiddushin 32a:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0077",
+      "ref": "Kiddushin 32a:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0078",
+      "ref": "Kiddushin 33b:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0079",
+      "ref": "Kiddushin 33b:3",
+      "word_index": 21,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0080",
+      "ref": "Kiddushin 33b:17",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0081",
+      "ref": "Kiddushin 34a:6",
+      "word_index": 8,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0082",
+      "ref": "Kiddushin 35a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0083",
+      "ref": "Kiddushin 35b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0084",
+      "ref": "Kiddushin 36a:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0085",
+      "ref": "Kiddushin 36b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0086",
+      "ref": "Kiddushin 37a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0087",
+      "ref": "Kiddushin 37a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0088",
+      "ref": "Kiddushin 38a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0089",
+      "ref": "Kiddushin 38b:7",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0090",
+      "ref": "Kiddushin 39b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0091",
+      "ref": "Kiddushin 39b:14",
+      "word_index": 11,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0092",
+      "ref": "Kiddushin 40a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0093",
+      "ref": "Kiddushin 40a:10",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0094",
+      "ref": "Kiddushin 40a:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0095",
+      "ref": "Kiddushin 40b:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0096",
+      "ref": "Kiddushin 40b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0097",
+      "ref": "Kiddushin 40b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0098",
+      "ref": "Kiddushin 40b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0099",
+      "ref": "Kiddushin 41a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0100",
+      "ref": "Kiddushin 41a:3",
+      "word_index": 9,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0101",
+      "ref": "Kiddushin 41a:9",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0102",
+      "ref": "Kiddushin 42a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0103",
+      "ref": "Kiddushin 46a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0104",
+      "ref": "Kiddushin 46b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0105",
+      "ref": "Kiddushin 47a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0106",
+      "ref": "Kiddushin 48b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0107",
+      "ref": "Kiddushin 48b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0108",
+      "ref": "Kiddushin 49a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0109",
+      "ref": "Kiddushin 49a:11",
+      "word_index": 3,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0110",
+      "ref": "Kiddushin 49a:1",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0111",
+      "ref": "Kiddushin 49a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0112",
+      "ref": "Kiddushin 50a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0113",
+      "ref": "Kiddushin 50a:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0114",
+      "ref": "Kiddushin 50b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0115",
+      "ref": "Kiddushin 50b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0116",
+      "ref": "Kiddushin 50b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0117",
+      "ref": "Kiddushin 50b:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0118",
+      "ref": "Kiddushin 51a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0119",
+      "ref": "Kiddushin 52b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0120",
+      "ref": "Kiddushin 52b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0121",
+      "ref": "Kiddushin 53a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0122",
+      "ref": "Kiddushin 53b:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0123",
+      "ref": "Kiddushin 56b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0124",
+      "ref": "Kiddushin 56b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0125",
+      "ref": "Kiddushin 56b:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0126",
+      "ref": "Kiddushin 57a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0127",
+      "ref": "Kiddushin 57a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0128",
+      "ref": "Kiddushin 57a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0129",
+      "ref": "Kiddushin 57b:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0130",
+      "ref": "Kiddushin 57b:8",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0131",
+      "ref": "Kiddushin 58a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0132",
+      "ref": "Kiddushin 58b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0133",
+      "ref": "Kiddushin 59b:20",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0134",
+      "ref": "Kiddushin 59b:13",
+      "word_index": 0,
+      "reason": "Menachmiyot division begins with the second betrothal discussion"
+    },
+    {
+      "boundary_id": "sugya-0135",
+      "ref": "Kiddushin 60a:12",
+      "word_index": 0,
+      "reason": "Following division begins with the conditional-betrothal Mishnah"
+    },
+    {
+      "boundary_id": "sugya-0136",
+      "ref": "Kiddushin 60b:8",
+      "word_index": 23,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0137",
+      "ref": "Kiddushin 60b:17",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0138",
+      "ref": "Kiddushin 61a:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0139",
+      "ref": "Kiddushin 62a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0140",
+      "ref": "Kiddushin 63a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0141",
+      "ref": "Kiddushin 63b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0142",
+      "ref": "Kiddushin 64a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0143",
+      "ref": "Kiddushin 64a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0144",
+      "ref": "Kiddushin 64b:5",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0145",
+      "ref": "Kiddushin 64b:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0146",
+      "ref": "Kiddushin 65a:7",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0147",
+      "ref": "Kiddushin 65a:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0148",
+      "ref": "Kiddushin 65a:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0149",
+      "ref": "Kiddushin 65b:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0150",
+      "ref": "Kiddushin 66a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0151",
+      "ref": "Kiddushin 66b:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0152",
+      "ref": "Kiddushin 67b:8",
+      "word_index": 0,
+      "reason": "Menachmiyot division on invalid betrothal begins here"
+    },
+    {
+      "boundary_id": "sugya-0153",
+      "ref": "Kiddushin 68a:13",
+      "word_index": 0,
+      "reason": "Following division begins with the Canaanite maidservant discussion"
+    },
+    {
+      "boundary_id": "sugya-0154",
+      "ref": "Kiddushin 69a:3",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0155",
+      "ref": "Kiddushin 69a:3",
+      "word_index": 18,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0156",
+      "ref": "Kiddushin 69a:12",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0157",
+      "ref": "Kiddushin 69b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0158",
+      "ref": "Kiddushin 69b:9",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0159",
+      "ref": "Kiddushin 70a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0160",
+      "ref": "Kiddushin 70a:3",
+      "word_index": 6,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0161",
+      "ref": "Kiddushin 70a:7",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0162",
+      "ref": "Kiddushin 70a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0163",
+      "ref": "Kiddushin 70b:16",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0164",
+      "ref": "Kiddushin 72b:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0165",
+      "ref": "Kiddushin 72b:12",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0166",
+      "ref": "Kiddushin 73a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0167",
+      "ref": "Kiddushin 73a:18",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0168",
+      "ref": "Kiddushin 73b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0169",
+      "ref": "Kiddushin 74a:6",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0170",
+      "ref": "Kiddushin 74a:12",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0171",
+      "ref": "Kiddushin 74b:14",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0172",
+      "ref": "Kiddushin 75a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0173",
+      "ref": "Kiddushin 75a:19",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0174",
+      "ref": "Kiddushin 76a:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0175",
+      "ref": "Kiddushin 76a:12",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0176",
+      "ref": "Kiddushin 76b:3",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0177",
+      "ref": "Kiddushin 76b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0178",
+      "ref": "Kiddushin 77a:2",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0179",
+      "ref": "Kiddushin 77a:13",
+      "word_index": 5,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0180",
+      "ref": "Kiddushin 78a:10",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0181",
+      "ref": "Kiddushin 78a:19",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0182",
+      "ref": "Kiddushin 78b:8",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0183",
+      "ref": "Kiddushin 78b:7",
+      "word_index": 17,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0184",
+      "ref": "Kiddushin 79a:3",
+      "word_index": 2,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0185",
+      "ref": "Kiddushin 79a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0186",
+      "ref": "Kiddushin 79b:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0187",
+      "ref": "Kiddushin 80b:5",
+      "word_index": 3,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0188",
+      "ref": "Kiddushin 80b:4",
+      "word_index": 7,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0189",
+      "ref": "Kiddushin 81a:11",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0190",
+      "ref": "Kiddushin 81a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0191",
+      "ref": "Kiddushin 81a:14",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0192",
+      "ref": "Kiddushin 81a:15",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0193",
+      "ref": "Kiddushin 81b:8",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0194",
+      "ref": "Kiddushin 81b:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0195",
+      "ref": "Kiddushin 82a:3",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0196",
+      "ref": "Kiddushin 82a:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0197",
+      "ref": "Kiddushin 82a:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0198",
+      "ref": "Kiddushin 82a:11",
+      "word_index": 1,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0199",
+      "ref": "Kiddushin 82a:13",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0200",
+      "ref": "Kiddushin 82b:4",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    },
+    {
+      "boundary_id": "sugya-0201",
+      "ref": "Kiddushin 82b:5",
+      "word_index": 0,
+      "reason": "Exact Sefaria match accepted after Menachmiyot heading and source-order review"
+    }
+  ]
+}

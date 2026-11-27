@@ -1,0 +1,27 @@
+{
+  "boundary_map": null,
+  "corpus": "mishnah",
+  "downloaded_at": "2026-11-27T18:45:36+00:00",
+  "he_title": "משנה יבמות",
+  "json_url": "https://storage.googleapis.com/sefaria-export/json/Mishnah/Seder%20Nashim/Mishnah%20Yevamot/Hebrew/Mishnah%20based%20on%20the%20Kaufmann%20manuscript%2C%20edited%20by%20Dan%20Be%27eri.json",
+  "license": "PD",
+  "license_resolved": true,
+  "license_review": {
+    "note": "Embedded PD license; personal-study corpus.",
+    "status": "approved"
+  },
+  "provenance_id": "mishnah-mishnah-yevamot-mishnah-based-on-the-kaufm-b97ad39a08",
+  "schema": {
+    "path": "items/mishnah-mishnah-yevamot-mishnah-based-on-the-kaufm-b97ad39a08/schema.json",
+    "sha256": "424aca6a2e576947f5ce4b7530ce8d9f048485bc530b3c4aa6c7bf90007d9458"
+  },
+  "text": {
+    "etag": "\"ccc42d5a24016b3f6443065ccf24d863\"",
+    "last_modified": "Sun, 01 Nov 2026 03:48:10 GMT",
+    "path": "items/mishnah-mishnah-yevamot-mishnah-based-on-the-kaufm-b97ad39a08/text.json",
+    "sha256": "dd6799e84a7452571312a3b66f8705758f9ee57d3c5225e52174dd94b8510901"
+  },
+  "title": "Mishnah Yevamot",
+  "version_source": "https://archive.org/details/MishnaCorrectedKaufman00WHOLE",
+  "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri"
+}
