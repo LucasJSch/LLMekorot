@@ -12,7 +12,7 @@ REQUIRED = {
     "schema_version", "id", "corpus", "work", "edition", "unit_type", "ref",
     "source_ref", "parent_ref", "order", "segments", "provenance_id", "content_sha256",
 }
-EXPECTED_UNITS = {"mishnah": "mishnah", "tosefta": "tosefta_unit", "bavli": "passage", "yerushalmi": "passage"}
+EXPECTED_UNITS = {"mishnah": "mishnah", "tosefta": "tosefta_unit", "bavli": "sugya", "yerushalmi": "passage"}
 
 
 def record_errors(record: dict[str, Any]) -> list[str]:
@@ -28,6 +28,12 @@ def record_errors(record: dict[str, Any]) -> list[str]:
         errors.append("unsupported corpus")
     elif record["unit_type"] != EXPECTED_UNITS[corpus]:
         errors.append("unit_type does not match corpus")
+    if corpus == "bavli":
+        boundary = record.get("boundary")
+        if not isinstance(boundary, dict) or not all(boundary.get(key) for key in ("id", "title", "status", "source_title", "source_url", "source_sha256")):
+            errors.append("Bavli sugya requires boundary provenance")
+        elif boundary["status"] not in {"provisional", "reviewed"}:
+            errors.append("Bavli boundary status must be provisional or reviewed")
     if not isinstance(record["order"], int) or record["order"] < 1:
         errors.append("order must be a positive integer")
     segments = record["segments"]
@@ -75,6 +81,10 @@ def validate(*, root: Path, snapshot: str) -> dict[str, Any]:
             errors.append({"code": "provenance", "message": "download provenance missing"})
         elif not prov.get("license_resolved"):
             errors.append({"code": "license", "message": f"license unresolved: {prov.get('license')}"})
+        if prov and work["corpus"] == "bavli":
+            boundary_meta = prov.get("boundary_map")
+            if not isinstance(boundary_meta, dict) or not boundary_meta.get("license_resolved"):
+                errors.append({"code": "boundary_license", "message": "boundary-map reuse rights are unresolved"})
         if work.get("blocking_issue_count"):
             errors.append({"code": "preparation", "message": f"{work['blocking_issue_count']} blocking preparation issue(s)"})
         if len(rows) != work.get("record_count"):

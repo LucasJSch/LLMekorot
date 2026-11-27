@@ -5,6 +5,7 @@ from pathlib import Path
 from typing import Any
 
 from .net import fetch
+from .boundaries import load_boundary_map
 from .util import atomic_write, read_json, safe_name, sha256_bytes, utc_now, write_json
 
 
@@ -77,10 +78,45 @@ def download(*, manifest_path: Path, root: Path, snapshot: str, attempts: int, t
                 atomic_write(schema_path, schema_body)
             schema_meta = {"path": str(schema_path.relative_to(snapshot_dir)), "sha256": sha256_bytes(schema_body)}
 
+        boundary_meta: dict[str, Any] | None = None
+        if work["corpus"] == "bavli":
+            boundary_value = work.get("boundary_map")
+            if not boundary_value:
+                raise ValueError(f"boundary_map is required for Bavli work: {work['title']}")
+            boundary_source_path = Path(str(boundary_value))
+            if not boundary_source_path.is_absolute():
+                boundary_source_path = manifest_path.parent / boundary_source_path
+            boundary_doc = load_boundary_map(boundary_source_path, expected_work=str(work["title"]))
+            boundary_body = (json.dumps(boundary_doc, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
+            boundary_path = item_dir / "boundaries.json"
+            if boundary_path.exists() and boundary_path.read_bytes() != boundary_body:
+                raise FileExistsError(f"archived boundary map differs: {boundary_path}")
+            atomic_write(boundary_path, boundary_body)
+            boundary_source = boundary_doc.get("boundary_source") if isinstance(boundary_doc.get("boundary_source"), dict) else {}
+            boundary_review = boundary_source.get("license_review") if isinstance(boundary_source.get("license_review"), dict) else {}
+            boundary_license = str(boundary_source.get("license") or "unknown")
+            boundary_review_status = boundary_review.get("status")
+            boundary_meta = {
+                "path": str(boundary_path.relative_to(snapshot_dir)),
+                "sha256": sha256_bytes(boundary_body),
+                "source_title": boundary_source.get("title"),
+                "source_url": boundary_source.get("url"),
+                "license": boundary_license,
+                "license_review": boundary_review,
+                "license_resolved": boundary_review_status == "approved" or (
+                    boundary_license.strip().lower() not in UNKNOWN_LICENSES
+                    and boundary_review_status != "rejected"
+                ),
+                "boundary_count": len(boundary_doc["boundaries"]),
+            }
+
         license_name = str(text_doc.get("license") or "unknown")
         review = work.get("license_review") if isinstance(work.get("license_review"), dict) else {}
-        reviewed = review.get("status") == "approved"
-        license_resolved = license_name.strip().lower() not in UNKNOWN_LICENSES or reviewed
+        review_status = review.get("status")
+        reviewed = review_status == "approved"
+        license_resolved = reviewed or (
+            license_name.strip().lower() not in UNKNOWN_LICENSES and review_status != "rejected"
+        )
         entry = {
             "provenance_id": pid,
             "corpus": work["corpus"],
@@ -99,6 +135,7 @@ def download(*, manifest_path: Path, root: Path, snapshot: str, attempts: int, t
                 "last_modified": text_response.last_modified if text_response else None,
             },
             "schema": schema_meta,
+            "boundary_map": boundary_meta,
             "downloaded_at": utc_now(),
         }
         write_json(item_dir / "metadata.json", entry)
@@ -112,7 +149,13 @@ def download(*, manifest_path: Path, root: Path, snapshot: str, attempts: int, t
         "manifest_sha256": sha256_bytes(manifest_path.read_bytes()),
         "works": entries,
         "complete": len(entries) == len(works),
-        "licenses_resolved": all(entry["license_resolved"] for entry in entries),
+        "licenses_resolved": all(
+            entry["license_resolved"] and (
+                entry["corpus"] != "bavli"
+                or bool(entry.get("boundary_map", {}).get("license_resolved"))
+            )
+            for entry in entries
+        ),
     }
     write_json(report_path, report)
     return report

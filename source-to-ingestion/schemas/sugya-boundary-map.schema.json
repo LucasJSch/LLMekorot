@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mekorot.local/schemas/sugya-boundary-map.schema.json",
+  "title": "Mekorot sugya boundary map v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "work", "unit_type", "hierarchy_level", "boundary_source", "boundaries"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "work": {"type": "string", "minLength": 1},
+    "unit_type": {"const": "sugya"},
+    "hierarchy_level": {"const": "top_level"},
+    "boundary_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "url", "license", "license_review"],
+      "properties": {
+        "title": {"type": "string", "minLength": 1},
+        "url": {"type": "string", "minLength": 1},
+        "license": {"type": "string", "minLength": 1},
+        "license_review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "note"],
+          "properties": {
+            "status": {"enum": ["pending", "approved", "rejected"]},
+            "note": {"type": "string"}
+          }
+        }
+      }
+    },
+    "boundaries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "status", "start"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "label": {"type": "string", "minLength": 1},
+          "title": {"type": "string", "minLength": 1},
+          "parent_id": {"type": "string", "minLength": 1},
+          "status": {"enum": ["draft", "provisional", "reviewed"]},
+          "start": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["text"],
+            "properties": {
+              "text": {"type": "string", "minLength": 1},
+              "ref": {"type": "string", "minLength": 1},
+              "include_segment_start": {"type": "boolean"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

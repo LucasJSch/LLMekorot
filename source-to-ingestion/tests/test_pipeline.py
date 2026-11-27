@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 
 from mekorot_corpus.cleaning import clean_text
+from mekorot_corpus.boundaries import align_boundary_map, normalize_search, normalized_with_offsets
 from mekorot_corpus.discovery import discover, selection_template
 from mekorot_corpus.downloader import download
 from mekorot_corpus.exporter import export
@@ -71,11 +72,30 @@ class CorpusPipelineTests(unittest.TestCase):
                 "title": title,
                 "schema": {"depth": len(sections), "sectionNames": sections},
             })
-            works.append({
+            selected = {
                 "corpus": corpus, "title": title, "version_title": version,
                 "json_url": path.as_uri(), "schema_url": schema.as_uri(),
                 "license_review": {"status": "pending", "note": "embedded license"},
-            })
+            }
+            if corpus == "bavli":
+                boundary_path = self.write_json("berakhot-boundaries.json", {
+                    "schema_version": 1,
+                    "work": "Berakhot",
+                    "unit_type": "sugya",
+                    "hierarchy_level": "top_level",
+                    "boundary_source": {
+                        "title": "Reviewed fixture division",
+                        "url": "https://example.test/boundaries",
+                        "license": "CC-BY",
+                        "license_review": {"status": "pending", "note": "embedded license"},
+                    },
+                    "boundaries": [
+                        {"id": "sugya-1", "title": "מאימתי", "status": "reviewed", "start": {"ref": "Berakhot 2a:1", "text": "מתני׳ מאימתי"}},
+                        {"id": "sugya-2", "title": "וחכמים", "status": "reviewed", "start": {"ref": "Berakhot 2a:2", "text": "וחכמים אומרים"}},
+                    ],
+                })
+                selected["boundary_map"] = boundary_path.name
+            works.append(selected)
         manifest = self.write_json("selection.json", {"schema_version": 1, "works": works})
 
         downloaded = download(manifest_path=manifest, root=self.root, snapshot="fixture", attempts=1, timeout=5)
@@ -87,14 +107,84 @@ class CorpusPipelineTests(unittest.TestCase):
         self.assertTrue(checked["valid"])
         package = export(root=self.root, snapshot="fixture")
         self.assertTrue(package["complete"])
-        self.assertEqual(9, package["total_records"])
+        self.assertEqual(8, package["total_records"])
 
         files = list((self.root / "ingestion" / "fixture").glob("*.jsonl"))
         rows = [row for path in files for row in load_jsonl(path)]
         bavli = [row for row in rows if row["corpus"] == "bavli"]
-        self.assertEqual(["Berakhot 2a:1", "Berakhot 2a:2", "Berakhot 2b:1"], [row["source_ref"] for row in bavli])
-        self.assertEqual("Berakhot 2a", bavli[0]["parent_ref"])
+        self.assertEqual(["Berakhot sugya-1", "Berakhot sugya-2"], [row["source_ref"] for row in bavli])
+        self.assertEqual(["ברכות 2a:1"], [segment["ref"] for segment in bavli[0]["segments"]])
+        self.assertEqual(["ברכות 2a:2", "ברכות 2b:1"], [segment["ref"] for segment in bavli[1]["segments"]])
+        self.assertEqual("Reviewed fixture division", bavli[0]["boundary"]["source_title"])
         self.assertEqual("מאימתי", [row for row in rows if row["corpus"] == "mishnah"][0]["segments"][0]["text"].split()[-1])
+
+    def test_search_normalization_preserves_original_offsets(self) -> None:
+        text = "מַתְנִי׳  האשה—נקנית"
+        normalized, offsets = normalized_with_offsets(text)
+        self.assertEqual("מתני האשה נקנית", normalized)
+        start = normalized.index("האשה")
+        self.assertEqual("האשה", text[offsets[start]:offsets[start] + 4])
+        self.assertEqual("האשה נקנית", normalize_search("הָאִשָּׁה, נקנית!"))
+
+    def test_provisional_alignment_orders_starts_and_covers_cross_daf_opening(self) -> None:
+        text = self.write_json("yevamot.json", {
+            "title": "Yevamot", "sectionNames": ["Daf", "Line"],
+            "text": [[], [], ["מתני׳ חמש עשרה נשים פוטרות צרותיהן"],
+                     ["ואשת אחיו שלא היה בעולמו וכלתו", "סוגיה אחרת מתחילה כאן"]],
+        })
+        draft = self.write_json("yevamot-draft.json", {
+            "schema_version": 1, "work": "Yevamot", "unit_type": "sugya",
+            "hierarchy_level": "top_level",
+            "boundary_source": {
+                "title": "Fixture", "url": "https://example.test", "license": "private-study",
+                "license_review": {"status": "pending", "note": ""},
+            },
+            "boundaries": [
+                {"id": "draft-1", "title": "Opening (2b)", "status": "draft",
+                 "start": {"text": "ואשת אחיו שלא היה בעולמו", "include_segment_start": True}},
+                {"id": "draft-2", "title": "Next", "status": "draft",
+                 "start": {"text": "סוגיה אחרת מתחילה כאן"}},
+                {"id": "draft-3", "title": "Duplicate", "status": "draft",
+                 "start": {"text": "סוגיה אחרת מתחילה כאן"}},
+            ],
+        })
+        output, report = self.base / "aligned.json", self.base / "alignment-report.json"
+        summary = align_boundary_map(
+            boundary_path=draft, text_path=text, output=output, report_path=report,
+            minimum_score=0, minimum_margin=0, provisional_order=True,
+        )
+        aligned = json.loads(output.read_text(encoding="utf-8"))
+        self.assertEqual(2, summary["output_boundaries"])
+        self.assertEqual(1, summary["needs_review"])
+        self.assertEqual("Yevamot 2a:1", aligned["boundaries"][0]["start"]["ref"])
+        self.assertEqual("duplicate_start", summary["results"][2]["status"])
+
+    def test_unreviewed_bavli_boundary_blocks_preparation(self) -> None:
+        doc = {
+            "language": "he", "isSource": True, "title": "Kiddushin", "heTitle": "קידושין",
+            "versionTitle": "Fixture", "license": "CC-BY", "sectionNames": ["Daf", "Line"],
+            "text": [[], [], ["מתני׳ האשה נקנית", "גמרא"]],
+        }
+        source = self.write_json("kiddushin.json", doc)
+        schema = self.write_json("kiddushin-schema.json", {
+            "title": "Kiddushin", "schema": {"depth": 2, "sectionNames": ["Daf", "Line"]},
+        })
+        boundary = self.write_json("kiddushin-boundaries.json", {
+            "schema_version": 1, "work": "Kiddushin", "unit_type": "sugya", "hierarchy_level": "top_level",
+            "boundary_source": {
+                "title": "Fixture", "url": "https://example.test", "license": "CC-BY",
+                "license_review": {"status": "pending", "note": "embedded license"},
+            },
+            "boundaries": [{"id": "s1", "title": "Opening", "status": "draft", "start": {"text": "מתני׳ האשה נקנית"}}],
+        })
+        manifest = self.write_json("kiddushin-selection.json", {"schema_version": 1, "works": [{
+            "corpus": "bavli", "title": "Kiddushin", "version_title": "Fixture",
+            "json_url": source.as_uri(), "schema_url": schema.as_uri(), "boundary_map": boundary.name,
+        }]})
+        download(manifest_path=manifest, root=self.root, snapshot="draft", attempts=1, timeout=5)
+        report = prepare(root=self.root, snapshot="draft")
+        self.assertFalse(report["complete"])
+        self.assertIn("unreviewed_boundary", {issue["code"] for issue in report["works"][0]["issues"]})
 
     def test_cleaning_removes_known_footnotes_and_reports_unknown_tags(self) -> None:
         cleaned, unknown = clean_text('טקסט<sup class="footnote-marker">1</sup><i class="footnote">הערה</i><br>המשך')
@@ -126,6 +216,26 @@ class CorpusPipelineTests(unittest.TestCase):
         self.assertFalse(package["complete"])
         self.assertEqual([], package["works"])
         self.assertEqual(1, len(package["excluded_works"]))
+
+    def test_rejected_review_overrides_embedded_public_domain_label(self) -> None:
+        doc = {
+            "language": "he", "isSource": True, "title": "Tosefta Test", "heTitle": "תוספתא בדיקה",
+            "versionTitle": "Conflicting edition", "license": "Public Domain",
+            "sectionNames": ["Chapter", "Tosefta"], "text": [["ברייתא"]],
+        }
+        source = self.write_json("conflict.json", doc)
+        schema = self.write_json("conflict-schema.json", {
+            "title": "Tosefta Test", "schema": {"depth": 2, "sectionNames": ["Chapter", "Tosefta"]},
+        })
+        manifest = self.write_json("conflict-selection.json", {"works": [{
+            "corpus": "tosefta", "title": "Tosefta Test", "version_title": "Conflicting edition",
+            "json_url": source.as_uri(), "schema_url": schema.as_uri(),
+            "license_review": {"status": "rejected", "note": "upstream terms conflict"},
+        }]})
+        report = download(manifest_path=manifest, root=self.root, snapshot="conflict", attempts=1, timeout=5)
+        self.assertFalse(report["licenses_resolved"])
+        prepare(root=self.root, snapshot="conflict")
+        self.assertFalse(validate(root=self.root, snapshot="conflict")["valid"])
 
 
 if __name__ == "__main__":

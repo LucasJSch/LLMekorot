@@ -3,12 +3,13 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any, Iterator
 
+from .boundaries import load_boundary_map, normalize_search, normalized_with_offsets
 from .cleaning import clean_text
 from .constants import CORPORA, SCHEMA_VERSION, TRANSFORMATION_VERSION
 from .util import read_json, safe_name, sha256_bytes, stable_token, utc_now, write_json, write_jsonl
 
 
-UNIT_TYPES = {"mishnah": "mishnah", "tosefta": "tosefta_unit", "bavli": "passage", "yerushalmi": "passage"}
+UNIT_TYPES = {"mishnah": "mishnah", "tosefta": "tosefta_unit", "bavli": "sugya", "yerushalmi": "passage"}
 
 
 def _daf(index: int) -> str:
@@ -43,6 +44,112 @@ def _leaves(value: Any, indexes: tuple[int, ...] = ()) -> Iterator[tuple[tuple[i
 
 def _display_title(doc: dict[str, Any]) -> str:
     return str(doc.get("heTitle") or doc.get("title"))
+
+
+def _resolve_start(boundary: dict[str, Any], leaves: list[dict[str, Any]]) -> tuple[int, int]:
+    start = boundary.get("start")
+    if not isinstance(start, dict) or not isinstance(start.get("text"), str) or not start["text"].strip():
+        raise ValueError(f"boundary {boundary.get('id')} needs start.text")
+    anchor = normalize_search(start["text"])
+    if len(anchor) < 8:
+        raise ValueError(f"boundary {boundary.get('id')} has an anchor that is too short")
+    requested_ref = start.get("ref")
+    matches: list[tuple[int, int]] = []
+    for leaf_index, leaf in enumerate(leaves):
+        if requested_ref and requested_ref not in {leaf["source_ref"], leaf["ref"]}:
+            continue
+        normalized, offsets = normalized_with_offsets(leaf["text"])
+        cursor = 0
+        while True:
+            found = normalized.find(anchor, cursor)
+            if found < 0:
+                break
+            offset = 0 if start.get("include_segment_start") else offsets[found]
+            matches.append((leaf_index, offset))
+            cursor = found + 1
+    if len(matches) != 1:
+        raise ValueError(f"boundary {boundary.get('id')} anchor matched {len(matches)} locations")
+    return matches[0]
+
+
+def _slice_sugya(leaves: list[dict[str, Any]], start: tuple[int, int], end: tuple[int, int]) -> list[dict[str, str]]:
+    start_leaf, start_offset = start
+    end_leaf, end_offset = end
+    segments: list[dict[str, str]] = []
+    for index in range(start_leaf, end_leaf + 1):
+        leaf = leaves[index]
+        left = start_offset if index == start_leaf else 0
+        right = end_offset if index == end_leaf else len(leaf["text"])
+        text = leaf["text"][left:right].strip()
+        if text:
+            segments.append({"ref": leaf["ref"], "text": text})
+    return segments
+
+
+def _prepare_sugyot(entry: dict[str, Any], doc: dict[str, Any], leaves: list[dict[str, Any]], raw_dir: Path) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    metadata = entry.get("boundary_map")
+    if not isinstance(metadata, dict):
+        return [], [{"code": "missing_boundary_map", "message": "Bavli requires a boundary map"}]
+    path = raw_dir / metadata["path"]
+    if sha256_bytes(path.read_bytes()) != metadata["sha256"]:
+        raise ValueError(f"boundary-map checksum mismatch: {path}")
+    boundary_map = load_boundary_map(path, expected_work=entry["title"])
+    boundaries = boundary_map["boundaries"]
+    issues: list[dict[str, Any]] = []
+    starts: list[tuple[int, int]] = []
+    for boundary in boundaries:
+        if boundary.get("status") not in {"provisional", "reviewed"}:
+            issues.append({"code": "unreviewed_boundary", "boundary_id": boundary.get("id")})
+        try:
+            starts.append(_resolve_start(boundary, leaves))
+        except ValueError as exc:
+            issues.append({"code": "boundary_alignment", "boundary_id": boundary.get("id"), "message": str(exc)})
+    if issues:
+        return [], issues
+    if starts != sorted(starts) or len(set(starts)) != len(starts):
+        return [], [{"code": "boundary_order", "message": "boundaries must resolve to unique increasing positions"}]
+    if starts[0] != (0, 0):
+        return [], [{"code": "leading_gap", "message": "first boundary does not begin at the first nonempty passage"}]
+
+    final_end = (len(leaves) - 1, len(leaves[-1]["text"]))
+    rows: list[dict[str, Any]] = []
+    source = boundary_map["boundary_source"]
+    for index, (boundary, start) in enumerate(zip(boundaries, starts)):
+        end = starts[index + 1] if index + 1 < len(starts) else final_end
+        segments = _slice_sugya(leaves, start, end)
+        if not segments:
+            issues.append({"code": "empty_sugya", "boundary_id": boundary.get("id")})
+            continue
+        first_ref, last_ref = segments[0]["ref"], segments[-1]["ref"]
+        display_ref = first_ref if first_ref == last_ref else f"{first_ref}–{last_ref}"
+        content = "\n".join(segment["text"] for segment in segments)
+        boundary_id = str(boundary["id"])
+        rows.append({
+            "schema_version": SCHEMA_VERSION,
+            "id": f"bavli.{stable_token(entry['title'], entry['version_title'], boundary_id)}",
+            "corpus": "bavli",
+            "work": _display_title(doc),
+            "edition": entry["version_title"],
+            "unit_type": "sugya",
+            "ref": display_ref,
+            "source_ref": f"{entry['title']} {boundary_id}",
+            "parent_ref": str(boundary.get("parent_id") or entry["title"]),
+            "order": index + 1,
+            "segments": segments,
+            "provenance_id": entry["provenance_id"],
+            "content_sha256": sha256_bytes(content.encode("utf-8")),
+            "boundary": {
+                "id": boundary_id,
+                "title": str(boundary.get("title") or boundary.get("label") or boundary_id),
+                "status": str(boundary["status"]),
+                "source_title": str(source.get("title") or ""),
+                "source_url": str(source.get("url") or ""),
+                "source_sha256": metadata["sha256"],
+                "start": {"ref": leaves[start[0]]["source_ref"], "offset": start[1]},
+                "end": {"ref": leaves[end[0]]["source_ref"], "offset": end[1]},
+            },
+        })
+    return rows, issues
 
 
 def prepare(*, root: Path, snapshot: str) -> dict[str, Any]:
@@ -84,6 +191,7 @@ def prepare(*, root: Path, snapshot: str) -> dict[str, Any]:
 
         output_rows: list[dict[str, Any]] = []
         issues: list[dict[str, Any]] = []
+        cleaned_leaves: list[dict[str, Any]] = []
         order = 0
         for indexes, raw in _leaves(text_tree):
             if not indexes:
@@ -106,6 +214,9 @@ def prepare(*, root: Path, snapshot: str) -> dict[str, Any]:
                 issues.append({"code": "empty_after_cleaning", "source_ref": source_ref})
                 continue
             order += 1
+            cleaned_leaves.append({"source_ref": source_ref, "ref": display_ref, "text": cleaned})
+            if corpus == "bavli":
+                continue
             canonical = (corpus, entry["title"], entry["version_title"], source_ref)
             record_id = f"{corpus}.{stable_token(*canonical)}"
             output_rows.append({
@@ -123,6 +234,10 @@ def prepare(*, root: Path, snapshot: str) -> dict[str, Any]:
                 "provenance_id": entry["provenance_id"],
                 "content_sha256": sha256_bytes(cleaned.encode("utf-8")),
             })
+
+        if corpus == "bavli" and not any(issue["code"] not in {"empty_position"} for issue in issues):
+            output_rows, boundary_issues = _prepare_sugyot(entry, doc, cleaned_leaves, raw_dir)
+            issues.extend(boundary_issues)
 
         filename = safe_name(f"{entry['corpus']}-{entry['title']}-{entry['version_title']}") + ".jsonl"
         output_path = prepared_dir / filename

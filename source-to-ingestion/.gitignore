@@ -6,4 +6,5 @@ data/corpus/raw/
 data/corpus/prepared/
 data/corpus/ingestion/
 data/corpus/reports/
+data/corpus/private/
 

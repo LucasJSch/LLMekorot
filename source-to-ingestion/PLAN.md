@@ -6,7 +6,7 @@ Create a reproducible preparation pipeline in `mekorot_llm`:
 
 **Discover editions → download → preserve originals → extract referenced text → validate → export JSONL.**
 
-Preparation v1 covers Mishnah, Tosefta, Bavli, and Yerushalmi. **Sugya division is deferred to preparation v2.** No OCR, translation, embeddings, or answer generation is included.
+Preparation v1 covers Kiddushin and Yevamot in Mishnah, Tosefta, and Bavli. Bavli is divided using reviewed editorial sugya maps derived from the published Menachmiyot editions. No OCR, translation, embeddings, or answer generation is included.
 
 Use Sefaria’s structured exports as the primary acquisition source. Its export project provides a catalog, text files, and schemas through a public storage bucket. Verify representative files before bulk acquisition; raw payloads could not be inspected during this planning session. ([Export documentation](https://github.com/Sefaria/Sefaria-Export))
 
@@ -39,10 +39,9 @@ Use each work’s schema to interpret its arrays and addresses. Do not assume al
 |---|---|
 | Mishnah | Individual numbered mishnah |
 | Tosefta | Individual numbered unit in the chosen edition |
-| Bavli | Individual referenced source segment, grouped under its amud |
-| Yerushalmi | Individual referenced source segment, retaining its edition’s chapter/halacha or other address hierarchy |
+| Bavli | Reviewed sugya assembled from exact referenced source spans |
 
-Bavli and Yerushalmi records use `unit_type: "passage"`. Their source segmentation is provisional for retrieval and carries no claim to represent complete sugyot.
+Bavli records use `unit_type: "sugya"`. The boundary source, checksum, exact aligned start/end positions, and review status are preserved separately from the base text.
 
 ### Cleaning rules
 
@@ -55,11 +54,11 @@ Bavli and Yerushalmi records use `unit_type: "passage"`. Their source segmentati
 - Preserve empty positions in the reference mapping. Report missing text instead of renumbering later segments.
 - Retain repeated passages at their distinct canonical locations.
 
-**Deliverables:** canonical passage records, source-reference mapping, and extraction issue report.
+**Deliverables:** canonical unit records, source-reference mapping, reviewed Bavli boundary maps, and extraction issue report.
 
 ## 3. Export the Ingestion Package
 
-Keep the previously planned JSONL contract, extending it to support provisional passages and acquisition provenance.
+Keep the previously planned JSONL contract, extending it with reviewed sugya boundary provenance.
 
 ### Record contract
 
@@ -73,7 +72,7 @@ Add:
 - `parent_ref`: enclosing section for context expansion.
 - `provenance_id`: link to the package’s edition and download manifest.
 
-Allow `unit_type: "passage"` alongside `mishnah` and `tosefta_unit`. Each segment retains its own reference and original extracted text.
+Allow `unit_type: "sugya"` alongside `mishnah` and `tosefta_unit`. Each sugya segment retains its own reference and original extracted text.
 
 Generate stable IDs from corpus, work, edition, and canonical reference. Keep content checksums separate so correcting text does not change its identity.
 
@@ -93,9 +92,9 @@ data/corpus/
 - Publish a sample package first, followed by the validated corpus package.
 - Exclude failed works from export and mark the package incomplete; never silently describe a partial acquisition as the full corpus.
 
-### Preparation v2 compatibility
+### Boundary-map maintenance
 
-Keep passage IDs stable. Future sugya maps will group those IDs into reviewed units without redownloading or copying source text manually. The ingestion exporter can then emit `sugya` records while retaining the original passage references.
+Keep the preserved base-text snapshot independent of its reviewed boundary map. Correcting a boundary regenerates sugya records without redownloading or manually copying source text, while every segment retains its original reference.
 
 ## 4. Commands and Acceptance Checks
 

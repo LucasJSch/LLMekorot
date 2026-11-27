@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from .constants import CATALOG_URL, corpus_root
+from .boundaries import align_boundary_map, extract_menachmiyot
 from .discovery import discover, selection_template
 from .downloader import download
 from .exporter import export
@@ -66,6 +67,26 @@ def cmd_export(args: argparse.Namespace) -> int:
     return 0 if package["complete"] else 2
 
 
+def cmd_extract_boundaries(args: argparse.Namespace) -> int:
+    result = extract_menachmiyot(
+        pdf=Path(args.pdf), output=Path(args.output), work=args.work,
+        source_title=args.source_title, source_url=args.source_url, license_name=args.license,
+    )
+    _print({"output": args.output, "boundary_count": len(result["boundaries"]), "status": "draft"})
+    return 0
+
+
+def cmd_align_boundaries(args: argparse.Namespace) -> int:
+    result = align_boundary_map(
+        boundary_path=Path(args.boundary_map), text_path=Path(args.text),
+        output=Path(args.output), report_path=Path(args.report),
+        minimum_score=args.minimum_score, minimum_margin=args.minimum_margin,
+        provisional_order=args.provisional_order,
+    )
+    _print({key: result[key] for key in ("work", "total", "aligned", "needs_review")})
+    return 0 if result["needs_review"] == 0 else 2
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="corpus", description="Prepare explicit Sefaria editions for Mekorot ingestion")
     subparsers = parser.add_subparsers(dest="command", required=True)
@@ -76,6 +97,28 @@ def build_parser() -> argparse.ArgumentParser:
     discover_parser.add_argument("--catalog-cache", default="data/corpus/manifests/books.json")
     discover_parser.add_argument("--selection-template", default="data/corpus/manifests/selection.json")
     discover_parser.set_defaults(func=cmd_discover)
+
+    boundary_parser = subparsers.add_parser("extract-boundaries", help="extract a reviewable sugya boundary draft from a Menachmiyot PDF")
+    boundary_parser.add_argument("--pdf", required=True)
+    boundary_parser.add_argument("--work", required=True)
+    boundary_parser.add_argument("--source-title", required=True)
+    boundary_parser.add_argument("--source-url", required=True)
+    boundary_parser.add_argument("--license", default="unknown")
+    boundary_parser.add_argument("--output", required=True)
+    boundary_parser.set_defaults(func=cmd_extract_boundaries)
+
+    align_parser = subparsers.add_parser("align-boundaries", help="align a draft boundary map to an exact Sefaria base text")
+    align_parser.add_argument("--boundary-map", required=True)
+    align_parser.add_argument("--text", required=True, help="downloaded Sefaria edition JSON")
+    align_parser.add_argument("--output", required=True)
+    align_parser.add_argument("--report", required=True)
+    align_parser.add_argument("--minimum-score", type=float, default=0.68)
+    align_parser.add_argument("--minimum-margin", type=float, default=0.02)
+    align_parser.add_argument(
+        "--provisional-order", action="store_true",
+        help="sort accepted starts by source position and report/collapse duplicate starts",
+    )
+    align_parser.set_defaults(func=cmd_align_boundaries)
 
     for name, function in (("download", cmd_download), ("prepare", cmd_prepare), ("validate", cmd_validate), ("export", cmd_export)):
         child = subparsers.add_parser(name)
