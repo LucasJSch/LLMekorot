@@ -34,6 +34,11 @@ def record_errors(record: dict[str, Any]) -> list[str]:
             errors.append("Bavli sugya requires boundary provenance")
         elif boundary["status"] not in {"provisional", "reviewed"}:
             errors.append("Bavli boundary status must be provisional or reviewed")
+        elif boundary.get("authority") == "ground_truth" and (
+            boundary["status"] != "reviewed"
+            or boundary.get("scope") != "top_level_numbered_sugyot"
+        ):
+            errors.append("ground-truth Bavli boundary must be reviewed with top-level numbered scope")
     if not isinstance(record["order"], int) or record["order"] < 1:
         errors.append("order must be a positive integer")
     segments = record["segments"]

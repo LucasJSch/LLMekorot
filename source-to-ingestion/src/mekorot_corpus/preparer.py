@@ -95,10 +95,30 @@ def _prepare_sugyot(entry: dict[str, Any], doc: dict[str, Any], leaves: list[dic
         raise ValueError(f"boundary-map checksum mismatch: {path}")
     boundary_map = load_boundary_map(path, expected_work=entry["title"])
     boundaries = boundary_map["boundaries"]
+    source = boundary_map["boundary_source"]
+    ground_truth = source.get("authority") == "ground_truth"
     issues: list[dict[str, Any]] = []
+    if ground_truth:
+        if source.get("scope") != "top_level_numbered_sugyot":
+            issues.append({
+                "code": "boundary_scope",
+                "message": "ground-truth boundary scope must be top_level_numbered_sugyot",
+            })
+        expected_count = source.get("expected_boundary_count")
+        if not isinstance(expected_count, int) or expected_count < 1 or len(boundaries) != expected_count:
+            issues.append({
+                "code": "boundary_count",
+                "expected": expected_count,
+                "actual": len(boundaries),
+            })
     starts: list[tuple[int, int]] = []
     for boundary in boundaries:
-        if boundary.get("status") not in {"provisional", "reviewed"}:
+        if ground_truth and boundary.get("status") != "reviewed":
+            issues.append({
+                "code": "unreviewed_ground_truth_boundary",
+                "boundary_id": boundary.get("id"),
+            })
+        elif not ground_truth and boundary.get("status") not in {"provisional", "reviewed"}:
             issues.append({"code": "unreviewed_boundary", "boundary_id": boundary.get("id")})
         try:
             starts.append(_resolve_start(boundary, leaves))
@@ -113,7 +133,6 @@ def _prepare_sugyot(entry: dict[str, Any], doc: dict[str, Any], leaves: list[dic
 
     final_end = (len(leaves) - 1, len(leaves[-1]["text"]))
     rows: list[dict[str, Any]] = []
-    source = boundary_map["boundary_source"]
     for index, (boundary, start) in enumerate(zip(boundaries, starts)):
         end = starts[index + 1] if index + 1 < len(starts) else final_end
         segments = _slice_sugya(leaves, start, end)
@@ -147,6 +166,10 @@ def _prepare_sugyot(entry: dict[str, Any], doc: dict[str, Any], leaves: list[dic
                 "source_sha256": metadata["sha256"],
                 "start": {"ref": leaves[start[0]]["source_ref"], "offset": start[1]},
                 "end": {"ref": leaves[end[0]]["source_ref"], "offset": end[1]},
+                **({
+                    "authority": "ground_truth",
+                    "scope": str(source["scope"]),
+                } if ground_truth else {}),
             },
         })
     return rows, issues

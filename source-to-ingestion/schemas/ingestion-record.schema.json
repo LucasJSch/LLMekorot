@@ -42,11 +42,21 @@
         "id": {"type": "string", "minLength": 1},
         "title": {"type": "string", "minLength": 1},
         "status": {"enum": ["provisional", "reviewed"]},
+        "authority": {"const": "ground_truth"},
+        "scope": {"const": "top_level_numbered_sugyot"},
         "source_title": {"type": "string", "minLength": 1},
         "source_url": {"type": "string", "minLength": 1},
         "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
         "start": {"$ref": "#/$defs/position"},
         "end": {"$ref": "#/$defs/position"}
+      },
+      "if": {
+        "required": ["authority"],
+        "properties": {"authority": {"const": "ground_truth"}}
+      },
+      "then": {
+        "required": ["scope"],
+        "properties": {"status": {"const": "reviewed"}}
       }
     }
   },

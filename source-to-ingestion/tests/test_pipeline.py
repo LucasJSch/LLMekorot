@@ -18,8 +18,8 @@ from mekorot_corpus.cli import build_parser
 from mekorot_corpus.discovery import discover, selection_template
 from mekorot_corpus.downloader import download
 from mekorot_corpus.exporter import export
-from mekorot_corpus.preparer import prepare
-from mekorot_corpus.util import load_jsonl
+from mekorot_corpus.preparer import _prepare_sugyot, prepare
+from mekorot_corpus.util import load_jsonl, sha256_bytes
 from mekorot_corpus.validator import validate
 
 
@@ -315,6 +315,9 @@ class CorpusPipelineTests(unittest.TestCase):
         self.assertEqual(["first", "second"], [item["id"] for item in reviewed["boundaries"]])
         self.assertEqual(["reviewed", "reviewed"], [item["status"] for item in reviewed["boundaries"]])
         self.assertEqual("פתיחת המסכת ממש", reviewed["boundaries"][0]["start"]["text"])
+        self.assertEqual("ground_truth", reviewed["boundary_source"]["authority"])
+        self.assertEqual("top_level_numbered_sugyot", reviewed["boundary_source"]["scope"])
+        self.assertEqual(2, reviewed["boundary_source"]["expected_boundary_count"])
         self.assertEqual(2, summary["reviewed"])
         self.assertEqual(0, summary["unresolved"])
         self.assertEqual(2, len(summary["decisions"]))
@@ -357,6 +360,59 @@ class CorpusPipelineTests(unittest.TestCase):
         report = prepare(root=self.root, snapshot="draft")
         self.assertFalse(report["complete"])
         self.assertIn("unreviewed_boundary", {issue["code"] for issue in report["works"][0]["issues"]})
+
+    def test_ground_truth_map_requires_all_reviewed_boundaries(self) -> None:
+        raw_dir = self.base / "raw"
+        raw_dir.mkdir()
+        path = self.write_json("ground-truth.json", {
+            "schema_version": 1, "work": "Kiddushin", "unit_type": "sugya",
+            "hierarchy_level": "top_level",
+            "boundary_source": {
+                "title": "Menachmiyot", "url": "https://example.test/menachmiyot",
+                "license": "private-study", "license_review": {"status": "approved", "note": "personal use"},
+                "authority": "ground_truth", "scope": "top_level_numbered_sugyot",
+                "expected_boundary_count": 2,
+            },
+            "boundaries": [
+                {"id": "s1", "title": "First", "status": "reviewed",
+                 "start": {"ref": "Kiddushin 2a:1", "text": "פתיחת מסכת ארוכה"}},
+                {"id": "s2", "title": "Second", "status": "provisional",
+                 "start": {"ref": "Kiddushin 2a:2", "text": "פתיחת סוגיה שניה"}},
+            ],
+        })
+        archived = raw_dir / path.name
+        archived.write_bytes(path.read_bytes())
+        entry = {
+            "title": "Kiddushin", "version_title": "Fixture", "provenance_id": "fixture",
+            "boundary_map": {"path": archived.name, "sha256": sha256_bytes(archived.read_bytes())},
+        }
+        doc = {"title": "Kiddushin", "heTitle": "קידושין"}
+        leaves = [
+            {"source_ref": "Kiddushin 2a:1", "ref": "קידושין 2a:1", "text": "פתיחת מסכת ארוכה"},
+            {"source_ref": "Kiddushin 2a:2", "ref": "קידושין 2a:2", "text": "פתיחת סוגיה שניה וסופה"},
+        ]
+        rows, issues = _prepare_sugyot(entry, doc, leaves, raw_dir)
+        self.assertEqual([], rows)
+        self.assertIn("unreviewed_ground_truth_boundary", {issue["code"] for issue in issues})
+
+        value = json.loads(archived.read_text(encoding="utf-8"))
+        value["boundaries"][1]["status"] = "reviewed"
+        value["boundary_source"]["expected_boundary_count"] = 3
+        archived.write_text(json.dumps(value, ensure_ascii=False), encoding="utf-8")
+        entry["boundary_map"]["sha256"] = sha256_bytes(archived.read_bytes())
+        rows, issues = _prepare_sugyot(entry, doc, leaves, raw_dir)
+        self.assertEqual([], rows)
+        self.assertIn("boundary_count", {issue["code"] for issue in issues})
+
+        value["boundary_source"]["expected_boundary_count"] = 2
+        archived.write_text(json.dumps(value, ensure_ascii=False), encoding="utf-8")
+        entry["boundary_map"]["sha256"] = sha256_bytes(archived.read_bytes())
+        rows, issues = _prepare_sugyot(entry, doc, leaves, raw_dir)
+        self.assertEqual([], issues)
+        self.assertEqual(2, len(rows))
+        self.assertEqual("reviewed", rows[0]["boundary"]["status"])
+        self.assertEqual("ground_truth", rows[0]["boundary"]["authority"])
+        self.assertEqual("top_level_numbered_sugyot", rows[0]["boundary"]["scope"])
 
     def test_cleaning_removes_known_footnotes_and_reports_unknown_tags(self) -> None:
         cleaned, unknown = clean_text('טקסט<sup class="footnote-marker">1</sup><i class="footnote">הערה</i><br>המשך')

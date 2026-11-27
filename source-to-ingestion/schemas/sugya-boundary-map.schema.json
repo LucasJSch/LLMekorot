@@ -18,6 +18,9 @@
         "title": {"type": "string", "minLength": 1},
         "url": {"type": "string", "minLength": 1},
         "license": {"type": "string", "minLength": 1},
+        "authority": {"const": "ground_truth"},
+        "scope": {"const": "top_level_numbered_sugyot"},
+        "expected_boundary_count": {"type": "integer", "minimum": 1},
         "license_review": {
           "type": "object",
           "additionalProperties": false,
@@ -27,7 +30,12 @@
             "note": {"type": "string"}
           }
         }
-      }
+      },
+      "if": {
+        "required": ["authority"],
+        "properties": {"authority": {"const": "ground_truth"}}
+      },
+      "then": {"required": ["scope", "expected_boundary_count"]}
     },
     "boundaries": {
       "type": "array",

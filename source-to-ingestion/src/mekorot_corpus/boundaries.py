@@ -357,6 +357,11 @@ def finalize_boundary_map(
     ordered_ids = [item[1]["id"] for item in resolved]
     audit_by_id = {item["boundary_id"]: item for item in audit}
     boundary_map["boundaries"] = [item[1] for item in resolved]
+    boundary_map["boundary_source"].update({
+        "authority": "ground_truth",
+        "scope": "top_level_numbered_sugyot",
+        "expected_boundary_count": len(resolved),
+    })
     summary = {
         "schema_version": 1,
         "work": work,
