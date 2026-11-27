@@ -81,7 +81,7 @@ def cmd_align_boundaries(args: argparse.Namespace) -> int:
         boundary_path=Path(args.boundary_map), text_path=Path(args.text),
         output=Path(args.output), report_path=Path(args.report),
         minimum_score=args.minimum_score, minimum_margin=args.minimum_margin,
-        provisional_order=args.provisional_order,
+        ground_truth=args.ground_truth,
     )
     _print({key: result[key] for key in ("work", "total", "aligned", "needs_review")})
     return 0 if result["needs_review"] == 0 else 2
@@ -115,8 +115,8 @@ def build_parser() -> argparse.ArgumentParser:
     align_parser.add_argument("--minimum-score", type=float, default=0.68)
     align_parser.add_argument("--minimum-margin", type=float, default=0.02)
     align_parser.add_argument(
-        "--provisional-order", action="store_true",
-        help="sort accepted starts by source position and report/collapse duplicate starts",
+        "--ground-truth", action="store_true",
+        help="preserve every editorial division and report candidates for collisions or uncertain starts",
     )
     align_parser.set_defaults(func=cmd_align_boundaries)
 

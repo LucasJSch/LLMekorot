@@ -4,9 +4,11 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from mekorot_corpus.cleaning import clean_text
-from mekorot_corpus.boundaries import align_boundary_map, normalize_search, normalized_with_offsets
+from mekorot_corpus.boundaries import align_boundary_map, extract_menachmiyot, normalize_search, normalized_with_offsets
+from mekorot_corpus.cli import build_parser
 from mekorot_corpus.discovery import discover, selection_template
 from mekorot_corpus.downloader import download
 from mekorot_corpus.exporter import export
@@ -126,11 +128,12 @@ class CorpusPipelineTests(unittest.TestCase):
         self.assertEqual("האשה", text[offsets[start]:offsets[start] + 4])
         self.assertEqual("האשה נקנית", normalize_search("הָאִשָּׁה, נקנית!"))
 
-    def test_provisional_alignment_orders_starts_and_covers_cross_daf_opening(self) -> None:
+    def test_ground_truth_alignment_never_collapses_boundaries(self) -> None:
         text = self.write_json("yevamot.json", {
             "title": "Yevamot", "sectionNames": ["Daf", "Line"],
             "text": [[], [], ["מתני׳ חמש עשרה נשים פוטרות צרותיהן"],
-                     ["ואשת אחיו שלא היה בעולמו וכלתו", "סוגיה אחרת מתחילה כאן"]],
+                     ["ואשת אחיו שלא היה בעולמו וכלתו", "סוגיה אחרת מתחילה כאן",
+                      "סוגיה אחרת ממש מתחילה כאן"]],
         })
         draft = self.write_json("yevamot-draft.json", {
             "schema_version": 1, "work": "Yevamot", "unit_type": "sugya",
@@ -151,13 +154,84 @@ class CorpusPipelineTests(unittest.TestCase):
         output, report = self.base / "aligned.json", self.base / "alignment-report.json"
         summary = align_boundary_map(
             boundary_path=draft, text_path=text, output=output, report_path=report,
-            minimum_score=0, minimum_margin=0, provisional_order=True,
+            minimum_score=0.68, minimum_margin=0.02, ground_truth=True,
         )
         aligned = json.loads(output.read_text(encoding="utf-8"))
-        self.assertEqual(2, summary["output_boundaries"])
-        self.assertEqual(1, summary["needs_review"])
+        self.assertEqual(3, summary["output_boundaries"])
+        self.assertEqual(["draft-1", "draft-2", "draft-3"], [item["id"] for item in aligned["boundaries"]])
         self.assertEqual("Yevamot 2a:1", aligned["boundaries"][0]["start"]["ref"])
-        self.assertEqual("duplicate_start", summary["results"][2]["status"])
+        self.assertEqual("collision", summary["results"][1]["status"])
+        self.assertEqual("collision", summary["results"][2]["status"])
+        for result in summary["results"][1:]:
+            self.assertGreaterEqual(len(result["candidates"]), 2)
+            self.assertNotEqual(result["candidates"][0]["ref"], result["candidates"][1]["ref"])
+            self.assertEqual(
+                {"ref", "text", "score", "leaf_index", "word_index"},
+                set(result["candidates"][0]),
+            )
+        self.assertEqual(["draft", "draft"], [item["status"] for item in aligned["boundaries"][1:]])
+
+    def test_menachmiyot_extraction_excludes_lettered_sub_sugyot(self) -> None:
+        pdf = self.base / "fixture.pdf"
+        pdf.write_bytes(b"fixture")
+        output = self.base / "boundaries.json"
+        extracted = "\n".join([
+            "סוגיה 5: סוגיה ראשית",
+            "פתיחת סוגיה ראשית 12",
+            "סוגיה 5א: תת סוגיה",
+            "פתיחת תת סוגיה 13",
+            "סוגיה 6: סוגיה שניה",
+            "פתיחת סוגיה שניה 14",
+        ])
+
+        def fake_pdftotext(args: list[str], **_: object) -> None:
+            Path(args[3]).write_text(extracted, encoding="utf-8")
+
+        with patch("mekorot_corpus.boundaries.subprocess.run", side_effect=fake_pdftotext):
+            result = extract_menachmiyot(
+                pdf=pdf, output=output, work="Yevamot", source_title="Fixture",
+                source_url="https://example.test/fixture.pdf", license_name="private-study",
+            )
+
+        self.assertEqual(2, len(result["boundaries"]))
+        self.assertEqual(
+            ["סוגיה 5: סוגיה ראשית", "סוגיה 6: סוגיה שניה"],
+            [boundary["label"] for boundary in result["boundaries"]],
+        )
+
+    def test_align_cli_exposes_ground_truth_mode(self) -> None:
+        args = build_parser().parse_args([
+            "align-boundaries", "--boundary-map", "draft.json", "--text", "text.json",
+            "--output", "aligned.json", "--report", "report.json", "--ground-truth",
+        ])
+        self.assertTrue(args.ground_truth)
+
+    def test_ground_truth_alignment_marks_reversed_starts_for_review(self) -> None:
+        text = self.write_json("reversed-text.json", {
+            "title": "Yevamot", "sectionNames": ["Daf", "Line"],
+            "text": [[], [], ["פתיחת סוגיה ראשונה ממש", "פתיחת סוגיה שניה ממש"]],
+        })
+        draft = self.write_json("reversed-draft.json", {
+            "schema_version": 1, "work": "Yevamot", "unit_type": "sugya",
+            "hierarchy_level": "top_level",
+            "boundary_source": {
+                "title": "Fixture", "url": "https://example.test", "license": "private-study",
+                "license_review": {"status": "pending", "note": ""},
+            },
+            "boundaries": [
+                {"id": "later", "title": "Later (ב ע\"א)", "status": "draft", "start": {"text": "פתיחת סוגיה שניה ממש"}},
+                {"id": "earlier", "title": "Earlier (ב ע\"א)", "status": "draft", "start": {"text": "פתיחת סוגיה ראשונה ממש"}},
+            ],
+        })
+        output, report = self.base / "reversed-aligned.json", self.base / "reversed-report.json"
+        summary = align_boundary_map(
+            boundary_path=draft, text_path=text, output=output, report_path=report,
+            minimum_score=0.68, minimum_margin=0.02, ground_truth=True,
+        )
+        aligned = json.loads(output.read_text(encoding="utf-8"))
+        self.assertEqual(["later", "earlier"], [item["id"] for item in aligned["boundaries"]])
+        self.assertEqual(["draft", "draft"], [item["status"] for item in aligned["boundaries"]])
+        self.assertEqual(["out_of_order", "out_of_order"], [item["status"] for item in summary["results"]])
 
     def test_unreviewed_bavli_boundary_blocks_preparation(self) -> None:
         doc = {

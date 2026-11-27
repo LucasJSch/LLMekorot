@@ -113,11 +113,13 @@ def _word_spans(text: str) -> tuple[list[str], list[tuple[int, int]]]:
     return words, spans
 
 
-def _best_leaf_match(anchor: str, leaves: list[dict[str, Any]], indexes: list[int]) -> tuple[float, float, int, int] | None:
+def _ranked_leaf_matches(
+    anchor: str, leaves: list[dict[str, Any]], indexes: list[int], *, limit: int = 5,
+) -> list[dict[str, Any]]:
     anchor_words = normalize_search(anchor).split()
     if not anchor_words:
-        return None
-    candidates: list[tuple[float, int, int]] = []
+        return []
+    candidates: dict[tuple[int, int], float] = {}
     target_length = len(anchor_words)
     lengths = range(max(3, int(target_length * 0.75)), max(4, int(target_length * 1.25)) + 1)
     for leaf_index in indexes:
@@ -128,19 +130,29 @@ def _best_leaf_match(anchor: str, leaves: list[dict[str, Any]], indexes: list[in
                 if len(window) < 3:
                     continue
                 score = SequenceMatcher(None, anchor_words, window, autojunk=False).ratio()
-                candidates.append((score, leaf_index, start))
-    if not candidates:
-        return None
-    candidates.sort(reverse=True)
-    best = candidates[0]
-    runner_up = next((item for item in candidates[1:] if item[1:] != best[1:]), (0.0, -1, -1))
-    return best[0], runner_up[0], best[1], best[2]
+                key = (leaf_index, start)
+                candidates[key] = max(score, candidates.get(key, 0.0))
+    ranked: list[dict[str, Any]] = []
+    for (leaf_index, word_index), score in sorted(
+        candidates.items(), key=lambda item: (-item[1], item[0][0], item[0][1]),
+    )[:limit]:
+        words, spans = _word_spans(leaves[leaf_index]["text"])
+        anchor_end = min(len(words), word_index + max(3, min(10, target_length)))
+        text = leaves[leaf_index]["text"][spans[word_index][0]:spans[anchor_end - 1][1]]
+        ranked.append({
+            "ref": leaves[leaf_index]["ref"],
+            "text": text,
+            "score": round(score, 4),
+            "leaf_index": leaf_index,
+            "word_index": word_index,
+        })
+    return ranked
 
 
 def align_boundary_map(
     *, boundary_path: Path, text_path: Path, output: Path, report_path: Path,
     minimum_score: float = 0.68, minimum_margin: float = 0.02,
-    provisional_order: bool = False,
+    ground_truth: bool = False,
 ) -> dict[str, Any]:
     boundary_map = load_boundary_map(boundary_path, expected_work=json.loads(text_path.read_text(encoding="utf-8"))["title"])
     doc = json.loads(text_path.read_text(encoding="utf-8"))
@@ -157,14 +169,18 @@ def align_boundary_map(
             candidates = [index for index, leaf in enumerate(leaves) if leaf["daf"] == daf]
         else:
             candidates = list(range(previous_leaf, min(len(leaves), previous_leaf + 80)))
-        match = _best_leaf_match(str(start["text"]), leaves, candidates)
+        matches = _ranked_leaf_matches(str(start["text"]), leaves, candidates)
         result: dict[str, Any] = {"boundary_id": updated["id"], "daf_hint": daf}
-        if match is None:
+        if not matches:
             updated["status"] = "draft"
-            result.update({"status": "unresolved", "reason": "no candidate text"})
+            result.update({"status": "unresolved", "reason": "no candidate text", "candidates": []})
             aligned_positions.append(None)
         else:
-            score, runner_up, leaf_index, word_index = match
+            best = matches[0]
+            score = float(best["score"])
+            runner_up = float(matches[1]["score"]) if len(matches) > 1 else 0.0
+            leaf_index = int(best["leaf_index"])
+            word_index = int(best["word_index"])
             words, spans = _word_spans(leaves[leaf_index]["text"])
             if boundary_index == 0 and start.get("include_segment_start"):
                 # The first Menachmiyot heading may cite where the opening
@@ -187,39 +203,37 @@ def align_boundary_map(
                 "status": "aligned" if accepted else "needs_review",
                 "ref": leaves[leaf_index]["ref"], "score": round(score, 4),
                 "runner_up_score": round(runner_up, 4), "original_anchor": boundary["start"]["text"],
-                "aligned_anchor": exact_anchor,
+                "aligned_anchor": exact_anchor, "candidates": matches,
             })
             aligned_positions.append((leaf_index, word_index))
         aligned.append(updated)
         results.append(result)
 
-    if provisional_order:
-        # PDF column extraction can present headings out of reading order. For a
-        # provisional corpus, source order is authoritative. Starts that resolve
-        # to the same source position cannot form two non-empty units, so retain
-        # the stronger match and report every collapsed draft explicitly.
-        positioned = [
-            (position, index, boundary, results[index])
-            for index, (position, boundary) in enumerate(zip(aligned_positions, aligned))
-            if position is not None and boundary["status"] == "provisional"
-        ]
-        positioned.sort(key=lambda item: (item[0], -float(item[3].get("score", 0)), item[1]))
-        kept: list[tuple[tuple[int, int], int, dict[str, Any], dict[str, Any]]] = []
-        seen_positions: set[tuple[int, int]] = set()
-        for item in positioned:
-            position, _, _, result = item
-            if position in seen_positions:
-                result["status"] = "duplicate_start"
-                result["reason"] = "another draft boundary resolved to the same source position"
+    if ground_truth:
+        positions: dict[tuple[int, int], list[int]] = {}
+        for index, position in enumerate(aligned_positions):
+            if position is not None:
+                positions.setdefault(position, []).append(index)
+        for indexes in positions.values():
+            if len(indexes) < 2:
                 continue
-            seen_positions.add(position)
-            kept.append(item)
-        aligned = []
-        for output_index, (_, _, boundary, result) in enumerate(kept, start=1):
-            output_id = f"sugya-{output_index:04d}"
-            result["output_boundary_id"] = output_id
-            boundary["id"] = output_id
-            aligned.append(boundary)
+            identifiers = [aligned[index]["id"] for index in indexes]
+            for index in indexes:
+                aligned[index]["status"] = "draft"
+                results[index]["status"] = "collision"
+                results[index]["reason"] = "multiple ground-truth boundaries selected the same source position"
+                results[index]["collides_with"] = [identifier for identifier in identifiers if identifier != aligned[index]["id"]]
+        for index in range(1, len(aligned_positions)):
+            previous = aligned_positions[index - 1]
+            current = aligned_positions[index]
+            if previous is None or current is None or current >= previous:
+                continue
+            for affected in (index - 1, index):
+                if results[affected]["status"] == "collision":
+                    continue
+                aligned[affected]["status"] = "draft"
+                results[affected]["status"] = "out_of_order"
+                results[affected]["reason"] = "ground-truth boundary starts are not in source order"
     boundary_map["boundaries"] = aligned
     summary = {
         "schema_version": 1,
@@ -228,7 +242,7 @@ def align_boundary_map(
         "aligned": sum(result["status"] == "aligned" for result in results),
         "needs_review": sum(result["status"] != "aligned" for result in results),
         "output_boundaries": len(aligned),
-        "provisional_source_order": provisional_order,
+        "ground_truth": ground_truth,
         "results": results,
     }
     write_json(output, boundary_map)
