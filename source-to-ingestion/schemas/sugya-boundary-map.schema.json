@@ -57,6 +57,7 @@
             "properties": {
               "text": {"type": "string", "minLength": 1},
               "ref": {"type": "string", "minLength": 1},
+              "word_index": {"type": "integer", "minimum": 0},
               "include_segment_start": {"type": "boolean"}
             }
           }

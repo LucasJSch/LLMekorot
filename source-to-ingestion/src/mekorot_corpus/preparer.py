@@ -3,7 +3,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any, Iterator
 
-from .boundaries import load_boundary_map, normalize_search, normalized_with_offsets
+from .boundaries import _word_spans, load_boundary_map, normalize_search, normalized_with_offsets
 from .cleaning import clean_text
 from .constants import CORPORA, SCHEMA_VERSION, TRANSFORMATION_VERSION
 from .util import read_json, safe_name, sha256_bytes, stable_token, utc_now, write_json, write_jsonl
@@ -51,9 +51,29 @@ def _resolve_start(boundary: dict[str, Any], leaves: list[dict[str, Any]]) -> tu
     if not isinstance(start, dict) or not isinstance(start.get("text"), str) or not start["text"].strip():
         raise ValueError(f"boundary {boundary.get('id')} needs start.text")
     anchor = normalize_search(start["text"])
+    requested_ref = start.get("ref")
+    word_index = start.get("word_index")
+    if word_index is not None:
+        if not isinstance(requested_ref, str) or not requested_ref:
+            raise ValueError(f"boundary {boundary.get('id')} with word_index needs start.ref")
+        if not isinstance(word_index, int) or word_index < 0:
+            raise ValueError(f"boundary {boundary.get('id')} has an invalid word_index")
+        requested = [
+            (leaf_index, leaf) for leaf_index, leaf in enumerate(leaves)
+            if requested_ref in {leaf["source_ref"], leaf["ref"]}
+        ]
+        if len(requested) != 1:
+            raise ValueError(f"boundary {boundary.get('id')} ref matched {len(requested)} passages")
+        leaf_index, leaf = requested[0]
+        words, spans = _word_spans(leaf["text"])
+        if word_index >= len(words):
+            raise ValueError(f"boundary {boundary.get('id')} word_index is outside its passage")
+        offset = spans[word_index][0]
+        if normalize_search(leaf["text"][offset:]).find(anchor) != 0:
+            raise ValueError(f"boundary {boundary.get('id')} anchor does not match its word_index")
+        return leaf_index, offset
     if len(anchor) < 8:
         raise ValueError(f"boundary {boundary.get('id')} has an anchor that is too short")
-    requested_ref = start.get("ref")
     matches: list[tuple[int, int]] = []
     for leaf_index, leaf in enumerate(leaves):
         if requested_ref and requested_ref not in {leaf["source_ref"], leaf["ref"]}:

@@ -1,6 +1,6 @@
 # Mekorot corpus preparation
 
-This package turns explicitly selected Hebrew editions from the Sefaria Export into deterministic JSONL files for the Mekorot RAG pipeline. The initial corpus is Kiddushin and Yevamot in Mishnah, Tosefta, and Bavli. Mishnah and Tosefta are exported as their numbered units; Bavli is assembled into provisional or reviewed sugyot.
+This package turns explicitly selected Hebrew editions from the Sefaria Export into deterministic JSONL files for the Mekorot RAG pipeline. The initial corpus is Kiddushin and Yevamot in Mishnah, Tosefta, and Bavli. Mishnah and Tosefta are exported as their numbered units; Bavli is divided into the 201 Kiddushin and 380 Yevamot top-level numbered sugyot in the Menachmiyot editions.
 
 ## Install
 
@@ -30,7 +30,7 @@ The filter requires the base category depth used by the Sefaria export. This kee
 
 For every work to include, copy one candidate's exact `version_title`, `json_url`, and `schema_url` into `selection.json`. Leave unselected entries null or remove them. Never select `merged`.
 
-For each Bavli work, add `boundary_map`, relative to the selection manifest. The map records a reviewed ordered list of sugya starts. Each start contains a sufficiently long exact-text anchor and may include a Sefaria `ref` to disambiguate it. Preparation rejects draft, missing, ambiguous, duplicated, or out-of-order boundaries.
+For each Bavli work, add `boundary_map`, relative to the selection manifest. The map records a reviewed ordered list of sugya starts. Each finalized start contains an exact-text anchor, a Sefaria `ref`, and its word offset within that segment. Ground-truth maps also declare `authority`, `scope`, and `expected_boundary_count`; preparation rejects draft, missing, ambiguous, duplicated, out-of-order, or count-mismatched boundaries.
 
 License metadata lives inside each edition file and is recorded during download. If the edition says `unknown`, investigate its source and set `license_review.status` to `approved` only after that review. Set the status to `rejected` when published upstream terms conflict with otherwise permissive metadata; this explicitly blocks export until the edition is replaced or permission is documented. Put the decision and evidence in `license_review.note`.
 
@@ -63,13 +63,27 @@ The command intentionally writes `status: draft`. Align its anchors against the 
 corpus align-boundaries \
   --boundary-map data/corpus/manifests/boundaries/kiddushin-draft.json \
   --text data/corpus/raw/<snapshot>/items/<provenance-id>/text.json \
-  --output data/corpus/manifests/boundaries/kiddushin.json \
-  --report data/corpus/reports/kiddushin-alignment.json
+  --output data/corpus/private/boundaries/kiddushin-aligned.json \
+  --report data/corpus/private/reports/kiddushin-alignment.json \
+  --ground-truth
 ```
 
-The report separates accepted matches from low-confidence or ambiguous ones. Aligned starts are marked `provisional`; only a human review should change them to `reviewed`. For an explicitly provisional private build, `--minimum-score 0 --minimum-margin 0 --provisional-order` emits source-ordered starts and collapses duplicate starts while reporting every collapse. This makes a structurally valid provisional corpus; it does **not** turn low-confidence matches into editorially verified divisions.
+The report separates accepted matches from low-confidence, colliding, or out-of-order ones. `--ground-truth` preserves every Menachmiyot heading and returns ranked Sefaria candidates; it never collapses two editorial divisions.
 
-When a printed mishnah immediately precedes a sugya, the draft attaches that contextual passage to the following sugya from the start of its Sefaria segment; the separately selected Mishnah corpus still supplies the canonical mishnah record. Review every proposed division against the PDF, correct its anchor to match the selected reusable base-text edition, record reuse permission for the editorial map, and change that boundary to `status: reviewed`. PDF extraction never becomes authoritative by itself.
+Record one explicit source-position decision for every heading, then finalize the reviewed map:
+
+```bash
+corpus finalize-boundaries \
+  --boundary-map data/corpus/private/boundaries/kiddushin-aligned.json \
+  --text data/corpus/raw/<snapshot>/items/<provenance-id>/text.json \
+  --decisions data/corpus/private/reviews/kiddushin-decisions.json \
+  --output data/corpus/private/boundaries/kiddushin-reviewed.json \
+  --report data/corpus/private/reports/kiddushin-review.json
+```
+
+Finalization requires exactly one decision per boundary, derives an exact Sefaria anchor, repairs PDF column order, and rejects missing, unknown, duplicate, or non-covering positions. It marks the output as Menachmiyot ground truth only after all divisions pass those checks.
+
+When a printed mishnah immediately precedes a sugya, the draft attaches that contextual passage to the following sugya from the start of its Sefaria segment; the separately selected Mishnah corpus still supplies the canonical mishnah record. Menachmiyot controls where top-level units begin, while the selected Sefaria Wikisource edition supplies stored wording and canonical references. Lettered Menachmiyot sub-sugyot are deliberately not separate retrieval units.
 
 ### 4. Prepare and inspect
 

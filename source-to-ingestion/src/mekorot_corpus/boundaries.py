@@ -334,7 +334,11 @@ def finalize_boundary_map(
         exact_anchor = leaf["text"][spans[word_index][0]:spans[anchor_end - 1][1]]
         updated = json.loads(json.dumps(boundary, ensure_ascii=False))
         original_start = json.loads(json.dumps(updated["start"], ensure_ascii=False))
-        updated["start"] = {"ref": decision["ref"], "text": exact_anchor}
+        updated["start"] = {
+            "ref": decision["ref"],
+            "text": exact_anchor,
+            "word_index": word_index,
+        }
         updated["status"] = "reviewed"
         position = (leaf_index, word_index)
         resolved.append((position, updated, decision))

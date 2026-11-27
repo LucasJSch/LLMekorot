@@ -18,7 +18,7 @@ from mekorot_corpus.cli import build_parser
 from mekorot_corpus.discovery import discover, selection_template
 from mekorot_corpus.downloader import download
 from mekorot_corpus.exporter import export
-from mekorot_corpus.preparer import _prepare_sugyot, prepare
+from mekorot_corpus.preparer import _prepare_sugyot, _resolve_start, prepare
 from mekorot_corpus.util import load_jsonl, sha256_bytes
 from mekorot_corpus.validator import validate
 
@@ -315,6 +315,7 @@ class CorpusPipelineTests(unittest.TestCase):
         self.assertEqual(["first", "second"], [item["id"] for item in reviewed["boundaries"]])
         self.assertEqual(["reviewed", "reviewed"], [item["status"] for item in reviewed["boundaries"]])
         self.assertEqual("פתיחת המסכת ממש", reviewed["boundaries"][0]["start"]["text"])
+        self.assertEqual(0, reviewed["boundaries"][0]["start"]["word_index"])
         self.assertEqual("ground_truth", reviewed["boundary_source"]["authority"])
         self.assertEqual("top_level_numbered_sugyot", reviewed["boundary_source"]["scope"])
         self.assertEqual(2, reviewed["boundary_source"]["expected_boundary_count"])
@@ -333,6 +334,27 @@ class CorpusPipelineTests(unittest.TestCase):
                 boundary_path=aligned, text_path=text, decisions_path=incomplete,
                 output=output, report_path=report,
             )
+
+    def test_reviewed_word_index_resolves_short_and_repeated_anchors(self) -> None:
+        leaves = [{
+            "source_ref": "Yevamot 40a:12", "ref": "יבמות 40a:12",
+            "text": "אם יש שם אב נכסים של אב ואחר כך אם יש שם אב נכסים של אב",
+        }]
+        repeated = {
+            "id": "repeated", "status": "reviewed",
+            "start": {
+                "ref": "Yevamot 40a:12", "text": "אם יש שם אב נכסים של אב",
+                "word_index": 9,
+            },
+        }
+        self.assertEqual((0, 32), _resolve_start(repeated, leaves))
+
+        short_leaves = [{"source_ref": "Yevamot 50b:13", "ref": "יבמות 50b:13", "text": "אמר רבא"}]
+        short = {
+            "id": "short", "status": "reviewed",
+            "start": {"ref": "Yevamot 50b:13", "text": "אמר רבא", "word_index": 0},
+        }
+        self.assertEqual((0, 0), _resolve_start(short, short_leaves))
 
     def test_unreviewed_bavli_boundary_blocks_preparation(self) -> None:
         doc = {

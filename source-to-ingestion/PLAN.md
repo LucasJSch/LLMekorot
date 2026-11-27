@@ -6,7 +6,7 @@ Create a reproducible preparation pipeline in `mekorot_llm`:
 
 **Discover editions → download → preserve originals → extract referenced text → validate → export JSONL.**
 
-Preparation v1 covers Kiddushin and Yevamot in Mishnah, Tosefta, and Bavli. Bavli is divided using reviewed editorial sugya maps derived from the published Menachmiyot editions. No OCR, translation, embeddings, or answer generation is included.
+Preparation v1 covers Kiddushin and Yevamot in Mishnah, Tosefta, and Bavli. Bavli is divided using reviewed editorial sugya maps derived from the published Menachmiyot editions: 201 top-level Kiddushin sugyot and 380 top-level Yevamot sugyot. No OCR, translation, embeddings, or answer generation is included.
 
 Use Sefaria’s structured exports as the primary acquisition source. Its export project provides a catalog, text files, and schemas through a public storage bucket. Verify representative files before bulk acquisition; raw payloads could not be inspected during this planning session. ([Export documentation](https://github.com/Sefaria/Sefaria-Export))
 
@@ -41,7 +41,9 @@ Use each work’s schema to interpret its arrays and addresses. Do not assume al
 | Tosefta | Individual numbered unit in the chosen edition |
 | Bavli | Reviewed sugya assembled from exact referenced source spans |
 
-Bavli records use `unit_type: "sugya"`. The boundary source, checksum, exact aligned start/end positions, and review status are preserved separately from the base text.
+Bavli records use `unit_type: "sugya"`. Menachmiyot is the ground-truth authority for top-level numbered divisions; lettered sub-sugyot remain inside their numbered parent. The selected Sefaria edition is authoritative for text and canonical references. The boundary source, checksum, authority, scope, exact aligned start/end positions, and review status are preserved separately from the base text.
+
+Alignment is hybrid: extract the Menachmiyot body headings, retain all identities, generate ranked Sefaria candidates, explicitly review every start, and finalize only when the positions are unique, strictly increasing, and cover the complete tractate. Automatic confidence never deletes or merges a Menachmiyot division.
 
 ### Cleaning rules
 
