@@ -1,24 +1,475 @@
 {
-  "schema_version": 1,
-  "name": "Hebrew retrieval development set v1",
   "language": "he",
   "snapshot": "personal-reviewed-v2-2026-11-27",
   "package_path": "../../source-to-ingestion/data/corpus/ingestion/personal-reviewed-v2-2026-11-27/package.json",
   "package_sha256": "f6b43d63a4126d80d876b15c281a5125f5036ef14a3fe1d9e59cc5f38c7d1661",
+  "schema_version": 2,
+  "name": "Complete two-page Hebrew retrieval evaluation v2",
+  "source_pages": [
+    {
+      "id": "KID-002",
+      "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+      "expected_locators": [
+        "1a",
+        "1b",
+        "1c",
+        "1d",
+        "2a",
+        "2b",
+        "2c",
+        "2d",
+        "3a",
+        "3b",
+        "3c",
+        "3d",
+        "4a",
+        "4b",
+        "4c",
+        "4d1",
+        "4d2",
+        "5a",
+        "5b",
+        "6a",
+        "6b",
+        "6c",
+        "7a",
+        "7b",
+        "7c",
+        "7d",
+        "8a1",
+        "8a2",
+        "8b",
+        "9a",
+        "9b1",
+        "9b2",
+        "9c",
+        "9d"
+      ],
+      "excluded_locators": {
+        "1d": "הקטעים דנים בלשונות קידושין ובחריג של דיבור קודם. תשובת האתר מכלילה אמירה לשלוש הדרכים ומפנה לרש״י ברי״ף, שאינו מיובא; אין כאן תווית לתשובה מלאה.",
+        "2c": "תשובת האתר מסתמכת על ביאור המטבעות: פרוטה מנחושת לעומת מטבעות כסף. לא אותר מקור מלא לכך במהדורות המיובאות; נדרש פירוש או מקור נומיסמטי.",
+        "3c": "הקטע כולל דיני מאמר בשני יבמים ויבמה אחת, אך אינו מפרש במישרין את כל טענת תשובת האתר על איסור האחים. נדרש ביאור רש״י לקידושין ב ע״א או אימות מקור נוסף.",
+        "7a": "הגמרא מזכירה בדיקה וסיבות אונס, אך אינה מפרטת כאן את כל מסגרת הבדיקה. נדרש פירוש רש״י או משנה זבים ב:ב שאינה בקורפוס.",
+        "7b": "הרשימה המלאה נמצאת במשנה זבים ב:ב ובפירושה; היא אינה במקורות המיובאים שנבחרו."
+      }
+    },
+    {
+      "id": "YEV-121",
+      "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+      "expected_locators": [
+        "1a",
+        "1b",
+        "1c",
+        "1d",
+        "2a",
+        "2b",
+        "2c",
+        "2d",
+        "3a",
+        "3b",
+        "3c",
+        "3d",
+        "4a",
+        "4b",
+        "4c",
+        "5a",
+        "5b",
+        "5c",
+        "5d",
+        "6a",
+        "6b",
+        "7a1",
+        "7a2",
+        "7b",
+        "7c",
+        "8a",
+        "8b",
+        "8c",
+        "8d",
+        "9a",
+        "9b",
+        "9c",
+        "9d",
+        "10a",
+        "10b",
+        "10c",
+        "11a",
+        "11b",
+        "11c",
+        "11d",
+        "12a",
+        "12b",
+        "12c",
+        "12d",
+        "13a",
+        "13b",
+        "13c",
+        "13d"
+      ],
+      "excluded_locators": {
+        "6a": "הגמרא נותנת את הדינים ואת נזק הנחשים בשל הצפיפות. ההסבר המלא על האריות ומרחב הבור נמצא בפירוש שאינו מיובא.",
+        "9b": "הגמרא מתארת איל וזקן המנהיגו; זיהוים כאילו של יצחק וכאברהם מופיע בפירוש שבאתר ולא בגוף הטקסט המיובא.",
+        "9c": "נימוק זכות הצדיק מופיע בגמרא; ההסבר הפיזיולוגי לשתי השעות הראשונות בתשובת האתר דורש פירוש נוסף.",
+        "13c": "הגמרא מזכירה השבחת מקח, אך פרטי המקום ואיכות פירות עזיקה נדרשים מן הפירוש שאינו מיובא.",
+        "13d": "הדיון בפירוש עזיקה, בשמור ובמועד הביעור שייך לרש״י ולתוספות; גוף הגמרא המיובא אינו מכריע את הפירוש הזה."
+      }
+    }
+  ],
   "questions": [
     {
-      "id": "EVAL-001",
-      "question": "מניין לומדת הגמרא שאפשר לקדש אישה בכסף?",
+      "id": "EVAL-KID-002-1a",
+      "question": "באילו דרכים מתבצעים קידושי אישה לפי המשנה?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "conceptual",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "1a",
+      "support_status": "supported",
+      "support_note": "המשנה מונה כסף, שטר וביאה.",
       "provenance": {
         "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 2, question 4(a)",
+        "locator": "1a",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2a:1",
+                "excerpt": "מתני׳ האשה נקנית בשלוש דרכים וקונה את עצמה בשתי דרכים נקנית בכסף בשטר ובביאה בכסף בית שמאי אומרים בדינר ובשווה דינר ובית הלל אומרים בפרוטה ובשווה פרוטה וכמה היא פרוטה אחד משמונה באיסר האיטלקי"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "המשנה מונה כסף, שטר וביאה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-1b",
+      "question": "כיצד פוקעת זיקת הנישואים והאישה קונה את עצמה?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "1b",
+      "support_status": "supported",
+      "support_note": "המשנה מונה גט ומיתת הבעל.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "1b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2a:2",
+                "excerpt": "וקונה את עצמה בגט ובמיתת הבעל היבמה נקנית בביאה וקונה את עצמה בחליצה ובמיתת היבם"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "המשנה מונה גט ומיתת הבעל.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-1c",
+      "question": "מה משמעות הביטוי שהאישה קונה את עצמה, מבחינת האפשרות להינשא שוב?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "1c",
+      "support_status": "supported",
+      "support_note": "קניית עצמה בגט או במיתת הבעל היא יציאתה מן האישות; הפירוש מסביר את משמעות לשון המשנה.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "1c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2a:2",
+                "excerpt": "וקונה את עצמה בגט ובמיתת הבעל היבמה נקנית בביאה וקונה את עצמה בחליצה ובמיתת היבם"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "קניית עצמה בגט או במיתת הבעל היא יציאתה מן האישות; הפירוש מסביר את משמעות לשון המשנה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-2a",
+      "question": "מה השיעור המזערי לקידושי כסף לדעת בית הלל, לעומת שיעורו של בית שמאי?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "2a",
+      "support_status": "supported",
+      "support_note": "בית שמאי דורשים דינר ובית הלל פרוטה.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "2a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2a:1",
+                "excerpt": "מתני׳ האשה נקנית בשלוש דרכים וקונה את עצמה בשתי דרכים נקנית בכסף בשטר ובביאה בכסף בית שמאי אומרים בדינר ובשווה דינר ובית הלל אומרים בפרוטה ובשווה פרוטה וכמה היא פרוטה אחד משמונה באיסר האיטלקי"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "בית שמאי דורשים דינר ובית הלל פרוטה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-2b",
+      "question": "כמה פרוטות יש בדינר לפי יחסי המטבעות של המשנה?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "2b",
+      "support_status": "supported",
+      "support_note": "יחסי המטבעות בברייתא נותנים 6×2×2×8, כלומר 192 פרוטות לדינר.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "2b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.87a11af57f1b8762fcd4",
+            "segments": [
+              {
+                "ref": "קידושין 12a:9",
+                "excerpt": "דתניא פרוטה שאמרו חכמים אחד משמנה באיסר האיטלקי שש מעה כסף דינר מעה שני פונדיונין פונדיון שני איסרין איסר שני מוסמיסים מסמס שני קונטרונקין קונטרנק שתי פרוטות נמצא פרוטה אחת משמנה באיסר האיטלקי"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "יחסי המטבעות בברייתא נותנים 6×2×2×8, כלומר 192 פרוטות לדינר.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-2d",
+      "question": "כמה פרוטות שקולות לאיסר האיטלקי?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "2d",
+      "support_status": "supported",
+      "support_note": "הפרוטה מוגדרת כשמינית איסר.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "2d",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2a:1",
+                "excerpt": "מתני׳ האשה נקנית בשלוש דרכים וקונה את עצמה בשתי דרכים נקנית בכסף בשטר ובביאה בכסף בית שמאי אומרים בדינר ובשווה דינר ובית הלל אומרים בפרוטה ובשווה פרוטה וכמה היא פרוטה אחד משמונה באיסר האיטלקי"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הפרוטה מוגדרת כשמינית איסר.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-3a",
+      "question": "מה נובע מכך שקניין יבמה נגמר דווקא בביאה, ולא בכסף או בשטר?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "3a",
+      "support_status": "supported",
+      "support_note": "ביאה גומרת את הקניין; מאמר וגט אינם פוטרים מן החליצה.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "3a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.45f4320a3183f1030909",
+            "segments": [
+              {
+                "ref": "קידושין 14a:1",
+                "excerpt": "(דברים כה, ה) יבמה יבא עליה ולקחה לו לאשה ואימא לכולה מילתא כאשה לא סלקא דעתך דתניא יכול יהו כסף ושטר גומרים בה כדרך שהביאה גומרת בה תלמוד לומר (דברים כה, ה) ויבמה ביאה גומרת בה ואין כסף ושטר גומרים בה"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "unit_id": "bavli.79b945839f12a0da3d80",
+            "segments": [
+              {
+                "ref": "יבמות 50a:7",
+                "excerpt": "כיצד עשה מאמר ביבמתו ונתן לה גט צריכה הימנו חליצה עשה מאמר וחליצה צריכה הימנו גט עשה מאמר ובעל הרי זו כמצותה"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "ביאה גומרת את הקניין; מאמר וגט אינם פוטרים מן החליצה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-3b",
+      "question": "מהו מאמר ביבמה ומה מקור תוקפו?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "3b",
+      "support_status": "supported",
+      "support_note": "הברייתא מתארת כסף או שווה כסף, והגמרא מסבירה מדוע חכמים נתנו למאמר תוקף.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "3b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.87b961da2f7ae51bc2c1",
+            "segments": [
+              {
+                "ref": "יבמות 52a:11",
+                "excerpt": "כיצד מאמר נתן לה כסף או שוה כסף ובשטר כיצד בשטר כיצד כדאמרן כתב לה על הנייר או על החרס אע\"פ שאין בו שוה פרוטה הרי את מקודשת לי אמר אביי ה\"ק שטר כתובת יבמין כיצד"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "unit_id": "bavli.996cfb53a62985b1f1d0",
+            "segments": [
+              {
+                "ref": "יבמות 50b:8",
+                "excerpt": "ומאי טעמא אמור רבנן מאמר ביבמה מהני משום דמהני בעלמא דאי אמרת לא מהני אמרי מאמר לקנות וביאה לקנות ומדמאמר לא מהני ביאה נמי לא מהניא ואתי למיבעל אחר ביאה"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הברייתא מתארת כסף או שווה כסף, והגמרא מסבירה מדוע חכמים נתנו למאמר תוקף.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-3d",
+      "question": "באילו שתי דרכים היבמה משתחררת מזיקתה?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "3d",
+      "support_status": "supported",
+      "support_note": "המשנה מונה חליצה ומיתת היבם.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "3d",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2a:2",
+                "excerpt": "וקונה את עצמה בגט ובמיתת הבעל היבמה נקנית בביאה וקונה את עצמה בחליצה ובמיתת היבם"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "המשנה מונה חליצה ומיתת היבם.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-4a",
+      "question": "מה נלמד מגזרת השווה קיחה–קיחה שבין קידושין לשדה עפרון?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "4a",
+      "support_status": "supported",
+      "support_note": "גזרת השווה מלמדת שקידושין נעשים בכסף.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "4a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
         "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
@@ -34,22 +485,283 @@
           }
         ]
       ],
-      "rationale": "הקטע מציין את גזרת השווה קיחה–קיחה משדה עפרון כמקור לקידושי כסף.",
+      "rationale": "גזרת השווה מלמדת שקידושין נעשים בכסף.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-002",
-      "question": "כיצד מסבירה הגמרא שהקידושין צריכים להיעשות בהסכמת האישה?",
+      "id": "EVAL-KID-002-4b",
+      "question": "איזה ניסוח חלופי מציעה הגמרא לפתיחת המשנה האישה נקנית, ומדוע עולה ההצעה?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "conceptual",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "4b",
+      "support_status": "supported",
+      "support_note": "הגמרא משווה ללשון האיש מקדש בפרק השני.",
       "provenance": {
         "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 2, question 6(b)",
+        "locator": "4b",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2a:3",
+                "excerpt": "גמ׳ האשה נקנית מאי שנא הכא דתני האשה נקנית ומ\"ש התם דתני האיש מקדש משום דקא בעי למתני כסף"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הגמרא משווה ללשון האיש מקדש בפרק השני.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-4c",
+      "question": "מדוע אזכור קידושי כסף מסביר את בחירת המשנה בלשון קניין?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "4c",
+      "support_status": "supported",
+      "support_note": "קידושי כסף נלמדים מקיחת השדה, המוגדרת קניין.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "4c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2a:3",
+                "excerpt": "גמ׳ האשה נקנית מאי שנא הכא דתני האשה נקנית ומ\"ש התם דתני האיש מקדש משום דקא בעי למתני כסף"
+              },
+              {
+                "ref": "קידושין 2a:4",
+                "excerpt": "וכסף מנא לן גמר קיחה קיחה משדה עפרון כתיב הכא (דברים כב,יג) כי יקח איש אשה וכתיב התם (בראשית כג,יג) נתתי כסף השדה קח ממני"
+              },
+              {
+                "ref": "קידושין 2a:5",
+                "excerpt": "וקיחה איקרי קניין דכתיב השדה אשר קנה אברהם"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "קידושי כסף נלמדים מקיחת השדה, המוגדרת קניין.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-4d1",
+      "question": "כיצד הפסוק על השדה שקנה אברהם משמש בדיון בלשון המשנה?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "4d1",
+      "support_status": "supported",
+      "support_note": "הפסוק מראה שקיחה נקראת קניין.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "4d1",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2a:5",
+                "excerpt": "וקיחה איקרי קניין דכתיב השדה אשר קנה אברהם"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הפסוק מראה שקיחה נקראת קניין.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-4d2",
+      "question": "איזו ראיה נוספת מביאה הגמרא מירמיהו לכך שרכישה בכסף נקראת קניין?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "4d2",
+      "support_status": "supported",
+      "support_note": "הגמרא מצטטת שדות בכסף יקנו.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "4d2",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2b:1",
+                "excerpt": "אי נמי שדות בכסף יקנו (ירמיה לב,מד) תני האישה נקנית"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הגמרא מצטטת שדות בכסף יקנו.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-5a",
+      "question": "מדוע הפרק השני משתמש בלשון האיש מקדש במקום האיש קונה?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "5a",
+      "support_status": "supported",
+      "support_note": "הגמרא מבחינה בין לשון תורה ללשון חכמים.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "5a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2b:2",
+                "excerpt": "וניתני התם האיש קונה מעיקרא תני לישנא דאורייתא ולבסוף תני לישנא דרבנן ומאי לישנא דרבנן דאסר לה אכולי עלמא כהקדש"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הגמרא מבחינה בין לשון תורה ללשון חכמים.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-5b",
+      "question": "מה מבטאת המילה קידושין ביחס לאיסורה של האישה על אחרים?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "5b",
+      "support_status": "supported",
+      "support_note": "הקידושין אוסרים אותה על העולם כהקדש.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "5b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2b:2",
+                "excerpt": "וניתני התם האיש קונה מעיקרא תני לישנא דאורייתא ולבסוף תני לישנא דרבנן ומאי לישנא דרבנן דאסר לה אכולי עלמא כהקדש"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הקידושין אוסרים אותה על העולם כהקדש.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-6a",
+      "question": "כיצד סיום המשנה וקונה את עצמה מסביר מדוע פתיחתה אינה האיש קונה?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "6a",
+      "support_status": "supported",
+      "support_note": "המשנה מנוסחת מצד האישה, ומיתת הבעל אינה הקנאה שהוא עושה.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "6a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.b541fcbfe8159c585355",
+            "segments": [
+              {
+                "ref": "קידושין 2b:3",
+                "excerpt": "וניתני הכא האיש קונה משום דקא בעי למיתנא סיפא וקונה את עצמה בדידה תנא נמי רישא בדידה"
+              },
+              {
+                "ref": "קידושין 2b:4",
+                "excerpt": "וניתני האיש קונה ומקנה משום דאיכא מיתת הבעל דלאו איהו קא מקני מן שמיא הוא דמקני לה"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "המשנה מנוסחת מצד האישה, ומיתת הבעל אינה הקנאה שהוא עושה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-KID-002-6b",
+      "question": "מהו ההסבר הנוסף להעדפת האישה נקנית, הקשור להסכמתה?",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "6b",
+      "support_status": "supported",
+      "support_note": "הניסוח מונע משמעות של קניין בעל כורחה.",
+      "provenance": {
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "6b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
         "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
@@ -65,848 +777,711 @@
           }
         ]
       ],
-      "rationale": "הדיון בלשון המשנה מבחין בין קידושין מדעת האישה לבין קידושין בעל כורחה.",
+      "rationale": "הניסוח מונע משמעות של קניין בעל כורחה.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-003",
-      "question": "מה ההבדל בין קידושין במלווה לקידושין בהנאת מלווה?",
+      "id": "EVAL-KID-002-6c",
+      "question": "לשם מה מצוטט הפסוק והודעת להם את הדרך ילכו בה בדיון על שלוש דרכים?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "comparison",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "6c",
+      "support_status": "supported",
+      "support_note": "הפסוק מדגים שימוש בלשון נקבה למילה דרך.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-006.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 6, question 9(a,c)",
+        "locator": "6c",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-006.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.fa219230b5fc0051792e",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 6b:7",
-                "excerpt": "אמר אביי המקדש במלוה אינה מקודשת בהנאת מלוה מקודשת ואסור לעשות כן מפני הערמת רבית"
-              },
-              {
-                "ref": "קידושין 6b:8",
-                "excerpt": "האי הנאת מלוה ה\"ד אילימא דאזקפה דאמר לה ארבע בחמשה הא רבית מעלייתא הוא ועוד היינו מלוה"
-              },
-              {
-                "ref": "קידושין 6b:9",
-                "excerpt": "לא צריכא דארווח לה זימנא:"
+                "ref": "קידושין 2b:6",
+                "excerpt": "ומאי איריא דתני שלוש ליתני שלושה משום דקא בעי למיתני דרך ודרך לשון נקבה הוא דכתיב והדעת להם את הדרך ילכו בה (שמות יח,כ)"
               }
             ]
           }
         ]
       ],
-      "rationale": "אביי מבחין בין מלווה להנאת מלווה; המשך הדיון מגדיר את ההנאה בהארכת זמן הפירעון.",
+      "rationale": "הפסוק מדגים שימוש בלשון נקבה למילה דרך.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-004",
-      "question": "האם מתנה על מנת להחזיר מועילה בקידושין כמו בשאר קניינים?",
+      "id": "EVAL-KID-002-7c",
+      "question": "כיצד הפסוק על יציאה בדרך אחת ומנוסה בשבע דרכים קשור ללשון המשנה בזב?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "comparison",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "7c",
+      "support_status": "supported",
+      "support_note": "הפסוק מדגים שימוש בלשון זכר למילה דרך.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-006.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 6, question 11 (final ruling)",
+        "locator": "7c",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-006.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.4874c9471fc81a7c9526",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 6b:10",
-                "excerpt": "אמר רבא הילך מנה על מנת שתחזירהו לי במכר לא קנה באשה אינה מקודשת בפדיון הבן אין בנו פדוי"
-              },
-              {
-                "ref": "קידושין 6b:13",
-                "excerpt": "ועוד הא רבא הוא דאמר מתנה על מנת להחזיר שמה מתנה דאמר רבא הילך אתרוג זה על מנת שתחזירהו לי נטלו והחזירו יצא ואם לאו לא יצא"
-              },
-              {
-                "ref": "קידושין 6b:14",
-                "excerpt": "אלא אמר רב אשי בכולהו קני לבר מאשה לפי שאין אשה נקנית בחליפין א\"ל רב הונא מר בריה דרב נחמיה לרב אשי הכי אמרינן משמיה דרבא כוותיך:"
+                "ref": "קידושין 2b:7",
+                "excerpt": "ואלא הא דתניא בשבעה דרכים בודקין את הזב ניתני שבע משום דקא בעי למיתני דרך ואשכחן דרך דאיקרי לשון זכר דכתיב בדרך אחד יצאו אליך ובשבעה דרכים ינוסו לפניך (דברים כח,ז) אי הכי קשו קראי אהדדי וקשיא נמי מתני' אהדדי"
               }
             ]
           }
         ]
       ],
-      "rationale": "הדיון כולל את המקרים להשוואה ואת מסקנת רב אשי המחריגה קידושי אישה.",
+      "rationale": "הפסוק מדגים שימוש בלשון זכר למילה דרך.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-005",
-      "question": "אילו חובות מוטלות על האב כלפי בנו, ומה נאמר על אב שאינו מלמד את בנו אומנות?",
+      "id": "EVAL-KID-002-7d",
+      "question": "אילו שתי סתירות מתעוררות מן ההשוואה בין לשונות דרך בפסוקים ובמשניות?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "factual",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "7d",
+      "support_status": "supported",
+      "support_note": "הסתירה היא גם בין הפסוקים וגם בין המשניות לגבי המין הדקדוקי.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 29, question 3(b,d)",
+        "locator": "7d",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.11bc43f49df839dfd21a",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 29a:10",
-                "excerpt": "תנינא להא דת\"ר האב חייב בבנו למולו ולפדותו וללמדו תורה ולהשיאו אשה וללמדו אומנות וי\"א אף להשיטו במים רבי יהודה אומר כל שאינו מלמד את בנו אומנות מלמדו ליסטות ליסטות ס\"ד אלא כאילו מלמדו ליסטות:"
+                "ref": "קידושין 2b:6",
+                "excerpt": "ומאי איריא דתני שלוש ליתני שלושה משום דקא בעי למיתני דרך ודרך לשון נקבה הוא דכתיב והדעת להם את הדרך ילכו בה (שמות יח,כ)"
+              },
+              {
+                "ref": "קידושין 2b:7",
+                "excerpt": "ואלא הא דתניא בשבעה דרכים בודקין את הזב ניתני שבע משום דקא בעי למיתני דרך ואשכחן דרך דאיקרי לשון זכר דכתיב בדרך אחד יצאו אליך ובשבעה דרכים ינוסו לפניך (דברים כח,ז) אי הכי קשו קראי אהדדי וקשיא נמי מתני' אהדדי"
               }
             ]
           }
         ]
       ],
-      "rationale": "הברייתא מונה את חובות האב ומביאה את דברי רבי יהודה על לימוד אומנות.",
+      "rationale": "הסתירה היא גם בין הפסוקים וגם בין המשניות לגבי המין הדקדוקי.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-006",
-      "question": "מי קודם בפדיון כאשר אדם צריך לפדות גם את עצמו וגם את בנו?",
+      "id": "EVAL-KID-002-8a1",
+      "question": "מדוע דרך מופיעה בנקבה בהקשר התורה ובזכר בהקשר המלחמה, ומה תפקיד הפסוק תורת ה׳ תמימה?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "dispute",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "8a1",
+      "support_status": "supported",
+      "support_note": "תורה מתוארת בנקבה ומלחמה מיוחסת לדרכו של האיש.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 29, question 6(a,b)",
+        "locator": "8a1",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.c99f36f4ce536437a06a",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 29a:18",
-                "excerpt": "תנו רבנן הוא לפדות ובנו לפדות הוא קודם לבנו רבי יהודה אומר בנו קודמו שזה מצותו על אביו וזה מצות בנו עליו"
-              },
-              {
-                "ref": "קידושין 29b:1",
-                "excerpt": "כל היכא דליכא אלא חמש סלעים הוא קודם לבנו מאי טעמא מצוה דגופיה עדיפא כי פליגי היכא דאיכא חמש משועבדים וחמש בני חורין"
-              },
-              {
-                "ref": "קידושין 29b:2",
-                "excerpt": "ר' יהודה סבר מלוה דכתיב בתורה ככתובה בשטר דמיא בהני חמש פריק לבריה ואזיל כהן וטריף ליה לחמש משועבדים לדידיה"
+                "ref": "קידושין 2b:8",
+                "excerpt": "קראי אהדדי לא קשיין הכא דבתורה קאי ותורה איקרי לשון נקבה דכתיב תורת ה' תמימה משיבת נפש (תהילים יט,ח) כתב לה בלשון נקבה התם דבמלחמה קאי דדרכו של איש לעשות מלחמה ואין דרכה של אשה לעשות מלחמה כתב לה בלשון זכר"
               }
             ]
           }
         ]
       ],
-      "rationale": "הברייתא מביאה את המחלוקת והמשך הדיון מגביל אותה לפי הכספים העומדים לפדיון.",
+      "rationale": "תורה מתוארת בנקבה ומלחמה מיוחסת לדרכו של האיש.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-007",
-      "question": "אב ואם הנשואים זה לזה מבקשים מבנם מים באותו זמן. את מי עליו לשרת תחילה, ומדוע?",
+      "id": "EVAL-KID-002-8a2",
+      "question": "מדוע משנת קידושין משתמשת בנקבה ואילו משנת בדיקת הזב בזכר?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "case",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "8a2",
+      "support_status": "supported",
+      "support_note": "הראשונה עוסקת באישה והשנייה בבדיקת האיש.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-031.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 31, question 2(a)",
+        "locator": "8a2",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-031.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.db8ed222e10a9384d091",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 31a:4",
-                "excerpt": "שאל בן אלמנה אחת את ר' אליעזר אבא אומר השקיני מים ואימא אומרת השקיני מים איזה מהם קודם אמר ליה הנח כבוד אמך ועשה כבוד אביך שאתה ואמך חייבים בכבוד אביך בא לפני רבי יהושע אמר לו כך"
+                "ref": "קידושין 2b:9",
+                "excerpt": "מתני' אהדדי לא קשיין הכא דלגבי אשה קאי קתני לה בלשון נקבה התם דלגבי איש קאי דדרכו של איש ליבדק ואין דרכה של אשה ליבדק דהא אשה נמי באונס מיטמאה תני לשון זכר"
               }
             ]
           }
         ]
       ],
-      "rationale": "התשובה מסבירה את קדימות האב בכך שגם האם חייבת בכבודו.",
+      "rationale": "הראשונה עוסקת באישה והשנייה בבדיקת האיש.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-008",
-      "question": "כיצד נהג דמא בן נתינה כשביקשו ממנו אבנים לאפוד ואביו ישן, ומה היה שכרו?",
+      "id": "EVAL-KID-002-8b",
+      "question": "מדוע הלשון בשבעה דרכים בודקים את הזב אינה כוללת גם זבה?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "narrative",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "8b",
+      "support_status": "supported",
+      "support_note": "אישה מיטמאה גם באונס ולכן אינה בכלל אותה בדיקה.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-031.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 31, question 4(b,d)",
+        "locator": "8b",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-031.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.593a21d7719f23cdb3f4",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 31a:9",
-                "excerpt": "אמר רב יהודה אמר שמואל שאלו את ר' אליעזר עד היכן כיבוד אב ואם אמר להם צאו וראו מה עשה עובד כוכבים אחד לאביו באשקלון ודמא בן נתינה שמו בקשו ממנו חכמים אבנים לאפוד בששים ריבוא שכר ורב כהנא מתני בשמונים ריבוא והיה מפתח מונח תחת מראשותיו של אביו ולא ציערו"
-              },
-              {
-                "ref": "קידושין 31a:10",
-                "excerpt": "לשנה האחרת נתן הקב\"ה שכרו שנולדה לו פרה אדומה בעדרו נכנסו חכמי ישראל אצלו אמר להם יודע אני בכם שאם אני מבקש מכם כל ממון שבעולם אתם נותנין לי אלא אין אני מבקש מכם אלא אותו ממון שהפסדתי בשביל כבוד אבא"
+                "ref": "קידושין 2b:9",
+                "excerpt": "מתני' אהדדי לא קשיין הכא דלגבי אשה קאי קתני לה בלשון נקבה התם דלגבי איש קאי דדרכו של איש ליבדק ואין דרכה של אשה ליבדק דהא אשה נמי באונס מיטמאה תני לשון זכר"
               }
             ]
           }
         ]
       ],
-      "rationale": "שני הקטעים מתארים את הוויתור על העסקה כדי לא להעיר את האב ואת שכר הפרה האדומה.",
+      "rationale": "אישה מיטמאה גם באונס ולכן אינה בכלל אותה בדיקה.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-009",
-      "question": "מה נאמר בגמרא על מי שמתגבר על פיתוי לעבירת עריות?",
+      "id": "EVAL-KID-002-9a",
+      "question": "למה בחרה המשנה בדרכים ולא בדברים לתיאור אופני הקידושין?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "conceptual",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "9a",
+      "support_status": "supported",
+      "support_note": "ביאה נקראת דרך בפסוק במשלי.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-040.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 40, question 1(a)",
+        "locator": "9a",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-040.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.80228d72139a9a02e640",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 40a:1",
-                "excerpt": "נושאי קיסר שמרוני כל הלילה אמרו ליה שמא דבר ערוה בא לידך וניצלת הימנו דתנינא כל הבא דבר ערוה לידו וניצל הימנו עושין לו נס (תהלים קג, כ) גבורי כח עושי דברו לשמוע בקול דברו כגון רבי צדוק וחביריו"
+                "ref": "קידושין 2b:10",
+                "excerpt": "מ\"ט תני שלוש משום דרכים ניתני דברים וניתני שלושה משום דקבעי למיתני ביאה וביאה איקרי דרך דכתיב ודרך גבר בעלמה כן דרך אשה מנאפת (משלי ל, יט-כ)"
               }
             ]
           }
         ]
       ],
-      "rationale": "הקטע קובע שעושים נס למי שניצל מן העבירה שנזדמנה לו.",
+      "rationale": "ביאה נקראת דרך בפסוק במשלי.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-010",
-      "question": "מהו צדיק טוב ומהו צדיק שאינו טוב לפי הגמרא?",
+      "id": "EVAL-KID-002-9b1",
+      "question": "אם הכינוי דרך מתאים לביאה, מדוע הוא חל גם על כסף ושטר?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "comparison",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "9b1",
+      "support_status": "supported",
+      "support_note": "כסף ושטר נכללים בלשון שנבחרה בגלל הביאה.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-040.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 40, question 4(a)",
+        "locator": "9b1",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-040.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.5db0e39c2c9c68f86cfc",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 40a:8",
-                "excerpt": "אמר רבא רב אידי אסברא לי (ישעיהו ג, י) אמרו צדיק כי טוב כי פרי מעלליהם יאכלו וכי יש צדיק טוב ויש צדיק שאינו טוב אלא טוב לשמים ולבריות זהו צדיק טוב טוב לשמים ורע לבריות זהו צדיק שאינו טוב"
+                "ref": "קידושין 2b:11",
+                "excerpt": "הא תינח ביאה כסף ושטר מאי איכא למימר משום ביאה"
               }
             ]
           }
         ]
       ],
-      "rationale": "הקטע מבחין בין טוב לשמים ולבריות לבין טוב לשמים ורע לבריות.",
+      "rationale": "כסף ושטר נכללים בלשון שנבחרה בגלל הביאה.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-011",
-      "question": "כיצד מתייחסת הגמרא למי שלוקח דבר שאדם אחר כבר השתדל להשיגו?",
+      "id": "EVAL-KID-002-9b2",
+      "question": "מדוע שני אופני הקידושין האחרים נגררים בלשונם אחר הביאה, אף שהם הרוב?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "conceptual",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "9b2",
+      "support_status": "supported",
+      "support_note": "גם כסף ושטר הם לצורך ביאה ולכן היא העיקר לעניין הלשון.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-059.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 59, question 3(b)",
+        "locator": "9b2",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-059.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.d9295648680aa398fe65",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 59a:6",
-                "excerpt": "רב גידל הוה מהפיך בההיא ארעא אזל רבי אבא זבנה אזל רב גידל קבליה לרבי זירא אזל רבי זירא וקבליה לרב יצחק נפחא אמר ליה המתן עד שיעלה אצלנו לרגל כי סליק אשכחיה אמר ליה עני מהפך בחררה ובא אחר ונטלה הימנו מאי"
-              },
-              {
-                "ref": "קידושין 59a:7",
-                "excerpt": "אמר ליה נקרא רשע ואלא מר מאי טעמא עבד הכי א\"ל לא הוה ידענא השתא נמי ניתבה ניהליה מר א\"ל זבוני לא מזבנינא לה דארעא קמייתא היא ולא מסמנא מילתא אי בעי במתנה נישקליה"
+                "ref": "קידושין 2b:12",
+                "excerpt": "ותני תרתי אטו חדא הנך נמי צורך ביאה נינהו"
               }
             ]
           }
         ]
       ],
-      "rationale": "המעשה ברב גידל ורבי אבא כולל את שאלת עני המהפך בחררה ואת התשובה נקרא רשע.",
+      "rationale": "גם כסף ושטר הם לצורך ביאה ולכן היא העיקר לעניין הלשון.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-012",
-      "question": "מה הדין בקידושין לאחר שלושים יום אם הכסף כבר נאכל לפני מועד חלות הקידושין?",
+      "id": "EVAL-KID-002-9c",
+      "question": "כיצד רבי שמעון מסביר שהאיש מחזר אחר האישה, ואיך הדבר מסייע ללשון דרכים?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "case",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "9c",
+      "support_status": "supported",
+      "support_note": "משל בעל האבדה מסביר את דרכו של האיש לחזר; לשון דרך מתייחסת להתנהגות זו.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-059.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 59, question 4(a,c)",
+        "locator": "9c",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-059.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.d9295648680aa398fe65",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 59a:9",
-                "excerpt": "וכן האומר לאשה התקדשי לי כו' לא בא אחר וקידשה בתוך שלשים מהו רב ושמואל דאמרי תרוייהו מקודשת ואע\"פ שנתאכלו המעות"
-              },
-              {
-                "ref": "קידושין 59a:10",
-                "excerpt": "מאי טעמא הני זוזי לא למלוה דמו ולא לפקדון דמו"
+                "ref": "קידושין 2b:13",
+                "excerpt": "ואי בעית אימא הא מני ר' שמעון היא דתניא ר\"ש אומר מפני מה אמרה תורה כי יקח איש אישה (דברים כב,יג) ולא כתב כי תלקח אשה לאיש מפני שדרכו של איש לחזר על אשה ואין דרכה של אשה לחזר על איש משל לאדם שאבדה לו אבידה מי חוזר על מי בעל האבידה מחזר על אבידתו"
               }
             ]
           }
         ]
       ],
-      "rationale": "רב ושמואל מכשירים את הקידושין גם כשהמעות נאכלו; ההמשך מבחין בין מעות קידושין למלווה ולפיקדון.",
+      "rationale": "משל בעל האבדה מסביר את דרכו של האיש לחזר; לשון דרך מתייחסת להתנהגות זו.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-013",
-      "question": "מדוע נאסר על רווק ועל אישה ללמד תינוקות?",
+      "id": "EVAL-KID-002-9d",
+      "question": "מדוע גם במשנת הזב נאמר דרכים ולא דברים?",
       "tractate": "Kiddushin",
       "primary_corpus": "bavli",
-      "category": "comparison",
+      "category": "source_review",
+      "source_page_id": "KID-002",
+      "source_locator": "9d",
+      "support_status": "supported",
+      "support_note": "אכילה ושתייה מרובות הן דרכים המביאות לידי זיבה.",
       "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm",
+        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 82, question 2(a)",
+        "locator": "9d",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm"
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "bavli.59954f1406d916708a4f",
+            "unit_id": "bavli.b541fcbfe8159c585355",
             "segments": [
               {
-                "ref": "קידושין 82a:3",
-                "excerpt": "מאי טעמא אילימא משום ינוקי והתניא אמרו לו לר' יהודה לא נחשדו ישראל על משכב זכור ולא על הבהמה אלא רווק משום אמהתא דינוקי אשה משום אבהתא דינוקי"
+                "ref": "קידושין 2b:14",
+                "excerpt": "והא דתנן בז' דרכים בודקין את הזב ליתני דברים התם הא קמ\"ל דדרכא דמיכלא יתירא לאותיי לידי זיבה ודרכה דמישתיא יתירא לאתויי לידי זיבה"
               }
             ]
           }
         ]
       ],
-      "rationale": "הגמרא מנמקת את האיסור במפגש עם אמהות התלמידים או עם אבותיהם.",
+      "rationale": "אכילה ושתייה מרובות הן דרכים המביאות לידי זיבה.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-014",
-      "question": "איזו אומנות מוזכרת בגמרא כדוגמה לאומנות נקייה וקלה?",
-      "tractate": "Kiddushin",
-      "primary_corpus": "bavli",
-      "category": "factual",
-      "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 82, question 9(b)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.7e61b11ad6ed12744e19",
-            "segments": [
-              {
-                "ref": "קידושין 82a:13",
-                "excerpt": "דרש בר קפרא לעולם ילמד אדם את בנו אומנות נקיה וקלה מאי היא אמר רב יהודה"
-              },
-              {
-                "ref": "קידושין 82b:1",
-                "excerpt": "מחטא דתלמיותא"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "הדיון מביא את עצת בר קפרא ואת הדוגמה שמציין רב יהודה בהמשך בעמוד הבא.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-015",
-      "question": "מדוע הפריש רבי עקיבא שני מעשרות מאתרוג שליקט באחד בשבט?",
+      "id": "EVAL-YEV-121-1a",
+      "question": "מהן שתי האפשרויות לפרש את מחלוקת רבי יהודה בן בבא על זיהוי מת לאחר שלושה ימים?",
       "tractate": "Yevamot",
       "primary_corpus": "bavli",
-      "category": "narrative",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-015.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 15, question 5(a-c)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-015.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.38b228552a8ccff79fe4",
-            "segments": [
-              {
-                "ref": "יבמות 15a:13",
-                "excerpt": "מתיב רב משרשיא מעשה בר' עקיבא שליקט אתרוג באחד בשבט ונהג בו ב' עשורין"
-              },
-              {
-                "ref": "יבמות 15a:14",
-                "excerpt": "אחד כדברי ב\"ש ואחד כדברי ב\"ה ש\"מ עשו"
-              },
-              {
-                "ref": "יבמות 15a:15",
-                "excerpt": "ר' עקיבא גמריה אסתפק ליה ולא ידע אי ב\"ה באחד בשבט אמור או בט\"ו בשבט אמור"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "המקרה והסברו מציינים ספק במסירת שיטת בית הלל לגבי ראש השנה לאילן.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-016",
-      "question": "מה עשה שמאי כשכלתו ילדה בסוכות, ומדוע אין זו הוכחה שבית שמאי נהגו למעשה כדעתם?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "narrative",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-015.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 15, question 6(a,b)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-015.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.38b228552a8ccff79fe4",
-            "segments": [
-              {
-                "ref": "יבמות 15a:16",
-                "excerpt": "מתיב מר זוטרא מעשה וילדה כלתו של שמאי הזקן ופיחת את המעזיבה וסיכך על גבי מטה בשביל קטן ש\"מ עשו התם הרואה אומר לאפושי אויר קעביד"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "המעשה מתאר הסרת מעזיבה וסיכוך מעל מיטת התינוק; הדחייה מציעה שהרואה ייחס זאת לאוורור.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-017",
-      "question": "מה אמר רב נחמן על איסור שניות לעריות אצל גרים?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "factual",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-022.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 22, question 3(c)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-022.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.e51e55e88203c13df0ba",
-            "segments": [
-              {
-                "ref": "יבמות 22a:7",
-                "excerpt": "אמר ליה רבא לרב נחמן חזי מר האי מרבנן דאתא ממערבא ואמר בעו במערבא גזרו שניות בגרים או לא גזרו שניות בגרים"
-              },
-              {
-                "ref": "יבמות 22a:8",
-                "excerpt": "אמר ליה השתא ומה ערוה גופה אי לאו שלא יאמרו באין מקדושה חמורה לקדושה קלה לא גזרו בהו רבנן שניות מיבעיא"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "רב נחמן משווה את גזרת השניות לגזרת העריות אצל גרים ודוחה את הצורך לגזור שניות.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-018",
-      "question": "האם אחים שהתגיירו יכולים להעיד זה לזה, ובמה נחלקו רב נחמן ואמימר?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "dispute",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-022.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 22, question 4(a-c)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-022.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.e51e55e88203c13df0ba",
-            "segments": [
-              {
-                "ref": "יבמות 22a:9",
-                "excerpt": "אמר רב נחמן גרים הואיל ואתו לידן נימא בהו מלתא אחין מן האם לא יעידו ואם העידו עדותן עדות אחין מן האב מעידין לכתחלה אמימר אמר אפילו אחין מן האם נמי מעידין לכתחלה"
-              },
-              {
-                "ref": "יבמות 22a:10",
-                "excerpt": "ומ\"ש מעריות ערוה לכל מסורה עדות לבית דין מסורה וגר שנתגייר כקטן שנולד דמי:"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "הקטע מציג את ההבחנה בין אחי האב לאחי האם ואת דעת אמימר, ואחריו טעם ההבדל מעריות.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-019",
-      "question": "מה מודיעים למי שמבקש להתגייר בתחילת התהליך?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "factual",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-047.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 47, question 5(a,c)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-047.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.b41ee4481008b2df7dbf",
-            "segments": [
-              {
-                "ref": "יבמות 47a:13",
-                "excerpt": "תנו רבנן גר שבא להתגייר בזמן הזה אומרים לו מה ראית שבאת להתגייר אי אתה יודע שישראל בזמן הזה דוויים דחופים סחופים ומטורפין ויסורין באין עליהם אם אומר יודע אני ואיני כדאי מקבלין אותו מיד"
-              },
-              {
-                "ref": "יבמות 47a:14",
-                "excerpt": "ומודיעין אותו מקצת מצות קלות ומקצת מצות חמורות ומודיעין אותו עון לקט שכחה ופאה ומעשר עני ומודיעין אותו ענשן של מצות אומרים לו הוי יודע שעד שלא באת למדה זו אכלת חלב אי אתה ענוש כרת חללת שבת אי אתה ענוש סקילה ועכשיו אכלת חלב ענוש כרת חללת שבת ענוש סקילה"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "הברייתא מתארת את בירור הרצון להתגייר ואת ההודעה על מצוות ועונשים.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-020",
-      "question": "מה מעמדו של גר שטבל ואחר כך חזר בו, לעניין קידושין?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "case",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-047.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 47, question 12(a)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-047.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.b41ee4481008b2df7dbf",
-            "segments": [
-              {
-                "ref": "יבמות 47b:15",
-                "excerpt": "טבל ועלה הרי הוא כישראל לכל דבריו: למאי הלכתא דאי הדר ביה ומקדש בת ישראל ישראל מומר קרינא ביה וקידושיו קידושין:"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "הגמרא מבהירה שחזרה לאחר גיור אינה מבטלת את תוקף הקידושין כישראל מומר.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-021",
-      "question": "האם מי שנולדו לו ילדים לפני שהתגייר קיים מצוות פרייה ורבייה?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "dispute",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-062.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 62, question 4(a)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-062.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.93882daca2babf9a528b",
-            "segments": [
-              {
-                "ref": "יבמות 62a:9",
-                "excerpt": "איתמר היו לו בנים בהיותו עובד כוכבים ונתגייר ר' יוחנן אמר קיים פריה ורביה וריש לקיש אמר לא קיים פריה ורביה רבי יוחנן אמר קיים פריה ורביה דהא הוו ליה וריש לקיש אמר לא קיים פריה ורביה גר שנתגייר כקטן שנולד דמי"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "הקטע מביא את מחלוקת רבי יוחנן וריש לקיש ואת נימוקיהם.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-022",
-      "question": "מה הסיבה שניתנה בגמרא למות תלמידיו של רבי עקיבא?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "narrative",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-062.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 62, question 9(c)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-062.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.4dfc2879fa29cfda37d1",
-            "segments": [
-              {
-                "ref": "יבמות 62b:9",
-                "excerpt": "ר\"ע אומר למד תורה בילדותו ילמוד תורה בזקנותו היו לו תלמידים בילדותו יהיו לו תלמידים בזקנותו שנא' בבקר זרע את זרעך וגו' אמרו שנים עשר אלף זוגים תלמידים היו לו לרבי עקיבא מגבת עד אנטיפרס וכולן מתו בפרק אחד מפני שלא נהגו כבוד זה לזה"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "הקטע מייחס את מות התלמידים לכך שלא נהגו כבוד זה לזה.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-023",
-      "question": "מדוע נענתה תפילת יצחק, ומה אומרת הגמרא על עקרות האבות?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "conceptual",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-064.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 64, question 4(b,c)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-064.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.ad142fafd2ea385489c9",
-            "segments": [
-              {
-                "ref": "יבמות 64a:8",
-                "excerpt": "אמר רבי יצחק יצחק אבינו עקור היה שנאמר (בראשית כה, כא) ויעתר יצחק לה' לנכח אשתו על אשתו לא נאמר אלא לנוכח מלמד ששניהם עקורים היו א\"ה ויעתר לו ויעתר להם מיבעי ליה לפי שאינו דומה תפלת צדיק בן צדיק לתפלת צדיק בן רשע"
-              },
-              {
-                "ref": "יבמות 64a:9",
-                "excerpt": "א\"ר יצחק מפני מה היו אבותינו עקורים מפני שהקב\"ה מתאוה לתפלתן של צדיקים א\"ר יצחק למה נמשלה תפלתן של צדיקים כעתר מה עתר זה מהפך התבואה ממקום למקום כך תפלתן של צדיקים מהפכת מדותיו של הקב\"ה ממדת רגזנות למדת רחמנות אמר רבי אמי אברהם ושרה טומטמין היו שנאמר (ישעיהו נא, א) הביטו אל צור"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "הקטעים מסבירים את עדיפות תפילת צדיק בן צדיק ואת רצון הקב״ה בתפילת הצדיקים.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-024",
-      "question": "אילו תקופות אינן נכללות במניין עשר השנים שבהן בני זוג לא ילדו?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "factual",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-064.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 64, question 2(b)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-064.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.ad142fafd2ea385489c9",
-            "segments": [
-              {
-                "ref": "יבמות 64a:5",
-                "excerpt": "אע\"פ שאין ראיה לדבר זכר לדבר (בראשית טז, ג) מקץ עשר שנים לשבת אברם בארץ כנען ללמדך שאין ישיבת חו\"ל עולה לו מן המנין לפיכך חלה הוא או שחלתה היא או שניהם חבושים בבית האסורים אין עולין לו מן המנין"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "הברייתא מונה ישיבת חוץ לארץ, מחלה ומאסר כתקופות שאינן עולות למניין.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-025",
-      "question": "האם בת כהן שחזרה לבית אביה רשאית לאכול גם חזה ושוק?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "factual",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-087.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 87, question 2(a,b)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-087.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.7a4cbd22ef5ec46adb97",
-            "segments": [
-              {
-                "ref": "יבמות 87a:5",
-                "excerpt": "תנו רבנן כשהיא חוזרת חוזרת לתרומה ואינה חוזרת לחזה ושוק אמר רב חסדא אמר רבינא בר שילא מאי קרא (ויקרא כב, יב) היא בתרומת הקדשים לא תאכל במורם מן הקדשים לא תאכל רב נחמן אמר רבה בר אבוה מלחם ולא כל לחם פרט לחזה ושוק"
-              }
-            ]
-          },
-          {
-            "unit_id": "bavli.f0433fb221027b487e12",
-            "segments": [
-              {
-                "ref": "יבמות 68b:3",
-                "excerpt": "ואכתי מיבעי ליה לכדתניא כשהיא חוזרת חוזרת לתרומה ואינה חוזרת לחזה ושוק ואמר רב חסדא אמר רבינא בר רב שילא מאי קרא דכתיב (ויקרא כב, יב) ובת כהן כי תהיה לאיש זר היא בתרומת הקדשים לא תאכל לא תאכל במורם מן הקדשים"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "הברייתא מבחינה בין חזרה לתרומה לבין חזרה לחזה ושוק ומביאה דרשות לכך.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-026",
-      "question": "כיצד לומדים שמעוברת אינה חוזרת לאכול בתרומת בית אביה?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "conceptual",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-087.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 87, question 5(a)",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-087.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "bavli.ab70e93fa2544eec1111",
-            "segments": [
-              {
-                "ref": "יבמות 87a:12",
-                "excerpt": "בת כהן שניסת לישראל וכו': ת\"ר ושבה אל בית אביה פרט לשומרת יבם כנעוריה פרט למעוברת"
-              }
-            ]
-          },
-          {
-            "unit_id": "bavli.d5012050919bad2f6e72",
-            "segments": [
-              {
-                "ref": "יבמות 67b:13",
-                "excerpt": "גמ׳ העובר: אי בת כהן לישראל היא פסיל לה (ויקרא כב, יג) כנעוריה פרט למעוברת אי בת ישראל לכהן היא לא מאכיל לה ילוד מאכיל שאינו ילוד אינו מאכיל:"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "הברייתא דורשת כנעוריה למעט מעוברת מחזרה לתרומת בית אביה.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-027",
-      "question": "כיצד מגדירה הגמרא מים שיש להם סוף?",
-      "tractate": "Yevamot",
-      "primary_corpus": "bavli",
-      "category": "factual",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "1a",
+      "support_status": "supported",
+      "support_note": "הגמרא מסתפקת אם הוא חולק להקל או להחמיר.",
       "provenance": {
         "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 121, question 3(a)",
+        "locator": "1a",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.78cc72874a4bdaa5b194",
+            "segments": [
+              {
+                "ref": "יבמות 121a:3",
+                "excerpt": "רבי יהודה אומר לא כל וכו': איבעיא להו רבי יהודה בן בבא לקולא פליג או לחומרא פליג"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הגמרא מסתפקת אם הוא חולק להקל או להחמיר.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-1b",
+      "question": "כיצד פסקו רב דימי ורבא לגבי גופות שנמשו מן המים לאחר כמה ימים, ומה חשיבות הזיהוי מיד עם העלאתן?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "1b",
+      "support_status": "supported",
+      "support_note": "הם התירו את הנשים; נדרש זיהוי מיד בהעלאה. באתר נכתב שלושה ימים גם במעשה רבא, ואילו נוסח הקורפוס אומר חמישה; השאלה נוסחה בלי לקבע את הסתירה.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "1b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.78cc72874a4bdaa5b194",
+            "segments": [
+              {
+                "ref": "יבמות 121a:4",
+                "excerpt": "תא שמע דההוא גברא דטבע בכרמי ואסקוהו אבי הדיא לבתר תלתא יומין ואנסבה רב דימי מנהרדעא לדביתהו ותו ההוא גברא דאטבע בדגלת ואסקוהו אגישרא דשביסתנא ואנסבה רבא לדביתהו אפומא דשושביני לבתר חמשה יומי"
+              },
+              {
+                "ref": "יבמות 121a:6",
+                "excerpt": "והאמרת מיא מרזו מכה ה\"מ היכא דאיכא מכה אבל היכא דליכא מכה מיצמת צמית והני מילי דכי אסקיה חזייה בשעתיה אבל אישתהי מיתפח תפח:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הם התירו את הנשים; נדרש זיהוי מיד בהעלאה. באתר נכתב שלושה ימים גם במעשה רבא, ואילו נוסח הקורפוס אומר חמישה; השאלה נוסחה בלי לקבע את הסתירה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-1c",
+      "question": "מדוע ההיתרים של רב דימי ורבא נראים כראיה שרבי יהודה בן בבא מקל?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "1c",
+      "support_status": "supported",
+      "support_note": "אלמלא ההקלה לא הייתה לכאורה דעה התומכת בזיהוי המאוחר.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "1c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.78cc72874a4bdaa5b194",
+            "segments": [
+              {
+                "ref": "יבמות 121a:4",
+                "excerpt": "תא שמע דההוא גברא דטבע בכרמי ואסקוהו אבי הדיא לבתר תלתא יומין ואנסבה רב דימי מנהרדעא לדביתהו ותו ההוא גברא דאטבע בדגלת ואסקוהו אגישרא דשביסתנא ואנסבה רבא לדביתהו אפומא דשושביני לבתר חמשה יומי"
+              },
+              {
+                "ref": "יבמות 121a:5",
+                "excerpt": "אי אמרת בשלמא לקולא פליג אינהו דעביד כרבי יהודה בן בבא אלא אי אמרת לחומרא פליג אינהו דעביד כמאן שאני מיא דצמתי"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "אלמלא ההקלה לא הייתה לכאורה דעה התומכת בזיהוי המאוחר.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-1d",
+      "question": "כיצד ניתן להסביר את היתרי הזיהוי לאחר טביעה גם כחכמים, למרות השפעת המים על פצע?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "1d",
+      "support_status": "supported",
+      "support_note": "הגמרא מבחינה בין גוף פצוע לבין גוף ללא פצע, שהמים מצמיתים אותו.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "1d",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.78cc72874a4bdaa5b194",
+            "segments": [
+              {
+                "ref": "יבמות 121a:5",
+                "excerpt": "אי אמרת בשלמא לקולא פליג אינהו דעביד כרבי יהודה בן בבא אלא אי אמרת לחומרא פליג אינהו דעביד כמאן שאני מיא דצמתי"
+              },
+              {
+                "ref": "יבמות 121a:6",
+                "excerpt": "והאמרת מיא מרזו מכה ה\"מ היכא דאיכא מכה אבל היכא דליכא מכה מיצמת צמית והני מילי דכי אסקיה חזייה בשעתיה אבל אישתהי מיתפח תפח:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הגמרא מבחינה בין גוף פצוע לבין גוף ללא פצע, שהמים מצמיתים אותו.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-2a",
+      "question": "מדוע רבי מאיר אוסר את האישה לאחר שבעלה נפל למים, גם כאשר יש להם סוף?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "2a",
+      "support_status": "supported",
+      "support_note": "המעשה באדם שעלה מן הבור אחרי שלושה ימים מראה שאפשר לשרוד.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "2a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:7",
+                "excerpt": "מתני׳ נפל למים בין שיש להן סוף בין שאין להן סוף אשתו אסורה אמר רבי מאיר מעשה באחד שנפל לבור הגדול ועלה לאחר שלשה ימים"
+              },
+              {
+                "ref": "יבמות 121a:9",
+                "excerpt": "גמ׳ תנו רבנן נפל למים בין שיש להם סוף בין שאין להם סוף אשתו אסורה דברי רבי מאיר וחכ\"א מים שיש להם סוף אשתו מותרת ושאין להם סוף אשתו אסורה"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "המעשה באדם שעלה מן הבור אחרי שלושה ימים מראה שאפשר לשרוד.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-2b",
+      "question": "איזה מעשה באדם שנפל לבור מביא רבי מאיר כראיה לשיטתו?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "2b",
+      "support_status": "supported",
+      "support_note": "המעשה מתאר אדם שעלה אחרי שלושה ימים.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "2b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:7",
+                "excerpt": "מתני׳ נפל למים בין שיש להן סוף בין שאין להן סוף אשתו אסורה אמר רבי מאיר מעשה באחד שנפל לבור הגדול ועלה לאחר שלשה ימים"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "המעשה מתאר אדם שעלה אחרי שלושה ימים.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-2c",
+      "question": "מה אירע לסומא ולמלווהו במערה, וכיצד עדות רבי יוסי חולקת על רבי מאיר?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "2c",
+      "support_status": "supported",
+      "support_note": "לאחר שהמתינו כדי שתצא נפשם התירו את נשותיהם; זהו היתר במים שיש להם סוף.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "2c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:8",
+                "excerpt": "אמר רבי יוסי מעשה בסומא שירד לטבול במערה וירד מושכו אחריו ושהו כדי שתצא נפשם והשיאו את נשותיהם ושוב מעשה בעסיא באחד ששלשלוהו לים ולא עלתה בידם אלא רגלו אמרו חכמים מן הארכובה ולמעלה תנשא מן הארכובה ולמטה לא תנשא:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "לאחר שהמתינו כדי שתצא נפשם התירו את נשותיהם; זהו היתר במים שיש להם סוף.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-2d",
+      "question": "מה פסקו חכמים כאשר מן האיש שהורד לים הועלתה רק רגלו?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "2d",
+      "support_status": "supported",
+      "support_note": "הדין תלוי אם הרגל נקטעה מעל הארכובה או מתחתיה.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "2d",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:8",
+                "excerpt": "אמר רבי יוסי מעשה בסומא שירד לטבול במערה וירד מושכו אחריו ושהו כדי שתצא נפשם והשיאו את נשותיהם ושוב מעשה בעסיא באחד ששלשלוהו לים ולא עלתה בידם אלא רגלו אמרו חכמים מן הארכובה ולמעלה תנשא מן הארכובה ולמטה לא תנשא:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הדין תלוי אם הרגל נקטעה מעל הארכובה או מתחתיה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-3a",
+      "question": "מהו המבחן להגדרת מים שיש להם סוף?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "3a",
+      "support_status": "supported",
+      "support_note": "העומד רואה את ארבע רוחות המקום.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "3a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
         "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
       },
       "evidence_groups": [
@@ -922,22 +1497,310 @@
           }
         ]
       ],
-      "rationale": "אביי מגדיר את המים לפי יכולת העומד לראות מארבע הרוחות.",
+      "rationale": "העומד רואה את ארבע רוחות המקום.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-028",
-      "question": "כיצד ניצל רבי עקיבא מטביעה, ואיך התמודד עם הגלים?",
+      "id": "EVAL-YEV-121-3b",
+      "question": "כיצד הגיב שמואל להצעת רב לנדות את רב שילא בעקבות היתר שנתן לאשת הטובע?",
       "tractate": "Yevamot",
       "primary_corpus": "bavli",
-      "category": "narrative",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "3b",
+      "support_status": "supported",
+      "support_note": "שמואל הציע לשלוח לרב שילא ולברר תחילה.",
       "provenance": {
         "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 121, question 5(c)",
+        "locator": "3b",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:11",
+                "excerpt": "ההוא גברא דטבע באגמא דסמקי אנסבה רב שילא לדביתהו אמר ליה רב לשמואל תא נשמתיה אמר ליה נשלח ליה ברישא"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "שמואל הציע לשלוח לרב שילא ולברר תחילה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-3c",
+      "question": "מה היה שיקולו של רב שילא בהיתר אשת הטובע באגם, ומה הייתה טעותו?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "3c",
+      "support_status": "supported",
+      "support_note": "הוא דימה מים עומדים למים שיש להם סוף, בלי להביא בחשבון גלים הנושאים את הטובע.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "3c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:12",
+                "excerpt": "שלחו ליה מים שאין להם סוף אשתו אסורה או מותרת שלח להו אשתו אסורה ואגמא דסמקי מים שיש להם סוף או מים שאין להם סוף שלח להו מים שאין להם סוף הוא ומר מאי טעמא עבד הכי"
+              },
+              {
+                "ref": "יבמות 121a:13",
+                "excerpt": "מיטעא טעינא אנא סברי כיון דקוו וקיימי כמים שיש להם סוף דמי ולא היא כיון דאיכא גלי אימור גלי אשפלו"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הוא דימה מים עומדים למים שיש להם סוף, בלי להביא בחשבון גלים הנושאים את הטובע.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-3d",
+      "question": "איזה פסוק אמר רב בשבח שמואל לאחר בירור המעשה של רב שילא?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "3d",
+      "support_status": "supported",
+      "support_note": "רב ציטט ותשועה ברוב יועץ.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "3d",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:14",
+                "excerpt": "קרי שמואל עליה דרב (משלי יב, כא) לא יאונה לצדיק כל און קרי רב עליה דשמואל (משלי יא, יד) ותשועה ברוב יועץ"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "רב ציטט ותשועה ברוב יועץ.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-4a",
+      "question": "מה אירע לדייג שנכנס למחילת דגים בירדן, ומה מצא כשחזר לביתו?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "4a",
+      "support_status": "supported",
+      "support_note": "החשכה הסתירה את הפתח; בבוקר יצא ומצא הספד בביתו.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "4a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:15",
+                "excerpt": "תניא אמר רבי מעשה בשני בני אדם מכמרין מכמורין בירדן ונכנס אחד מהם למחילה של דגים ושקעה חמה ולא ראה פתחה של מחילה ושהה חברו כדי שתצא נפשו ובא והודיע בתוך ביתו למחר זרחה חמה והכיר פתחה של מחילה ובא ומצא הספד גדול בתוך ביתו אמר רבי כמה גדולים דברי חכמים שאמרו מים שיש להם סוף אשתו מותרת שאין להם סוף אשתו אסורה"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "החשכה הסתירה את הפתח; בבוקר יצא ומצא הספד בביתו.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-4b",
+      "question": "מה אמר רבי בעקבות חזרתו של הדייג שנחשב לטבוע?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "4b",
+      "support_status": "supported",
+      "support_note": "הוא שיבח את הבחנת חכמים בין מים שיש להם סוף למים שאין להם סוף.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "4b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:15",
+                "excerpt": "תניא אמר רבי מעשה בשני בני אדם מכמרין מכמורין בירדן ונכנס אחד מהם למחילה של דגים ושקעה חמה ולא ראה פתחה של מחילה ושהה חברו כדי שתצא נפשו ובא והודיע בתוך ביתו למחר זרחה חמה והכיר פתחה של מחילה ובא ומצא הספד גדול בתוך ביתו אמר רבי כמה גדולים דברי חכמים שאמרו מים שיש להם סוף אשתו מותרת שאין להם סוף אשתו אסורה"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הוא שיבח את הבחנת חכמים בין מים שיש להם סוף למים שאין להם סוף.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-4c",
+      "question": "מדוע אין חוששים למחילת דגים גם במים שיש להם סוף?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "4c",
+      "support_status": "supported",
+      "support_note": "מחילה כזאת אינה שכיחה במים שיש להם סוף.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "4c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:16",
+                "excerpt": "אי הכי מים שיש להם סוף נמי ליחוש למחילה של דגים במים שיש להם סוף מחילה של דגים לא שכיחא"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "מחילה כזאת אינה שכיחה במים שיש להם סוף.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-5a",
+      "question": "מדוע רב אשי מציע להקל באשת תלמיד חכם שטבע במים שאין להם סוף?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "5a",
+      "support_status": "supported",
+      "support_note": "אילו ניצל תלמיד חכם, היה יוצא קול על כך.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "5a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:17",
+                "excerpt": "אמר רב אשי הא דאמרו רבנן מים שאין להם סוף אשתו אסורה הני מילי באיניש דעלמא אבל צורבא מרבנן לא אי דסליק קלא אית ליה ולא היא לא שנא איניש דעלמא ולא שנא צורבא מרבנן דיעבד אין לכתחלה לא"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "אילו ניצל תלמיד חכם, היה יוצא קול על כך.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-5b",
+      "question": "מה המסקנה בנוגע לאשת תלמיד חכם שטבע במים שאין להם סוף, ומה ההבדל בין לכתחילה לבדיעבד?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "5b",
+      "support_status": "supported",
+      "support_note": "אין הבדל מתלמיד חכם לאדם אחר: לא מתירים לכתחילה, אך נישואים קיימים אינם מתבטלים מטעם זה.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "5b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.6b6dacefd41d3dc15b5c",
+            "segments": [
+              {
+                "ref": "יבמות 121a:17",
+                "excerpt": "אמר רב אשי הא דאמרו רבנן מים שאין להם סוף אשתו אסורה הני מילי באיניש דעלמא אבל צורבא מרבנן לא אי דסליק קלא אית ליה ולא היא לא שנא איניש דעלמא ולא שנא צורבא מרבנן דיעבד אין לכתחלה לא"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "אין הבדל מתלמיד חכם לאדם אחר: לא מתירים לכתחילה, אך נישואים קיימים אינם מתבטלים מטעם זה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-5c",
+      "question": "כיצד ניצל רבי עקיבא מן הספינה שנשברה, ומה למדו חכמים מהתנהגותו כלפי הגלים?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "5c",
+      "support_status": "supported",
+      "support_note": "דף הספינה והרכנת הראש לגלים הביאו ללימוד על התנהגות מול רשעים.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "5c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
         "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
       },
       "evidence_groups": [
@@ -948,384 +1811,930 @@
               {
                 "ref": "יבמות 121a:18",
                 "excerpt": "תניא אר\"ג פעם אחת הייתי מהלך בספינה וראיתי ספינה אחת שנשברה והייתי מצטער על תלמיד חכם שבה ומנו רבי עקיבא וכשעליתי ביבשה בא וישב ודן לפני בהלכה אמרתי לו בני מי העלך אמר לי דף של ספינה נזדמן לי וכל גל וגל שבא עלי נענעתי לו ראשי"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "עדותו של רבי עקיבא מתארת היאחזות בדף הספינה והרכנת הראש לכל גל.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-029",
-      "question": "לפי המשנה, באילו דרכים אישה קונה את עצמה?",
-      "tractate": "Kiddushin",
-      "primary_corpus": "mishnah",
-      "category": "factual",
-      "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 2, question 1(b); adapted to Mishnah",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "mishnah.770fad5d171d6682d5d8",
-            "segments": [
+              },
               {
-                "ref": "משנה קידושין 1:1",
-                "excerpt": "א\nהָאִשָּׁה נִקְנֵית בִּשְׁלוֹשָׁה דְרָכִים,\nוְקוֹנָה אֶת עַצְמָהּ בִּשְׁתֵּי דְרָכִים:\nנִקְנֵית בַּכֶּסֶף, וּבִשְׁטָר, וּבַבִּיאָה.\nבַּכֶּסֶף, בֵּית שַׁמַּי אוֹמְרִים:\nבְּדִינָר, וּבְשׁוֹוֶה דִינָר.\nוּבֵית הֶלֵּל אוֹמְרִים:\nבִּפְרוּטָה, וּבְשׁוֹוֶה פְרוּטָה.\nוְכַמָּה הִיא פְרוּטָה?\nאֶחָד מִשְּׁמוֹנָה בְאִסָּר הָאִיטַלְקִי.\nוְקוֹנָה אֶת עַצְמָהּ בְּגֵט וּבְמִיתַת הַבַּעַל.\nהַיְבָמָה נִקְנֵית בַּבִּיאָה,\nוְקוֹנָה אֶת עַצְמָהּ בַּחֲלִיצָה, וּבְמִיתַת הַיָּבָם."
+                "ref": "יבמות 121a:19",
+                "excerpt": "מכאן אמרו חכמים אם יבואו רשעים על אדם ינענע לו ראשו אמרתי באותה שעה כמה גדולים דברי חכמים שאמרו מים שיש להם סוף מותרת מים שאין להם סוף אסורה"
               }
             ]
           }
         ]
       ],
-      "rationale": "המשנה מונה גט ומיתת הבעל כדרכים שבהן האישה קונה את עצמה.",
+      "rationale": "דף הספינה והרכנת הראש לגלים הביאו ללימוד על התנהגות מול רשעים.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-030",
-      "question": "מה קובעת המשנה על חיוב נשים במצוות עשה שהזמן גרמן ובמצוות לא תעשה?",
-      "tractate": "Kiddushin",
-      "primary_corpus": "mishnah",
-      "category": "comparison",
-      "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 29, question 2(c,d); adapted to Mishnah",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "mishnah.d2e6564667f389bd96bb",
-            "segments": [
-              {
-                "ref": "משנה קידושין 1:7",
-                "excerpt": "ז\nכָּל מִצְוֹת הָאָב עַל הַבֵּן,\nהָאֲנָשִׁים חַיָּבִים, וְהַנָּשִׁים פְּטוּרוֹת.\nכָּל מִצְוֹת הַבֵּן עַל הָאָב,\nאֶחָד אֲנָשִׁים וְאֶחָד נָשִׁים חַיָּבִין.\nכָּל מִצְוַת עֲשֵׂה שֶׁהַזְּמַן גְּרָמָהּ,\nהָאֲנָשִׁים חַיָּבִין, וְהַנָּשִׁים פְּטוּרוֹת.\nוְכָל מִצְוַת עֲשֵׂה שֶׁלֹּא הַזְּמַן גְּרָמָהּ,\nאֶחָד אֲנָשִׁים וְאֶחָד נָשִׁים חַיָּבִין.\nוְכָל מִצְוָה בְּלֹא תַעֲשֶׂה,\nבֵּין שֶׁהַזְּמַן גְּרָמָהּ וּבֵין שֶׁלֹּא הַזְּמַן גְּרָמָהּ,\nאֶחָד אֲנָשִׁים וְאֶחָד נָשִׁים חַיָּבִין,\nחוּץ מִ'בַּל תַּקִּיף',\nוּמִ'בַּל תַּשְׁחִית',\nוּמִ'בַּל תִּטַּמֵּא לַמֵּתִים'."
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "המשנה מבחינה במצוות עשה לפי תלותן בזמן ומפרטת חריגים לחיוב במצוות לא תעשה.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-031",
-      "question": "מדוע רבי נהוראי מעדיף ללמד את בנו תורה, לפי המשנה?",
-      "tractate": "Kiddushin",
-      "primary_corpus": "mishnah",
-      "category": "conceptual",
-      "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 82, question 5(d), 6(a); adapted to Mishnah",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "mishnah.ca744c0920df2a46a968",
-            "segments": [
-              {
-                "ref": "משנה קידושין 4:14",
-                "excerpt": "יו\nרְבִּי יְהוּדָה אוֹמֵר:\nלֹא יִרְעֶה רְוָק בְּהֵמָה,\nוְלֹא יִישְׁנוּ שְׁנֵי רְוָקִים בְּטַלֵּת אַחַת; <אחד>\nוַחֲכָמִים מַתִּירִין.\nכָּל שֶׁעִסְקוֹ עִם הַנָּשִׁים,\nלֹא יִתְיַחֵד עִם הַנָּשִׁים.\nוְלֹא יְלַמֵּד אָדָם אֶת בְּנוֹ אֻמָּנוּת בֵּין הַנָּשִׁים.\n<ליתא בכ\"י קאופמן. וראה להלן יט-כ>\n(רְבִּי מֵאִיר אוֹמֵר:\nלְעוֹלָם יְלַמֵּד אָדָם אֶת בְּנוֹ אֻמָּנוּת נְקִיָּה וְקַלָּה,\nוְיִתְפַּלֵּל לְמִי שֶׁהָעֹשֶׂר וְהַנְּכָסִים שֶׁלּוֹ.\nשֶׁאֵין אֻמָּנוּת שֶׁאֵין בָּהּ עֲנִיּוּת וַעֲשִׁירוּת,\nשֶׁלֹּא עֲנִיּוּת מִן הָאֻמָּנוּת,\nוְלֹא עֲשִׁירוּת מִן הָאֻמָּנוּת,\nאֶלָּא הַכֹּל לְפִי זְכוּתוֹ.\nרְבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר:\nרָאִיתָ מִיָּמֶיךָ חַיָּה וָעוֹף שֶׁיֵּשׁ לָהֶם אֻמָּנוּת?\nוְהֵן מִתְפַּרְנְסִין שֶׁלֹּא בְצַעַר;\nוַהֲלֹא לֹא נִבְרְאוּ אֶלָּא לְשַׁמְּשֵׁנִי,\nוַאֲנִי נִבְרֵאתִי לְשַׁמֵּשׁ אֶת קוֹנִי,\nאֵינוּ דִין שֶׁאֶתְפַּרְנֵס שֶׁלֹּא בְצַעַר?\nאֶלָּא שֶׁהֲרֵעוֹתִי מַעֲשַׂי וְקִפַּחְתִּי אֶת פַּרְנָסָתִי.\nאַבָּא גֻרְיָן אִישׁ צַיְדָּן אוֹמֵר מִשֵּׁם אַבָּא גֻרְיָא:)\nיז\nרְבִּי מֵאִיר אוֹמֵר:\nלֹא יְלַמֵּד אָדָם אֶת בְּנוֹ חַמָּר, גַּמָּל,\nסַפָּר, סַפָּן, חַנְוָנִי וְרוֹעֶה,\nמִפְּנֵי שֶׁאֻמָּנוּתָן אֻמָּנוּת לֶסְטִים.\nיח\nרְבִּי מֵאִיר אוֹמֵר:\nלְעוֹלָם לֹא יְלַמֵּד אָדָם אֶת בְּנוֹ\nאֶלָּא מִכָּל מָקוֹם שֶׁאָדָם מִתְפַּרְנֵס.\nאַשְׁרֵי מִי שֶׁלָּמַד אֻמָּנוּת קְטַנָּה,\nלִהְיוֹת מִתְפַּרְנֵס מִמֶּנָּה,\nוְרוּחַ הַבְּרִיּוֹת נוֹחָה מִמֶּנָּה.\n<ליתא בכ\"י קאופמן>\n(רְבִּי יְהוּדָה אוֹמֵר מִשְּׁמוֹ:\nהַחַמָּרִין רֻבָּן רְשָׁעִים,\nוְהַגַּמָּלִין רֻבָּן כְּשֵׁרִים,\nהַסַּפָּנִין רֻבָּן חֲסִידִים;\nטוֹב שֶׁבָּרוֹפְאִים, לְגֵיהִנָּם,\nוְהַכָּשֵׁר שֶׁבַּטַּבָּחִים שֻׁתָּפוֹ שֶׁלַּעֲמָלֵק.)\nיט\nרְבִּי יְהוּדָה אוֹמֵר:\nלְעוֹלָם לֹא יְלַמֵּד אָדָן אֶת בְּנוֹ\nאֶלָּא אֻמָּנוּת נְקִיָּה וְקַלָּה,\nשֶׁאֵין לָךְ אֻמָּנוּת שֶׁאֵין בָּהּ עֲנִיִּים וַעֲשִׁירִים,\nאֶלָּא הַכֹּל לְפִי זְכוּתוֹ שֶׁלָּאָדָן.\nכ\nהוּא הָיָה אוֹמֵר:\nהֲרָאִיתָ מִיָּמֶיךָ אֲרִי סַבָּל,\nצְבִי קַיָּץ, שׁוּעָל חַנְוָנִי, זְאֵב גּוֹדֵר גְּדֵרוֹת?\nוַהֲרֵי הַדְּבָרִים קַל וָחֹמֶר: <קול>\nוּמָה אִם אֵלּוּ שֶׁנִּבְרְאוּ שֶׁלֹּא לְשַׁמֵּשׁ אֶת קוֹנָן,\nהֲרֵי הֵן מִתְפַּרְנְסִים שֶׁלֹּא בְצַעַר,\nאֲנִי, שֶׁנִּבְרֵאתִי לְשַׁמֵּשׁ אֶת קוֹנִי,\nאֵינוּ דִין שֶׁתְּהֵא פַרְנָסָתִי שֶׁלֹּא בְצַעַר?\nוּמִי גָרַם לִי לִהְיוֹת מִתְפַּרְנֵס בְּצַעַר?\nהֱוֵי אוֹמֵר, חֲטָאַי,\nלְפִי שֶׁהֵרַעְתִּי אֶת מַעֲשַׂי וְקִפַּחְתִּי אֶת פַּרְנָסָתִי.\n[כא]\nאָמַר לָהֶם רְבִּי נְהוֹרַי:\nמַנִּיחַ אֲנִי כָל אֻמָּנוּת שֶׁבָּעוֹלָם, <את כל>\nוְאֵינִי מְלַמֵּד אֶת בָּנַי אֶלָּא תוֹרָה,\nכְּדֵי שֶׁיֹּאכְלוּ שְׂכַר עֲמָלָהּ בָּעוֹלָם הַזֶּה,\nוְקֶרֶן קַיֶּמֶת לָהֶם לָעוֹלָם הַבָּא.\nשֶׁאֵין לָךְ אֻמָּנוּת שֶׁעוֹמֶדֶת לָאָדָן\nאֶלָּא בְנַעְרוּתוֹ בִלְבַד,\nאֶלָּא אִם בָּא לִידֵי חֹלִי,\nאוֹ לְמִדָּה שֶׁלְּיִסּוּרִין,\nאוֹ יִכָּנֵס לִימֵי זִקְנָה,\nוְאֵין יָכוֹל לַעֲמֹד בִּמְלַאכְתּוֹ,\nנִמְצָא מֵת בְּרָעָב.\nאֲבָל הַתּוֹרָה אֵינָה כֵן,\nאֶלָּא מְשַׁמֶּרֶת אֶת הָאָדָם מִכָּל רַע בְּנַעְרוּתוֹ, <אדם>\nוְנוֹתֶנֶת לוֹ אַחֲרִית וְתִקְוָה בְזִקְנוּתוֹ.\nבְּנַעְרוּתוֹ מַה הוּא אוֹמֵר? (ישעיה מ,לא)\n\"וְקוֹיֵ יי יַחֲלִיפוּ כֹחַ, יַעֲלוּ אֵבֶר כַּנְּשָׁרִים,\nיָרוּצוּ וְלֹא יִיגָעוּ, יֵלְכוּ וְלֹא יִיעָפוּ. \"\nבְּזִקְנוּתוֹ מַה הוּא אוֹמֵר? (תהלים צב,טו)\n\"עוֹד יְנוּבוּן בְּשֵׂיבָה, דְּשֵׁנִים וְרַעֲנַנִּים יִהְיוּ.\"\n[כב]\nוְכֵן אַתְּ מוֹצֵא בְאָבִינוּ אַבְרָהָם,\nשֶׁשִּׁמֵּר אֶת הַתּוֹרָה עַד שֶׁלֹּא בָאת לָעוֹלָם,\nשֶׁנֶּאֱמַר: (בראשית כו,ה)\n\"עֵקֶב אֲשֶׁר שָׁמַע אַבְרָהָם בְּקֹלִי,\nוַיִּשְׁמֹר מִשְׁמַרְתִּי מִצְוֹתַי חֻקּוֹתַי וְתוֹרֹתָי\".\n[כג] <הושלם מכ\"י פרמה>\nוְכֵן אַתְּ מוֹצֵא [בְאָבִינוּ אַבְרָהָם],\nשֶׁבֵּרְכוֹ הַמָּקוֹם בָּרוּךְ הוּא בְּנַעְרוּתוֹ וּבְזִקְנוּתוֹ.\nבְּנַעְרוּתוֹ [מַה הוּא אוֹמֵר? (בראשית יב,ב)\n\"וְאֶעֶשְׂךָ לְגוֹי גָּדוֹל וַאֲבָרֶכְךָ,\nוַאֲגַדְּלָה שְׁמֶךָ וֶהְיֵה בְּרָכָה.\"\nבְּזִקְנוּתוֹ] מַה הוּא אוֹמֵר? (בראשית כד,א)\n\"וְאַבְרָהָם זָקֵן בָּא בַּיָּמִים,\nוַיי בֵּרַךְ אֶת אַבְרָהָם בַּכֹּל. \"\nחסל מסכתא קידושין\nחסל סדר נשים\nסדר נזקים"
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "דברי רבי נהוראי במשנה משווים את קיום שכר התורה להגבלת האומנויות בזמן מחלה וזקנה.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-032",
-      "question": "איזה בן פוטר את אשת אביו מן הייבום, ואילו בנים מוציאה המשנה מן הכלל?",
+      "id": "EVAL-YEV-121-5d",
+      "question": "מי היה החכם שניצל מן הספינה שעליה סיפר רבי עקיבא במעשה המקביל?",
       "tractate": "Yevamot",
-      "primary_corpus": "mishnah",
-      "category": "factual",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-022.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 22, question 6(a-c); adapted to Mishnah",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-022.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "mishnah.7175f5cf6f62fc8485a2",
-            "segments": [
-              {
-                "ref": "משנה יבמות 2:5",
-                "excerpt": "ה\nמִי שֶׁיֶּשׁ לוֹ אָח מִכָּל מָקוֹם,\nזוֹקֵק אֶת אֵשֶׁת אָחִיו לַיִּבּוּם.\nוְאָחִיו לְכָל דָּבָר,\nחוּץ מִמַּה שֶּׁיֶּשׁ לוֹ מִן הַשִּׁפְחָה וּמִן הַנָּכְרִית.\nו\nמִי שֶׁיֶּשׁ לוֹ בֵן מִכָּל מָקוֹם,\nפּוֹטֵר אֶת אֵשֶׁת אָבִיו מִן הַיִּבּוּם,\nוְחַיָּב עַל מַכָּתוֹ וְעַל קִלְלָתוֹ.\nוּבְנוֹ הוּא לְכָל דָּבָר,\nחוּץ מִמַּה שֶּׁיֶּשׁ לוֹ מִן הַשִּׁפְחָה וּמִן הַנָּכְרִית."
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "המשנה קובעת שבן מכל מקום פוטר מן הייבום, ומחריגה בן מן השפחה ומן הנכרית.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-033",
-      "question": "לפי המשנה, האם אישה שהתגרשה לאחר עשר שנים ללא ילדים רשאית להינשא לאחר, וכיצד הפלה משפיעה על המניין?",
-      "tractate": "Yevamot",
-      "primary_corpus": "mishnah",
-      "category": "case",
-      "provenance": {
-        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-064.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 64, question 1(b,c); adapted to Mishnah",
-        "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
-        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-064.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "mishnah.7d3eda525ca02ddfc19d",
-            "segments": [
-              {
-                "ref": "משנה יבמות 6:6",
-                "excerpt": "ז\nלֹא יִבָּטֵל אָדָם מִפִּרְיָה וְרִבְיָה,\nאֶלָּא אִם כֵּן יֵשׁ לוֹ בָנִים.\nבֵּית שַׁמַּי אוֹמְרִים: שְׁנֵי זְכָרִים.\nוּבֵית הֶלֵּל אוֹמְרִים: זָכָר וּנְקֵבָה, שֶׁנֶּאֱמַר: (בראשית ה,ב)\n\"זָכָר וּנְקֵבָה בְרָאָם\".\nנָשָׂא אִשָּׁה, וְשָׁהָה עִמָּהּ עֶשֶׂר שָׁנִים וְלֹא יָלְדָה,\nאֵינוּ רַשַּׁי לִבָּטֵל.\nגֵּרְשָׁהּ, מֻתֶּרֶת לְהִנָּשֵׂא לְאַחֵר.\nרַשַּׁי הַשֵּׁנִי לִשְׁהוֹת עִמָּהּ עֶשֶׂר שָׁנִים.\nוְאִם הִפִּילָה, מוֹנֶה מִשָּׁעָה שֶׁהִפִּילָה.\nהָאִישׁ מְצֻוֶּה עַל פִּרְיָה וְרִבְיָה,\nאֲבָל לֹא הָאִשָּׁה.\nרְבִּי יוֹחָנָן בֶּן בְּרוֹקָא אוֹמֵר:\nעַל שְׁנֵיהֶם הוּא אוֹמֵר (בראשית א,כח)\n\"וַיְבָרֶךְ אֹתָם אֱלהִים וַיֹּאמֶר לָהֶם אֱלהִים:\nפְּרוּ וּרְבוּ!\""
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "המשנה מתירה נישואים לאחר ומתחילה את מניין השנים מחדש לאחר הפלה.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-034",
-      "question": "מה מגבלת הזמן לעדות על זיהוי מת במשנה, ומה הסתייגותו של רבי יהודה בן בבא?",
-      "tractate": "Yevamot",
-      "primary_corpus": "mishnah",
-      "category": "dispute",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "5d",
+      "support_status": "supported",
+      "support_note": "הגמרא מזהה את הניצול כרבי מאיר.",
       "provenance": {
         "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 121, question 1(a); adapted to Mishnah",
+        "locator": "5d",
         "accessed": "2026-11-30",
-        "adaptation": "translated_and_paraphrased",
-        "note": "Narrowed to material supported by the imported primary text; commentary-only parts omitted.",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
         "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "mishnah.b66d5b4f72234a8e45d0",
+            "unit_id": "bavli.7f68465bf91a4b34fef1",
             "segments": [
               {
-                "ref": "משנה יבמות 16:3",
-                "excerpt": "ג\nאֵין מְעִידִין אֶלָּא עַל פַּרְסוּף הַפָּנִים עִם הַחֹטֶם,\nאַף עַל פִּי שֶׁיֵּשׁ סִימָנִים בְּגוּפוֹ וּבְכֵלָיו.\nאֵין מְעִידִין אֶלָּא עַד שְׁלֹשָׁה יָמִים.\nאֲפִלּוּ רָאוּהוּ מְגֻיָּד, וְצָלוּב, עַל הַצָּלוּב,\nוְהַחַיָּה אוֹכֶלֶת בּוֹ,\nאֵין מְעִידִין עַד שֶׁתֵּצֵא נַפְשׁוֹ.\nד\nרְבִּי יְהוּדָה בֶן בָּבָא אוֹמֵר:\nלֹא כָל אָדָם, וְלֹא כָל הַמְּקוֹמוֹת,\nוְלֹא כָל הַשָּׁעוֹת שָׁוִין."
+                "ref": "יבמות 121a:20",
+                "excerpt": "תניא א\"ר עקיבא פעם אחת הייתי מהלך בספינה וראיתי ספינה אחת שמטרפת בים והייתי מצטער על תלמיד חכם שבה ומנו רבי מאיר כשעליתי למדינת קפוטקיא בא וישב ודן לפני בהלכה אמרתי לו בני מי העלך אמר לי גל טרדני לחברו וחברו לחברו עד שהקיאני ליבשה אמרתי באותה שעה כמה גדולים דברי חכמים שאמרו מים שיש להם סוף אשתו מותרת מים שאין להם סוף אשתו אסורה"
               }
             ]
           }
         ]
       ],
-      "rationale": "המשנה מגבילה את העדות לשלושה ימים ומביאה את הסתייגות רבי יהודה בן בבא לפי אדם, מקום ושעה.",
+      "rationale": "הגמרא מזהה את הניצול כרבי מאיר.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-035",
-      "question": "לפי התוספתא, האם שטר הקידושין עצמו צריך להיות שווה פרוטה, ועל מה אפשר לכתוב אותו?",
-      "tractate": "Kiddushin",
-      "primary_corpus": "tosefta",
-      "category": "case",
-      "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 2, question 1(a); derived question on the Tosefta parallel",
-        "accessed": "2026-11-30",
-        "adaptation": "derived_from_review_topic",
-        "note": "Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "tosefta.9915aa94adb1fbc027dd",
-            "segments": [
-              {
-                "ref": "תוספתא קידושין 1:1",
-                "excerpt": "האשה נקנית בשלש דרכים וקונה א\"ע בשתי דרכים נקנית בכסף בשטר בביאה. בכסף כיצד נתן לה כסף או שוה כסף אמר לה הרי את מקודשת לי הרי את מאורסת לי הרי את לי לאינתו ה\"ז מקודשת אבל נתנה היא לו כסף או שוה כסף ואמרה לו הריני מאורסת לך הריני מקודשת לך הריני לך לאינתו אינה מקודשת ובשטר כיצד צ\"ל בשטר שיש בו ש\"פ והלא היא מקודשת בדבר שיש בו ש\"פ אלא אפילו כתב על חרס ונתן לה על נייר ונתן לה ה\"ז מקודשת ובביאה כל ביאה שהיא לשם קדושין מקודשת שאינה לשם קדושין אינה מקודשת."
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "התוספתא מאפשרת כתיבה על חרס או נייר ואינה דורשת ששווי השטר יהיה פרוטה.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-036",
-      "question": "אילו דוגמאות מביאה התוספתא למצוות עשה שהזמן גרמן ולמצוות שאינן תלויות בזמן?",
-      "tractate": "Kiddushin",
-      "primary_corpus": "tosefta",
-      "category": "comparison",
-      "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 29, question 2(c); derived question on the Tosefta parallel",
-        "accessed": "2026-11-30",
-        "adaptation": "derived_from_review_topic",
-        "note": "Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "tosefta.394680b35a9b0c0928c8",
-            "segments": [
-              {
-                "ref": "תוספתא קידושין 1:8",
-                "excerpt": "איזו היא מצות עשה שהזמן גרמא כגון סוכה ולולב ותפלין איזו היא מ\"ע שלא הזמן גרמא כגון אבידה ושילוח הקן [מעקה] וציצית ר\"ש פוטר את הנשים מן הציצית מפני שהוא מצות עשה שהזמן גרמא איזו היא מצות הבן על האב מאכיל ומשקה מלביש ומכסה מוציא ומכניס ומרחיץ את פניו ידיו ורגליו אחד האיש ואחד האשה אלא שהאיש סיפק בידו לעשות ואשה אין סיפק בידה לעשות מפני שיש רשות אחרים עליה איזו היא מצות אב על הבן למולו ולפדותו וללמדו תורה וללמדו אומנות ולהשיאו אשה וי\"א אף להשיטו בנהר ר' יהודה אומר כל שאין מלמד את בנו אומנות כאילו מלמדו לסטות."
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "התוספתא מונה דוגמאות לשני סוגי המצוות; אלה נבדקו בנוסח המהדורה המיובאת.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-037",
-      "question": "כיצד מתארת התוספתא את ההבדל ביכולת של איש ואישה לקיים את חובות הטיפול בהוריהם?",
-      "tractate": "Kiddushin",
-      "primary_corpus": "tosefta",
-      "category": "comparison",
-      "provenance": {
-        "url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm",
-        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 29, question 3(a); derived question on the Tosefta parallel",
-        "accessed": "2026-11-30",
-        "adaptation": "derived_from_review_topic",
-        "note": "Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.",
-        "answer_url": "https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm"
-      },
-      "evidence_groups": [
-        [
-          {
-            "unit_id": "tosefta.394680b35a9b0c0928c8",
-            "segments": [
-              {
-                "ref": "תוספתא קידושין 1:8",
-                "excerpt": "איזו היא מצות עשה שהזמן גרמא כגון סוכה ולולב ותפלין איזו היא מ\"ע שלא הזמן גרמא כגון אבידה ושילוח הקן [מעקה] וציצית ר\"ש פוטר את הנשים מן הציצית מפני שהוא מצות עשה שהזמן גרמא איזו היא מצות הבן על האב מאכיל ומשקה מלביש ומכסה מוציא ומכניס ומרחיץ את פניו ידיו ורגליו אחד האיש ואחד האשה אלא שהאיש סיפק בידו לעשות ואשה אין סיפק בידה לעשות מפני שיש רשות אחרים עליה איזו היא מצות אב על הבן למולו ולפדותו וללמדו תורה וללמדו אומנות ולהשיאו אשה וי\"א אף להשיטו בנהר ר' יהודה אומר כל שאין מלמד את בנו אומנות כאילו מלמדו לסטות."
-              }
-            ]
-          }
-        ]
-      ],
-      "rationale": "התוספתא מחייבת איש ואישה ומבחינה ביכולת המעשית כשיש רשות אחרים עליה.",
-      "review_status": "awaiting_user_review"
-    },
-    {
-      "id": "EVAL-038",
-      "question": "מה אומרת התוספתא על עדות מיתה כאשר אדם נפל לבור אריות?",
+      "id": "EVAL-YEV-121-6b",
+      "question": "מדוע תנא קמא אינו חושש שהנופל לבור נחשים ניצל בזכות היותו חבר, בניגוד לרבי יהודה המוזכר בשאלה?",
       "tractate": "Yevamot",
-      "primary_corpus": "tosefta",
-      "category": "case",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "6b",
+      "support_status": "supported",
+      "support_note": "הצפיפות גורמת לנחשים להזיק גם לחבר. האתר מייחס את הדעה לבן בבא, אך הקורפוס לבן בתירא; השם המלא נשמר כהערת מקור ולא תוקן בטקסט הקורפוס.",
       "provenance": {
         "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 121, question 6(a); derived question on the Tosefta parallel",
+        "locator": "6b",
         "accessed": "2026-11-30",
-        "adaptation": "derived_from_review_topic",
-        "note": "Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
         "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "tosefta.2c44f0759e5be922b8b1",
+            "unit_id": "bavli.661bdacb49325968e9ab",
             "segments": [
               {
-                "ref": "תוספתא יבמות 14:6",
-                "excerpt": "שתי נשים לזו עדים ובנים ולזו [אין] עדים ובנים שתיהן מותרות נפל לבור אריות אין מעידין עליו לתוך כבשן האש מעידין עליו [רשב\"א אומר יכול הוא ליכוות ולחיות]."
+                "ref": "יבמות 121a:21",
+                "excerpt": "נפל לגוב אריות אין מעידין עליו לחפורה מלאה נחשים ועקרבים מעידין עליו רבי יהודה בן בתירא אומר אף לחפורה מלאה נחשים ועקרבים אין מעידין עליו חיישינן"
+              },
+              {
+                "ref": "יבמות 121b:1",
+                "excerpt": "שמא חבר הוא ות\"ק אגב איצצא מזקי ליה"
               }
             ]
           }
         ]
       ],
-      "rationale": "התוספתא קובעת שאין מעידים על מיתה מכוח נפילה לבור אריות.",
+      "rationale": "הצפיפות גורמת לנחשים להזיק גם לחבר. האתר מייחס את הדעה לבן בבא, אך הקורפוס לבן בתירא; השם המלא נשמר כהערת מקור ולא תוקן בטקסט הקורפוס.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-039",
-      "question": "מהי מחלוקת רבי אחא וחכמים בתוספתא על מי שנפל ליורה של יין או שמן?",
+      "id": "EVAL-YEV-121-7a1",
+      "question": "מה הדין בעדות על אדם שנפל לכבשן אש לעניין היתר אשתו?",
       "tractate": "Yevamot",
-      "primary_corpus": "tosefta",
-      "category": "dispute",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "7a1",
+      "support_status": "supported",
+      "support_note": "תנא קמא מתיר להעיד עליו.",
       "provenance": {
         "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 121, question 7(a-c); derived question on the Tosefta parallel",
+        "locator": "7a1",
         "accessed": "2026-11-30",
-        "adaptation": "derived_from_review_topic",
-        "note": "Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
         "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "tosefta.821060f6305259f5ed7b",
+            "unit_id": "bavli.661bdacb49325968e9ab",
             "segments": [
               {
-                "ref": "תוספתא יבמות 14:7",
-                "excerpt": "נפל [לבור שמלא נחשים ועקרבים] מעידין עליו ר' יהודה בן בתירה אומר [חוששין שמא חבר הוא נפל ליורה של שמן ושל יין] מעידין עליו ר' אחא [אומר] של שמן מעידין עליו ושל יין אין מעידין עליו אליעזר בן מהבאי אומר מעידין על השומא מת פלוני אבד פלוני נהרג פלוני אין פלוני בעולם אין ממנו כלום [תנשא אשתו] אין מעידין עליו."
+                "ref": "יבמות 121b:2",
+                "excerpt": "תנו רבנן נפל לתוך כבשן האש מעידין עליו ליורה מלאה יין ושמן מעידין עליו משום רבי אחא אמרו של שמן מעידין עליו מפני שהוא מבעיר של יין אין מעידין עליו מפני שהוא מכבה אמרו לו תחלתו מכבה וסופו מבעיר:"
               }
             ]
           }
         ]
       ],
-      "rationale": "התוספתא מביאה את ההבחנה של רבי אחא בין יין לשמן לצד הדעה שמעידים בשניהם.",
+      "rationale": "תנא קמא מתיר להעיד עליו.",
       "review_status": "awaiting_user_review"
     },
     {
-      "id": "EVAL-040",
-      "question": "כיצד נחלקו רבי מאיר וחכמים בתוספתא על אישה שבעלה נפל למים שיש להם סוף?",
+      "id": "EVAL-YEV-121-7a2",
+      "question": "מה הדין לפי תנא קמא כשאדם נפל ליורה של יין או שמן רותחים?",
       "tractate": "Yevamot",
-      "primary_corpus": "tosefta",
-      "category": "dispute",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "7a2",
+      "support_status": "supported",
+      "support_note": "תנא קמא מתיר להעיד בשני המקרים.",
       "provenance": {
         "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
         "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
-        "locator": "Daf 121, question 2(a), 3(a); derived question on the Tosefta parallel",
+        "locator": "7a2",
         "accessed": "2026-11-30",
-        "adaptation": "derived_from_review_topic",
-        "note": "Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
         "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
       },
       "evidence_groups": [
         [
           {
-            "unit_id": "tosefta.fdb0ce37fdbd01ccc746",
+            "unit_id": "bavli.661bdacb49325968e9ab",
             "segments": [
               {
-                "ref": "תוספתא יבמות 14:8",
-                "excerpt": "נפל למים בין שיש להם סוף בין שאין להם סוף אשתו אסורה [דברי ר' מאיר וחכ\"א מים שיש להם סוף אשתו מותרת מים שאין להם סוף אשתו אסורה] שמא גל טורד אותו ומעלה אותו ליבשה א\"ר עקיבה כשהייתי בא בים ראיתי ספינה שטבעה בים והייתי מצטער על תלמיד חכם שבתוכה וכשבאתי למדינות קפוטקיא [ראיתיו יושב ושואל] לפני בהלכה נמתי לו בני היאך עלית מן הים גם לי טרדני גל לחבירו וחבירו לחבירו עד שהגעתי ליבשה אמרתי כמה גדולים דברי חכמים [שהיו אומרים] מים שיש להם סוף אשתו מותרת מים שאין להם סוף אשתו אסורה."
+                "ref": "יבמות 121b:2",
+                "excerpt": "תנו רבנן נפל לתוך כבשן האש מעידין עליו ליורה מלאה יין ושמן מעידין עליו משום רבי אחא אמרו של שמן מעידין עליו מפני שהוא מבעיר של יין אין מעידין עליו מפני שהוא מכבה אמרו לו תחלתו מכבה וסופו מבעיר:"
               }
             ]
           }
         ]
       ],
-      "rationale": "התוספתא מביאה את איסור רבי מאיר בשני סוגי המים ואת ההיתר של חכמים במים שיש להם סוף.",
+      "rationale": "תנא קמא מתיר להעיד בשני המקרים.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-7b",
+      "question": "מדוע רבי אחא מבחין בין יורת שמן ליורת יין?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "7b",
+      "support_status": "supported",
+      "support_note": "השמן מבעיר ואילו היין מכבה בתחילה.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "7b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.661bdacb49325968e9ab",
+            "segments": [
+              {
+                "ref": "יבמות 121b:2",
+                "excerpt": "תנו רבנן נפל לתוך כבשן האש מעידין עליו ליורה מלאה יין ושמן מעידין עליו משום רבי אחא אמרו של שמן מעידין עליו מפני שהוא מבעיר של יין אין מעידין עליו מפני שהוא מכבה אמרו לו תחלתו מכבה וסופו מבעיר:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "השמן מבעיר ואילו היין מכבה בתחילה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-7c",
+      "question": "מה משיבים חכמים לטענת רבי אחא שהיין מכבה את האש?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "7c",
+      "support_status": "supported",
+      "support_note": "תחילתו מכבה וסופו מבעיר.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "7c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.661bdacb49325968e9ab",
+            "segments": [
+              {
+                "ref": "יבמות 121b:2",
+                "excerpt": "תנו רבנן נפל לתוך כבשן האש מעידין עליו ליורה מלאה יין ושמן מעידין עליו משום רבי אחא אמרו של שמן מעידין עליו מפני שהוא מבעיר של יין אין מעידין עליו מפני שהוא מכבה אמרו לו תחלתו מכבה וסופו מבעיר:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "תחילתו מכבה וסופו מבעיר.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-8a",
+      "question": "איזה נס מזהים חכמים בהישרדות האיש בבור שלושה ימים?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "8a",
+      "support_status": "supported",
+      "support_note": "הנס הוא היעדר שינה, לא היעדר אכילה ושתייה.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "8a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.db1c2da84cd0f6ad32dd",
+            "segments": [
+              {
+                "ref": "יבמות 121b:3",
+                "excerpt": "ר מאיר מעשה באחד שנפל לבור הגדול וכו': תניא אמרו לו לרבי מאיר אין מזכירין מעשה נסים מאי מעשה נסים אילימא דלא אכיל ולא אישתי והכתיב (אסתר ד, טז) וצומו עלי ואל תאכלו ואל תשתו"
+              },
+              {
+                "ref": "יבמות 121b:4",
+                "excerpt": "אלא דלא ניים דאמר רבי יוחנן שבועה שלא אישן שלשה ימים מלקין אותו ויישן לאלתר"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הנס הוא היעדר שינה, לא היעדר אכילה ושתייה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-8b",
+      "question": "מה אמר רבי יוחנן על הנשבע שלא יישן במשך שלושה ימים?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "8b",
+      "support_status": "supported",
+      "support_note": "מלקים אותו והוא ישן מיד.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "8b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.db1c2da84cd0f6ad32dd",
+            "segments": [
+              {
+                "ref": "יבמות 121b:4",
+                "excerpt": "אלא דלא ניים דאמר רבי יוחנן שבועה שלא אישן שלשה ימים מלקין אותו ויישן לאלתר"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "מלקים אותו והוא ישן מיד.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-8c",
+      "question": "מה הראיה שאפשר להתקיים שלושה ימים בלי אכילה ושתייה?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "8c",
+      "support_status": "supported",
+      "support_note": "הגמרא מצטטת את הצום שביקשה אסתר; אין צורך בקורפוס תנ״ך נפרד כדי לאתר את הראיה המצוטטת כאן.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "8c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.db1c2da84cd0f6ad32dd",
+            "segments": [
+              {
+                "ref": "יבמות 121b:3",
+                "excerpt": "ר מאיר מעשה באחד שנפל לבור הגדול וכו': תניא אמרו לו לרבי מאיר אין מזכירין מעשה נסים מאי מעשה נסים אילימא דלא אכיל ולא אישתי והכתיב (אסתר ד, טז) וצומו עלי ואל תאכלו ואל תשתו"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הגמרא מצטטת את הצום שביקשה אסתר; אין צורך בקורפוס תנ״ך נפרד כדי לאתר את הראיה המצוטטת כאן.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-8d",
+      "question": "כיצד משיב רבי מאיר לטענה שקירות השיש בבור אינם מאפשרים להישען ולישון?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "8d",
+      "support_status": "supported",
+      "support_note": "רבי מאיר סבור שאפשר להיאחז מעט ולישון מעט.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "8d",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.db1c2da84cd0f6ad32dd",
+            "segments": [
+              {
+                "ref": "יבמות 121b:5",
+                "excerpt": "ורבי מאיר מאי טעמא אמר רב כהנא כיפין על גב כיפין הוו ורבנן דשישא הוו ור\"מ א\"א דלא מסריך וניים פורתא"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "רבי מאיר סבור שאפשר להיאחז מעט ולישון מעט.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-9a",
+      "question": "באיזו שעה הודיע רבי חנינא בן דוסא שבתו של נחוניא עלתה מן הבור?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "9a",
+      "support_status": "supported",
+      "support_note": "בשעה השלישית אמר עלתה.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "9a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.db1c2da84cd0f6ad32dd",
+            "segments": [
+              {
+                "ref": "יבמות 121b:6",
+                "excerpt": "ת\"ר מעשה בבתו של נחוניא חופר שיחין שנפלה לבור הגדול ובאו והודיעו לרבי חנינא בן דוסא שעה ראשונה אמר להם שלום שניה אמר להם שלום שלישית אמר להם עלתה"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "בשעה השלישית אמר עלתה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-9d",
+      "question": "איזה אסון נזכר בהמשך למעשה בת נחוניא, ומה למדו ממנו רבי אבא ורבי חנינא?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "9d",
+      "support_status": "supported",
+      "support_note": "בנו מת בצמא, והדרשות מלמדות על דקדוק הדין עם הקרובים לקב״ה.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "9d",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.db1c2da84cd0f6ad32dd",
+            "segments": [
+              {
+                "ref": "יבמות 121b:8",
+                "excerpt": "אמר רבי אבא אע\"פ כן מת בנו בצמא שנאמר (תהלים נ, ג) וסביביו נשערה מאד מלמד שהקדוש ברוך הוא מדקדק עם סביביו כחוט השערה ר' חנינא אמר מהכא (תהלים פט, ח) אל נערץ בסוד קדושים רבה ונורא על כל סביביו:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "בנו מת בצמא, והדרשות מלמדות על דקדוק הדין עם הקרובים לקב״ה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-10a",
+      "question": "האם אפשר להעיד על מות אדם על סמך שיחת נשים שלא נאמרה כעדות רשמית?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "10a",
+      "support_status": "supported",
+      "support_note": "המשנה מקבלת שמיעה מן הנשים גם בלי כוונת עדות.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "10a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.44453e7e0761cf01605d",
+            "segments": [
+              {
+                "ref": "יבמות 121b:9",
+                "excerpt": "מתני׳ אפילו שמע מן הנשים אומרות מת איש פלוני דיו ר' יהודה אומר אפי' שמע מן התינוקות אומרים הרי אנו הולכין לספוד ולקבור את איש פלוני בין שהוא מתכוין ובין שאינו מתכוין"
+              },
+              {
+                "ref": "יבמות 121b:10",
+                "excerpt": "ר' יהודה בן בבא אומר בישראל אע\"פ שהוא מתכוין ובעובד כוכבים אם היה מתכוין אין עדותו עדות:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "המשנה מקבלת שמיעה מן הנשים גם בלי כוונת עדות.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-10b",
+      "question": "מה צריכים הילדים לומר כדי שנדע שהשתתפו בהספד ובקבורה ולא רק התכוונו ללכת?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "10b",
+      "support_status": "supported",
+      "support_note": "הגמרא מעמידה את דבריהם בלשון חזרה מן ההספד והקבורה.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "10b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.44453e7e0761cf01605d",
+            "segments": [
+              {
+                "ref": "יבמות 121b:9",
+                "excerpt": "מתני׳ אפילו שמע מן הנשים אומרות מת איש פלוני דיו ר' יהודה אומר אפי' שמע מן התינוקות אומרים הרי אנו הולכין לספוד ולקבור את איש פלוני בין שהוא מתכוין ובין שאינו מתכוין"
+              },
+              {
+                "ref": "יבמות 121b:11",
+                "excerpt": "גמ׳ ודלמא לא אזלי אמר רב יהודה אמר שמואל דקאמרי הרינו באין מלספוד ומלקבור את איש פלוני"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הגמרא מעמידה את דבריהם בלשון חזרה מן ההספד והקבורה.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-10c",
+      "question": "כיצד מוודאים שהילדים דיברו על אדם שמת ולא על חגב שקראו בשמו?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "10c",
+      "support_status": "supported",
+      "support_note": "הילדים מזכירים חכמים ומספידים שהיו שם.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "10c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.44453e7e0761cf01605d",
+            "segments": [
+              {
+                "ref": "יבמות 121b:12",
+                "excerpt": "ודלמא קמצא בעלמא שכיב ליה ואסיקו ליה על שמיה דקאמרי כן וכן רבנן הוו התם כן וכן ספדני הוו התם:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הילדים מזכירים חכמים ומספידים שהיו שם.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-11a",
+      "question": "מה ההבדל בקבלת עדות מיתה בין אישה או ילד לבין גוי מבחינת כוונתם להעיד?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "11a",
+      "support_status": "supported",
+      "support_note": "בישראל מתקבלת גם כוונה, ואילו בגוי מתקבלת מסירה לפי תומו.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "11a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.44453e7e0761cf01605d",
+            "segments": [
+              {
+                "ref": "יבמות 121b:9",
+                "excerpt": "מתני׳ אפילו שמע מן הנשים אומרות מת איש פלוני דיו ר' יהודה אומר אפי' שמע מן התינוקות אומרים הרי אנו הולכין לספוד ולקבור את איש פלוני בין שהוא מתכוין ובין שאינו מתכוין"
+              },
+              {
+                "ref": "יבמות 121b:10",
+                "excerpt": "ר' יהודה בן בבא אומר בישראל אע\"פ שהוא מתכוין ובעובד כוכבים אם היה מתכוין אין עדותו עדות:"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "unit_id": "bavli.639961f8d793af9d7788",
+            "segments": [
+              {
+                "ref": "יבמות 121b:15",
+                "excerpt": "אלא מתניתין דקתני ובעובד כוכבים אם היה מתכוין אין עדותו עדות היכי משכחת לה במסיח לפי תומו כי ההוא דהוה קאמר ואזיל מאן איכא בי חיואי מאן איכא בי חיואי שכיב חיואי ואנסבה רב יוסף לדביתהו ההוא דהוה קאמר ואזיל ווי ליה לפרשא זריזא דהוה בפומבדיתא דשכיב ואנסבה רב יוסף ואיתימא רבא לדביתהו"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "בישראל מתקבלת גם כוונה, ואילו בגוי מתקבלת מסירה לפי תומו.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-11b",
+      "question": "כיצד מבחינים בדברי הגוי בין כוונה להעיד לבין כוונה להתיר את האישה לפי שמואל?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "11b",
+      "support_status": "supported",
+      "support_note": "הוספת הבקשה להשיא את האישה מראה כוונת היתר.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "11b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.639961f8d793af9d7788",
+            "segments": [
+              {
+                "ref": "יבמות 121b:13",
+                "excerpt": "אם היה מתכוין וכו': אמר רב יהודה אמר שמואל לא שנו אלא שנתכוין להתיר אבל נתכוין להעיד עדותו עדות היכי ידעינן אמר רב יוסף בא לבית דין ואמר איש פלוני מת השיאו את אשתו זהו נתכוין להתיר מת סתם זהו נתכוין לעדות"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הוספת הבקשה להשיא את האישה מראה כוונת היתר.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-11c",
+      "question": "מה הייתה עמדת הזקנים ביחס לגוי המתכוון להעיד, וכיצד מעמידים בעקבותיה את המשנה?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "11c",
+      "support_status": "supported",
+      "support_note": "לא הסכימו לקבל כוונת עדות, והמשנה מתפרשת במסיח לפי תומו.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "11c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.639961f8d793af9d7788",
+            "segments": [
+              {
+                "ref": "יבמות 121b:14",
+                "excerpt": "איתמר נמי אמר ריש לקיש לא שנו אלא שנתכוין להתיר אבל נתכוין להעיד עדותו עדות אמר ליה ר' יוחנן לא כך היה מעשה באושעיא ברבי שהתירם עם שמנים וחמשה זקנים אמר להם לא שנו אלא שנתכוין להתיר אבל נתכוין להעיד עדותו עדות ולא הודו לו חכמים"
+              },
+              {
+                "ref": "יבמות 121b:15",
+                "excerpt": "אלא מתניתין דקתני ובעובד כוכבים אם היה מתכוין אין עדותו עדות היכי משכחת לה במסיח לפי תומו כי ההוא דהוה קאמר ואזיל מאן איכא בי חיואי מאן איכא בי חיואי שכיב חיואי ואנסבה רב יוסף לדביתהו ההוא דהוה קאמר ואזיל ווי ליה לפרשא זריזא דהוה בפומבדיתא דשכיב ואנסבה רב יוסף ואיתימא רבא לדביתהו"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "לא הסכימו לקבל כוונת עדות, והמשנה מתפרשת במסיח לפי תומו.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-11d",
+      "question": "איזה מקרה בגמרא מדגים גוי המסיח לפי תומו על מותו של יהודי?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "11d",
+      "support_status": "supported",
+      "support_note": "הקריאה לאנשי בית חיואי והידיעה על מותו מדגימות מסיח לפי תומו.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "11d",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.639961f8d793af9d7788",
+            "segments": [
+              {
+                "ref": "יבמות 121b:15",
+                "excerpt": "אלא מתניתין דקתני ובעובד כוכבים אם היה מתכוין אין עדותו עדות היכי משכחת לה במסיח לפי תומו כי ההוא דהוה קאמר ואזיל מאן איכא בי חיואי מאן איכא בי חיואי שכיב חיואי ואנסבה רב יוסף לדביתהו ההוא דהוה קאמר ואזיל ווי ליה לפרשא זריזא דהוה בפומבדיתא דשכיב ואנסבה רב יוסף ואיתימא רבא לדביתהו"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הקריאה לאנשי בית חיואי והידיעה על מותו מדגימות מסיח לפי תומו.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-12a",
+      "question": "מה אמר רב נחמן על חסא הטובע, ואיך הבינה זאת אשת חסא?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "12a",
+      "support_status": "supported",
+      "support_note": "האמירה שהדגים אכלוהו הובילה אותה להינשא.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "12a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.639961f8d793af9d7788",
+            "segments": [
+              {
+                "ref": "יבמות 121b:16",
+                "excerpt": "ההוא דהוה קאמר ואזיל מאן איכא בי חסא טבע חסא אמר רב נחמן האלקים אכלו כוורי לחסא מדיבוריה דרב נחמן אזלא דביתהו דחסא ואינסבא ולא אמרו לה ולא מידי אמר רב אשי שמע מינה הא דאמור רבנן מים שאין להם סוף אשתו אסורה הני מילי לכתחלה אבל אי נסיב לא מפקינן לה מיניה"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "האמירה שהדגים אכלוהו הובילה אותה להינשא.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-12b",
+      "question": "מה נלמד מכך שלא מחו בנישואי אשת חסא?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "12b",
+      "support_status": "supported",
+      "support_note": "אם נישאה אחרי טביעה במים שאין להם סוף אין מוציאים אותה בדיעבד.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "12b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.639961f8d793af9d7788",
+            "segments": [
+              {
+                "ref": "יבמות 121b:16",
+                "excerpt": "ההוא דהוה קאמר ואזיל מאן איכא בי חסא טבע חסא אמר רב נחמן האלקים אכלו כוורי לחסא מדיבוריה דרב נחמן אזלא דביתהו דחסא ואינסבא ולא אמרו לה ולא מידי אמר רב אשי שמע מינה הא דאמור רבנן מים שאין להם סוף אשתו אסורה הני מילי לכתחלה אבל אי נסיב לא מפקינן לה מיניה"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "אם נישאה אחרי טביעה במים שאין להם סוף אין מוציאים אותה בדיעבד.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-12c",
+      "question": "על סמך מה התיר רב נחמן את אשת חסא לפי הלשון האחרת?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "12c",
+      "support_status": "supported",
+      "support_note": "הוא הסתמך על חשיבות חסא ועל כך שהיה יוצא קול אילו ניצל.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "12c",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.639961f8d793af9d7788",
+            "segments": [
+              {
+                "ref": "יבמות 121b:17",
+                "excerpt": "איכא דאמרי אנסבה רב נחמן לדביתהו אמר חסא גברא רבה איתיה אם איתא דסליק קלא אית ליה למילתא ולא היא לא שנא גברא רבה לא שנא לאו גברא רבה דיעבד אין לכתחלה לא:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הוא הסתמך על חשיבות חסא ועל כך שהיה יוצא קול אילו ניצל.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-12d",
+      "question": "האם הגמרא מקבלת להלכה את ההיתר המיוחד שנתן רב נחמן לאשת חסא?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "12d",
+      "support_status": "supported",
+      "support_note": "המסקנה שוללת חילוק בין אדם חשוב לאחר ומבחינה בין לכתחילה לבדיעבד.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "12d",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.639961f8d793af9d7788",
+            "segments": [
+              {
+                "ref": "יבמות 121b:17",
+                "excerpt": "איכא דאמרי אנסבה רב נחמן לדביתהו אמר חסא גברא רבה איתיה אם איתא דסליק קלא אית ליה למילתא ולא היא לא שנא גברא רבה לא שנא לאו גברא רבה דיעבד אין לכתחלה לא:"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "המסקנה שוללת חילוק בין אדם חשוב לאחר ומבחינה בין לכתחילה לבדיעבד.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-13a",
+      "question": "כיצד איים הגוי על היהודי כדי שיכין מספוא לבהמתו בשבת?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "13a",
+      "support_status": "supported",
+      "support_note": "הוא איים להורגו כפי שלטענתו הרג יהודי אחר שסירב לבשל בשבת.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "13a",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.639961f8d793af9d7788",
+            "segments": [
+              {
+                "ref": "יבמות 121b:18",
+                "excerpt": "ההוא עובד כוכבים דהוה קאמר ליה לישראל קטול אספסתא ושדי לחיואי בשבתא ואי לא קטילנא לך כדקטילנא לפלוני בר ישראל דאמרי ליה בשיל לי קדירה בשבת ולא בשיל לי וקטילתיה שמעה דביתהו ואתאי לקמיה דאביי שהיתא"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "הוא איים להורגו כפי שלטענתו הרג יהודי אחר שסירב לבשל בשבת.",
+      "review_status": "awaiting_user_review"
+    },
+    {
+      "id": "EVAL-YEV-121-13b",
+      "question": "מה למד רב יוסף מן הדין של מוכר גוי הטוען שפירותיו ערלה או נטע רבעי לעניין איום המיתה?",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "category": "source_review",
+      "source_page_id": "YEV-121",
+      "source_locator": "13b",
+      "support_status": "supported",
+      "support_note": "אמירה שנועדה להשביח מקח אינה מתקבלת כפשוטה; כך גם טענה שנועדה לאיים אינה ראיית מיתה מהימנה.",
+      "provenance": {
+        "url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm",
+        "publisher": "Kollel Iyun Hadaf — Rabbi Eliezer Chrysler",
+        "locator": "13b",
+        "accessed": "2026-11-30",
+        "adaptation": "independently_worded_hebrew",
+        "note": "Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.",
+        "answer_url": "https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm"
+      },
+      "evidence_groups": [
+        [
+          {
+            "unit_id": "bavli.639961f8d793af9d7788",
+            "segments": [
+              {
+                "ref": "יבמות 122a:2",
+                "excerpt": "אזלה קמיה פשט מהא מתניתין עובד כוכבים שהיה מוכר פירות בשוק ואמר פירות הללו של ערלה הן של עזיקה הן של נטע רבעי הן לא אמר כלום לא נתכוון אלא להשביח מקחו"
+              },
+              {
+                "ref": "יבמות 121b:18",
+                "excerpt": "ההוא עובד כוכבים דהוה קאמר ליה לישראל קטול אספסתא ושדי לחיואי בשבתא ואי לא קטילנא לך כדקטילנא לפלוני בר ישראל דאמרי ליה בשיל לי קדירה בשבת ולא בשיל לי וקטילתיה שמעה דביתהו ואתאי לקמיה דאביי שהיתא"
+              }
+            ]
+          }
+        ]
+      ],
+      "rationale": "אמירה שנועדה להשביח מקח אינה מתקבלת כפשוטה; כך גם טענה שנועדה לאיים אינה ראיית מיתה מהימנה.",
       "review_status": "awaiting_user_review"
     }
   ]

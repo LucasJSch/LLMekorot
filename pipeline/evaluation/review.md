@@ -2,25 +2,265 @@
 
 Development benchmark. Corpus QA approval does not approve these labels.
 
-Label review status: awaiting_user_review: 40
+Label review status: awaiting_user_review: 72
 
 Snapshot: `personal-reviewed-v2-2026-11-27`
 
 Review whether each question is clear and each evidence group supports it. Alternatives within a group are interchangeable; all groups are required for complete evidence.
 
-## EVAL-001
+Questions with partial support or external-source dependencies have been removed. The source manifest records their locators and reasons; they are not evaluation cases.
 
-מניין לומדת הגמרא שאפשר לקדש אישה בכסף?
+- [KID-002](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm): 29 retained, 5 removed
 
-Kiddushin · bavli · conceptual · awaiting_user_review
+- [YEV-121](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm): 43 retained, 5 removed
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — Daf 2, question 4(a) (translated_and_paraphrased; accessed 2026-11-30).
+## EVAL-KID-002-1a
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+באילו דרכים מתבצעים קידושי אישה לפי המשנה?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 1a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
 [Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-הקטע מציין את גזרת השווה קיחה–קיחה משדה עפרון כמקור לקידושי כסף.
+המשנה מונה כסף, שטר וביאה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2a:1**
+
+> מתני׳ האשה נקנית בשלוש דרכים וקונה את עצמה בשתי דרכים נקנית בכסף בשטר ובביאה בכסף בית שמאי אומרים בדינר ובשווה דינר ובית הלל אומרים בפרוטה ובשווה פרוטה וכמה היא פרוטה אחד משמונה באיסר האיטלקי
+
+## EVAL-KID-002-1b
+
+כיצד פוקעת זיקת הנישואים והאישה קונה את עצמה?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 1b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+המשנה מונה גט ומיתת הבעל.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2a:2**
+
+> וקונה את עצמה בגט ובמיתת הבעל היבמה נקנית בביאה וקונה את עצמה בחליצה ובמיתת היבם
+
+## EVAL-KID-002-1c
+
+מה משמעות הביטוי שהאישה קונה את עצמה, מבחינת האפשרות להינשא שוב?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 1c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+קניית עצמה בגט או במיתת הבעל היא יציאתה מן האישות; הפירוש מסביר את משמעות לשון המשנה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2a:2**
+
+> וקונה את עצמה בגט ובמיתת הבעל היבמה נקנית בביאה וקונה את עצמה בחליצה ובמיתת היבם
+
+## EVAL-KID-002-2a
+
+מה השיעור המזערי לקידושי כסף לדעת בית הלל, לעומת שיעורו של בית שמאי?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 2a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+בית שמאי דורשים דינר ובית הלל פרוטה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2a:1**
+
+> מתני׳ האשה נקנית בשלוש דרכים וקונה את עצמה בשתי דרכים נקנית בכסף בשטר ובביאה בכסף בית שמאי אומרים בדינר ובשווה דינר ובית הלל אומרים בפרוטה ובשווה פרוטה וכמה היא פרוטה אחד משמונה באיסר האיטלקי
+
+## EVAL-KID-002-2b
+
+כמה פרוטות יש בדינר לפי יחסי המטבעות של המשנה?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 2b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+יחסי המטבעות בברייתא נותנים 6×2×2×8, כלומר 192 פרוטות לדינר.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.87a11af57f1b8762fcd4`
+
+**קידושין 12a:9**
+
+> דתניא פרוטה שאמרו חכמים אחד משמנה באיסר האיטלקי שש מעה כסף דינר מעה שני פונדיונין פונדיון שני איסרין איסר שני מוסמיסים מסמס שני קונטרונקין קונטרנק שתי פרוטות נמצא פרוטה אחת משמנה באיסר האיטלקי
+
+## EVAL-KID-002-2d
+
+כמה פרוטות שקולות לאיסר האיטלקי?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 2d (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+הפרוטה מוגדרת כשמינית איסר.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2a:1**
+
+> מתני׳ האשה נקנית בשלוש דרכים וקונה את עצמה בשתי דרכים נקנית בכסף בשטר ובביאה בכסף בית שמאי אומרים בדינר ובשווה דינר ובית הלל אומרים בפרוטה ובשווה פרוטה וכמה היא פרוטה אחד משמונה באיסר האיטלקי
+
+## EVAL-KID-002-3a
+
+מה נובע מכך שקניין יבמה נגמר דווקא בביאה, ולא בכסף או בשטר?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 3a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+ביאה גומרת את הקניין; מאמר וגט אינם פוטרים מן החליצה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.45f4320a3183f1030909`
+
+**קידושין 14a:1**
+
+> (דברים כה, ה) יבמה יבא עליה ולקחה לו לאשה ואימא לכולה מילתא כאשה לא סלקא דעתך דתניא יכול יהו כסף ושטר גומרים בה כדרך שהביאה גומרת בה תלמוד לומר (דברים כה, ה) ויבמה ביאה גומרת בה ואין כסף ושטר גומרים בה
+
+### Evidence group 2
+
+Unit: `bavli.79b945839f12a0da3d80`
+
+**יבמות 50a:7**
+
+> כיצד עשה מאמר ביבמתו ונתן לה גט צריכה הימנו חליצה עשה מאמר וחליצה צריכה הימנו גט עשה מאמר ובעל הרי זו כמצותה
+
+## EVAL-KID-002-3b
+
+מהו מאמר ביבמה ומה מקור תוקפו?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 3b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+הברייתא מתארת כסף או שווה כסף, והגמרא מסבירה מדוע חכמים נתנו למאמר תוקף.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.87b961da2f7ae51bc2c1`
+
+**יבמות 52a:11**
+
+> כיצד מאמר נתן לה כסף או שוה כסף ובשטר כיצד בשטר כיצד כדאמרן כתב לה על הנייר או על החרס אע"פ שאין בו שוה פרוטה הרי את מקודשת לי אמר אביי ה"ק שטר כתובת יבמין כיצד
+
+### Evidence group 2
+
+Unit: `bavli.996cfb53a62985b1f1d0`
+
+**יבמות 50b:8**
+
+> ומאי טעמא אמור רבנן מאמר ביבמה מהני משום דמהני בעלמא דאי אמרת לא מהני אמרי מאמר לקנות וביאה לקנות ומדמאמר לא מהני ביאה נמי לא מהניא ואתי למיבעל אחר ביאה
+
+## EVAL-KID-002-3d
+
+באילו שתי דרכים היבמה משתחררת מזיקתה?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 3d (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+המשנה מונה חליצה ומיתת היבם.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2a:2**
+
+> וקונה את עצמה בגט ובמיתת הבעל היבמה נקנית בביאה וקונה את עצמה בחליצה ובמיתת היבם
+
+## EVAL-KID-002-4a
+
+מה נלמד מגזרת השווה קיחה–קיחה שבין קידושין לשדה עפרון?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 4a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+גזרת השווה מלמדת שקידושין נעשים בכסף.
+
+Corpus support: **supported**.
 
 ### Evidence group 1
 
@@ -30,19 +270,201 @@ Unit: `bavli.b541fcbfe8159c585355`
 
 > וכסף מנא לן גמר קיחה קיחה משדה עפרון כתיב הכא (דברים כב,יג) כי יקח איש אשה וכתיב התם (בראשית כג,יג) נתתי כסף השדה קח ממני
 
-## EVAL-002
+## EVAL-KID-002-4b
 
-כיצד מסבירה הגמרא שהקידושין צריכים להיעשות בהסכמת האישה?
+איזה ניסוח חלופי מציעה הגמרא לפתיחת המשנה האישה נקנית, ומדוע עולה ההצעה?
 
-Kiddushin · bavli · conceptual · awaiting_user_review
+Kiddushin · bavli · source_review · awaiting_user_review
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — Daf 2, question 6(b) (translated_and_paraphrased; accessed 2026-11-30).
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 4b (independently_worded_hebrew; accessed 2026-11-30).
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
 [Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-הדיון בלשון המשנה מבחין בין קידושין מדעת האישה לבין קידושין בעל כורחה.
+הגמרא משווה ללשון האיש מקדש בפרק השני.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2a:3**
+
+> גמ׳ האשה נקנית מאי שנא הכא דתני האשה נקנית ומ"ש התם דתני האיש מקדש משום דקא בעי למתני כסף
+
+## EVAL-KID-002-4c
+
+מדוע אזכור קידושי כסף מסביר את בחירת המשנה בלשון קניין?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 4c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+קידושי כסף נלמדים מקיחת השדה, המוגדרת קניין.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2a:3**
+
+> גמ׳ האשה נקנית מאי שנא הכא דתני האשה נקנית ומ"ש התם דתני האיש מקדש משום דקא בעי למתני כסף
+
+**קידושין 2a:4**
+
+> וכסף מנא לן גמר קיחה קיחה משדה עפרון כתיב הכא (דברים כב,יג) כי יקח איש אשה וכתיב התם (בראשית כג,יג) נתתי כסף השדה קח ממני
+
+**קידושין 2a:5**
+
+> וקיחה איקרי קניין דכתיב השדה אשר קנה אברהם
+
+## EVAL-KID-002-4d1
+
+כיצד הפסוק על השדה שקנה אברהם משמש בדיון בלשון המשנה?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 4d1 (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+הפסוק מראה שקיחה נקראת קניין.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2a:5**
+
+> וקיחה איקרי קניין דכתיב השדה אשר קנה אברהם
+
+## EVAL-KID-002-4d2
+
+איזו ראיה נוספת מביאה הגמרא מירמיהו לכך שרכישה בכסף נקראת קניין?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 4d2 (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+הגמרא מצטטת שדות בכסף יקנו.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2b:1**
+
+> אי נמי שדות בכסף יקנו (ירמיה לב,מד) תני האישה נקנית
+
+## EVAL-KID-002-5a
+
+מדוע הפרק השני משתמש בלשון האיש מקדש במקום האיש קונה?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 5a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+הגמרא מבחינה בין לשון תורה ללשון חכמים.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2b:2**
+
+> וניתני התם האיש קונה מעיקרא תני לישנא דאורייתא ולבסוף תני לישנא דרבנן ומאי לישנא דרבנן דאסר לה אכולי עלמא כהקדש
+
+## EVAL-KID-002-5b
+
+מה מבטאת המילה קידושין ביחס לאיסורה של האישה על אחרים?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 5b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+הקידושין אוסרים אותה על העולם כהקדש.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2b:2**
+
+> וניתני התם האיש קונה מעיקרא תני לישנא דאורייתא ולבסוף תני לישנא דרבנן ומאי לישנא דרבנן דאסר לה אכולי עלמא כהקדש
+
+## EVAL-KID-002-6a
+
+כיצד סיום המשנה וקונה את עצמה מסביר מדוע פתיחתה אינה האיש קונה?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 6a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+המשנה מנוסחת מצד האישה, ומיתת הבעל אינה הקנאה שהוא עושה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.b541fcbfe8159c585355`
+
+**קידושין 2b:3**
+
+> וניתני הכא האיש קונה משום דקא בעי למיתנא סיפא וקונה את עצמה בדידה תנא נמי רישא בדידה
+
+**קידושין 2b:4**
+
+> וניתני האיש קונה ומקנה משום דאיכא מיתת הבעל דלאו איהו קא מקני מן שמיא הוא דמקני לה
+
+## EVAL-KID-002-6b
+
+מהו ההסבר הנוסף להעדפת האישה נקנית, הקשור להסכמתה?
+
+Kiddushin · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 6b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+
+הניסוח מונע משמעות של קניין בעל כורחה.
+
+Corpus support: **supported**.
 
 ### Evidence group 1
 
@@ -52,623 +474,497 @@ Unit: `bavli.b541fcbfe8159c585355`
 
 > ואי בעית אימא אי תנא קונה ה"א אפילו בעל כרחה תנא האשה נקנית דמדעתה אין שלא מדעתה לא
 
-## EVAL-003
+## EVAL-KID-002-6c
 
-מה ההבדל בין קידושין במלווה לקידושין בהנאת מלווה?
+לשם מה מצוטט הפסוק והודעת להם את הדרך ילכו בה בדיון על שלוש דרכים?
 
-Kiddushin · bavli · comparison · awaiting_user_review
+Kiddushin · bavli · source_review · awaiting_user_review
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-006.htm) — Daf 6, question 9(a,c) (translated_and_paraphrased; accessed 2026-11-30).
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 6c (independently_worded_hebrew; accessed 2026-11-30).
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-006.htm)
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-אביי מבחין בין מלווה להנאת מלווה; המשך הדיון מגדיר את ההנאה בהארכת זמן הפירעון.
+הפסוק מדגים שימוש בלשון נקבה למילה דרך.
 
-### Evidence group 1
-
-Unit: `bavli.fa219230b5fc0051792e`
-
-**קידושין 6b:7**
-
-> אמר אביי המקדש במלוה אינה מקודשת בהנאת מלוה מקודשת ואסור לעשות כן מפני הערמת רבית
-
-**קידושין 6b:8**
-
-> האי הנאת מלוה ה"ד אילימא דאזקפה דאמר לה ארבע בחמשה הא רבית מעלייתא הוא ועוד היינו מלוה
-
-**קידושין 6b:9**
-
-> לא צריכא דארווח לה זימנא:
-
-## EVAL-004
-
-האם מתנה על מנת להחזיר מועילה בקידושין כמו בשאר קניינים?
-
-Kiddushin · bavli · comparison · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-006.htm) — Daf 6, question 11 (final ruling) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-006.htm)
-
-הדיון כולל את המקרים להשוואה ואת מסקנת רב אשי המחריגה קידושי אישה.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.4874c9471fc81a7c9526`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**קידושין 6b:10**
+**קידושין 2b:6**
 
-> אמר רבא הילך מנה על מנת שתחזירהו לי במכר לא קנה באשה אינה מקודשת בפדיון הבן אין בנו פדוי
+> ומאי איריא דתני שלוש ליתני שלושה משום דקא בעי למיתני דרך ודרך לשון נקבה הוא דכתיב והדעת להם את הדרך ילכו בה (שמות יח,כ)
 
-**קידושין 6b:13**
+## EVAL-KID-002-7c
 
-> ועוד הא רבא הוא דאמר מתנה על מנת להחזיר שמה מתנה דאמר רבא הילך אתרוג זה על מנת שתחזירהו לי נטלו והחזירו יצא ואם לאו לא יצא
+כיצד הפסוק על יציאה בדרך אחת ומנוסה בשבע דרכים קשור ללשון המשנה בזב?
 
-**קידושין 6b:14**
+Kiddushin · bavli · source_review · awaiting_user_review
 
-> אלא אמר רב אשי בכולהו קני לבר מאשה לפי שאין אשה נקנית בחליפין א"ל רב הונא מר בריה דרב נחמיה לרב אשי הכי אמרינן משמיה דרבא כוותיך:
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 7c (independently_worded_hebrew; accessed 2026-11-30).
 
-## EVAL-005
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-אילו חובות מוטלות על האב כלפי בנו, ומה נאמר על אב שאינו מלמד את בנו אומנות?
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-Kiddushin · bavli · factual · awaiting_user_review
+הפסוק מדגים שימוש בלשון זכר למילה דרך.
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm) — Daf 29, question 3(b,d) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm)
-
-הברייתא מונה את חובות האב ומביאה את דברי רבי יהודה על לימוד אומנות.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.11bc43f49df839dfd21a`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**קידושין 29a:10**
+**קידושין 2b:7**
 
-> תנינא להא דת"ר האב חייב בבנו למולו ולפדותו וללמדו תורה ולהשיאו אשה וללמדו אומנות וי"א אף להשיטו במים רבי יהודה אומר כל שאינו מלמד את בנו אומנות מלמדו ליסטות ליסטות ס"ד אלא כאילו מלמדו ליסטות:
+> ואלא הא דתניא בשבעה דרכים בודקין את הזב ניתני שבע משום דקא בעי למיתני דרך ואשכחן דרך דאיקרי לשון זכר דכתיב בדרך אחד יצאו אליך ובשבעה דרכים ינוסו לפניך (דברים כח,ז) אי הכי קשו קראי אהדדי וקשיא נמי מתני' אהדדי
 
-## EVAL-006
+## EVAL-KID-002-7d
 
-מי קודם בפדיון כאשר אדם צריך לפדות גם את עצמו וגם את בנו?
+אילו שתי סתירות מתעוררות מן ההשוואה בין לשונות דרך בפסוקים ובמשניות?
 
-Kiddushin · bavli · dispute · awaiting_user_review
+Kiddushin · bavli · source_review · awaiting_user_review
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm) — Daf 29, question 6(a,b) (translated_and_paraphrased; accessed 2026-11-30).
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 7d (independently_worded_hebrew; accessed 2026-11-30).
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm)
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-הברייתא מביאה את המחלוקת והמשך הדיון מגביל אותה לפי הכספים העומדים לפדיון.
+הסתירה היא גם בין הפסוקים וגם בין המשניות לגבי המין הדקדוקי.
 
-### Evidence group 1
-
-Unit: `bavli.c99f36f4ce536437a06a`
-
-**קידושין 29a:18**
-
-> תנו רבנן הוא לפדות ובנו לפדות הוא קודם לבנו רבי יהודה אומר בנו קודמו שזה מצותו על אביו וזה מצות בנו עליו
-
-**קידושין 29b:1**
-
-> כל היכא דליכא אלא חמש סלעים הוא קודם לבנו מאי טעמא מצוה דגופיה עדיפא כי פליגי היכא דאיכא חמש משועבדים וחמש בני חורין
-
-**קידושין 29b:2**
-
-> ר' יהודה סבר מלוה דכתיב בתורה ככתובה בשטר דמיא בהני חמש פריק לבריה ואזיל כהן וטריף ליה לחמש משועבדים לדידיה
-
-## EVAL-007
-
-אב ואם הנשואים זה לזה מבקשים מבנם מים באותו זמן. את מי עליו לשרת תחילה, ומדוע?
-
-Kiddushin · bavli · case · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-031.htm) — Daf 31, question 2(a) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-031.htm)
-
-התשובה מסבירה את קדימות האב בכך שגם האם חייבת בכבודו.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.db8ed222e10a9384d091`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**קידושין 31a:4**
+**קידושין 2b:6**
 
-> שאל בן אלמנה אחת את ר' אליעזר אבא אומר השקיני מים ואימא אומרת השקיני מים איזה מהם קודם אמר ליה הנח כבוד אמך ועשה כבוד אביך שאתה ואמך חייבים בכבוד אביך בא לפני רבי יהושע אמר לו כך
+> ומאי איריא דתני שלוש ליתני שלושה משום דקא בעי למיתני דרך ודרך לשון נקבה הוא דכתיב והדעת להם את הדרך ילכו בה (שמות יח,כ)
 
-## EVAL-008
+**קידושין 2b:7**
 
-כיצד נהג דמא בן נתינה כשביקשו ממנו אבנים לאפוד ואביו ישן, ומה היה שכרו?
+> ואלא הא דתניא בשבעה דרכים בודקין את הזב ניתני שבע משום דקא בעי למיתני דרך ואשכחן דרך דאיקרי לשון זכר דכתיב בדרך אחד יצאו אליך ובשבעה דרכים ינוסו לפניך (דברים כח,ז) אי הכי קשו קראי אהדדי וקשיא נמי מתני' אהדדי
 
-Kiddushin · bavli · narrative · awaiting_user_review
+## EVAL-KID-002-8a1
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-031.htm) — Daf 31, question 4(b,d) (translated_and_paraphrased; accessed 2026-11-30).
+מדוע דרך מופיעה בנקבה בהקשר התורה ובזכר בהקשר המלחמה, ומה תפקיד הפסוק תורת ה׳ תמימה?
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Kiddushin · bavli · source_review · awaiting_user_review
 
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-031.htm)
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 8a1 (independently_worded_hebrew; accessed 2026-11-30).
 
-שני הקטעים מתארים את הוויתור על העסקה כדי לא להעיר את האב ואת שכר הפרה האדומה.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-### Evidence group 1
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-Unit: `bavli.593a21d7719f23cdb3f4`
+תורה מתוארת בנקבה ומלחמה מיוחסת לדרכו של האיש.
 
-**קידושין 31a:9**
-
-> אמר רב יהודה אמר שמואל שאלו את ר' אליעזר עד היכן כיבוד אב ואם אמר להם צאו וראו מה עשה עובד כוכבים אחד לאביו באשקלון ודמא בן נתינה שמו בקשו ממנו חכמים אבנים לאפוד בששים ריבוא שכר ורב כהנא מתני בשמונים ריבוא והיה מפתח מונח תחת מראשותיו של אביו ולא ציערו
-
-**קידושין 31a:10**
-
-> לשנה האחרת נתן הקב"ה שכרו שנולדה לו פרה אדומה בעדרו נכנסו חכמי ישראל אצלו אמר להם יודע אני בכם שאם אני מבקש מכם כל ממון שבעולם אתם נותנין לי אלא אין אני מבקש מכם אלא אותו ממון שהפסדתי בשביל כבוד אבא
-
-## EVAL-009
-
-מה נאמר בגמרא על מי שמתגבר על פיתוי לעבירת עריות?
-
-Kiddushin · bavli · conceptual · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-040.htm) — Daf 40, question 1(a) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-040.htm)
-
-הקטע קובע שעושים נס למי שניצל מן העבירה שנזדמנה לו.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.80228d72139a9a02e640`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**קידושין 40a:1**
+**קידושין 2b:8**
 
-> נושאי קיסר שמרוני כל הלילה אמרו ליה שמא דבר ערוה בא לידך וניצלת הימנו דתנינא כל הבא דבר ערוה לידו וניצל הימנו עושין לו נס (תהלים קג, כ) גבורי כח עושי דברו לשמוע בקול דברו כגון רבי צדוק וחביריו
+> קראי אהדדי לא קשיין הכא דבתורה קאי ותורה איקרי לשון נקבה דכתיב תורת ה' תמימה משיבת נפש (תהילים יט,ח) כתב לה בלשון נקבה התם דבמלחמה קאי דדרכו של איש לעשות מלחמה ואין דרכה של אשה לעשות מלחמה כתב לה בלשון זכר
 
-## EVAL-010
+## EVAL-KID-002-8a2
 
-מהו צדיק טוב ומהו צדיק שאינו טוב לפי הגמרא?
+מדוע משנת קידושין משתמשת בנקבה ואילו משנת בדיקת הזב בזכר?
 
-Kiddushin · bavli · comparison · awaiting_user_review
+Kiddushin · bavli · source_review · awaiting_user_review
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-040.htm) — Daf 40, question 4(a) (translated_and_paraphrased; accessed 2026-11-30).
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 8a2 (independently_worded_hebrew; accessed 2026-11-30).
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-040.htm)
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-הקטע מבחין בין טוב לשמים ולבריות לבין טוב לשמים ורע לבריות.
+הראשונה עוסקת באישה והשנייה בבדיקת האיש.
 
-### Evidence group 1
-
-Unit: `bavli.5db0e39c2c9c68f86cfc`
-
-**קידושין 40a:8**
-
-> אמר רבא רב אידי אסברא לי (ישעיהו ג, י) אמרו צדיק כי טוב כי פרי מעלליהם יאכלו וכי יש צדיק טוב ויש צדיק שאינו טוב אלא טוב לשמים ולבריות זהו צדיק טוב טוב לשמים ורע לבריות זהו צדיק שאינו טוב
-
-## EVAL-011
-
-כיצד מתייחסת הגמרא למי שלוקח דבר שאדם אחר כבר השתדל להשיגו?
-
-Kiddushin · bavli · conceptual · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-059.htm) — Daf 59, question 3(b) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-059.htm)
-
-המעשה ברב גידל ורבי אבא כולל את שאלת עני המהפך בחררה ואת התשובה נקרא רשע.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.d9295648680aa398fe65`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**קידושין 59a:6**
+**קידושין 2b:9**
 
-> רב גידל הוה מהפיך בההיא ארעא אזל רבי אבא זבנה אזל רב גידל קבליה לרבי זירא אזל רבי זירא וקבליה לרב יצחק נפחא אמר ליה המתן עד שיעלה אצלנו לרגל כי סליק אשכחיה אמר ליה עני מהפך בחררה ובא אחר ונטלה הימנו מאי
+> מתני' אהדדי לא קשיין הכא דלגבי אשה קאי קתני לה בלשון נקבה התם דלגבי איש קאי דדרכו של איש ליבדק ואין דרכה של אשה ליבדק דהא אשה נמי באונס מיטמאה תני לשון זכר
 
-**קידושין 59a:7**
+## EVAL-KID-002-8b
 
-> אמר ליה נקרא רשע ואלא מר מאי טעמא עבד הכי א"ל לא הוה ידענא השתא נמי ניתבה ניהליה מר א"ל זבוני לא מזבנינא לה דארעא קמייתא היא ולא מסמנא מילתא אי בעי במתנה נישקליה
+מדוע הלשון בשבעה דרכים בודקים את הזב אינה כוללת גם זבה?
 
-## EVAL-012
+Kiddushin · bavli · source_review · awaiting_user_review
 
-מה הדין בקידושין לאחר שלושים יום אם הכסף כבר נאכל לפני מועד חלות הקידושין?
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 8b (independently_worded_hebrew; accessed 2026-11-30).
 
-Kiddushin · bavli · case · awaiting_user_review
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-059.htm) — Daf 59, question 4(a,c) (translated_and_paraphrased; accessed 2026-11-30).
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+אישה מיטמאה גם באונס ולכן אינה בכלל אותה בדיקה.
 
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-059.htm)
-
-רב ושמואל מכשירים את הקידושין גם כשהמעות נאכלו; ההמשך מבחין בין מעות קידושין למלווה ולפיקדון.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.d9295648680aa398fe65`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**קידושין 59a:9**
+**קידושין 2b:9**
 
-> וכן האומר לאשה התקדשי לי כו' לא בא אחר וקידשה בתוך שלשים מהו רב ושמואל דאמרי תרוייהו מקודשת ואע"פ שנתאכלו המעות
+> מתני' אהדדי לא קשיין הכא דלגבי אשה קאי קתני לה בלשון נקבה התם דלגבי איש קאי דדרכו של איש ליבדק ואין דרכה של אשה ליבדק דהא אשה נמי באונס מיטמאה תני לשון זכר
 
-**קידושין 59a:10**
+## EVAL-KID-002-9a
 
-> מאי טעמא הני זוזי לא למלוה דמו ולא לפקדון דמו
+למה בחרה המשנה בדרכים ולא בדברים לתיאור אופני הקידושין?
 
-## EVAL-013
+Kiddushin · bavli · source_review · awaiting_user_review
 
-מדוע נאסר על רווק ועל אישה ללמד תינוקות?
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 9a (independently_worded_hebrew; accessed 2026-11-30).
 
-Kiddushin · bavli · comparison · awaiting_user_review
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm) — Daf 82, question 2(a) (translated_and_paraphrased; accessed 2026-11-30).
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+ביאה נקראת דרך בפסוק במשלי.
 
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm)
-
-הגמרא מנמקת את האיסור במפגש עם אמהות התלמידים או עם אבותיהם.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.59954f1406d916708a4f`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**קידושין 82a:3**
+**קידושין 2b:10**
 
-> מאי טעמא אילימא משום ינוקי והתניא אמרו לו לר' יהודה לא נחשדו ישראל על משכב זכור ולא על הבהמה אלא רווק משום אמהתא דינוקי אשה משום אבהתא דינוקי
+> מ"ט תני שלוש משום דרכים ניתני דברים וניתני שלושה משום דקבעי למיתני ביאה וביאה איקרי דרך דכתיב ודרך גבר בעלמה כן דרך אשה מנאפת (משלי ל, יט-כ)
 
-## EVAL-014
+## EVAL-KID-002-9b1
 
-איזו אומנות מוזכרת בגמרא כדוגמה לאומנות נקייה וקלה?
+אם הכינוי דרך מתאים לביאה, מדוע הוא חל גם על כסף ושטר?
 
-Kiddushin · bavli · factual · awaiting_user_review
+Kiddushin · bavli · source_review · awaiting_user_review
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm) — Daf 82, question 9(b) (translated_and_paraphrased; accessed 2026-11-30).
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 9b1 (independently_worded_hebrew; accessed 2026-11-30).
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm)
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-הדיון מביא את עצת בר קפרא ואת הדוגמה שמציין רב יהודה בהמשך בעמוד הבא.
+כסף ושטר נכללים בלשון שנבחרה בגלל הביאה.
 
-### Evidence group 1
-
-Unit: `bavli.7e61b11ad6ed12744e19`
-
-**קידושין 82a:13**
-
-> דרש בר קפרא לעולם ילמד אדם את בנו אומנות נקיה וקלה מאי היא אמר רב יהודה
-
-**קידושין 82b:1**
-
-> מחטא דתלמיותא
-
-## EVAL-015
-
-מדוע הפריש רבי עקיבא שני מעשרות מאתרוג שליקט באחד בשבט?
-
-Yevamot · bavli · narrative · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-015.htm) — Daf 15, question 5(a-c) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-015.htm)
-
-המקרה והסברו מציינים ספק במסירת שיטת בית הלל לגבי ראש השנה לאילן.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.38b228552a8ccff79fe4`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**יבמות 15a:13**
+**קידושין 2b:11**
 
-> מתיב רב משרשיא מעשה בר' עקיבא שליקט אתרוג באחד בשבט ונהג בו ב' עשורין
+> הא תינח ביאה כסף ושטר מאי איכא למימר משום ביאה
 
-**יבמות 15a:14**
+## EVAL-KID-002-9b2
 
-> אחד כדברי ב"ש ואחד כדברי ב"ה ש"מ עשו
+מדוע שני אופני הקידושין האחרים נגררים בלשונם אחר הביאה, אף שהם הרוב?
 
-**יבמות 15a:15**
+Kiddushin · bavli · source_review · awaiting_user_review
 
-> ר' עקיבא גמריה אסתפק ליה ולא ידע אי ב"ה באחד בשבט אמור או בט"ו בשבט אמור
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 9b2 (independently_worded_hebrew; accessed 2026-11-30).
 
-## EVAL-016
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-מה עשה שמאי כשכלתו ילדה בסוכות, ומדוע אין זו הוכחה שבית שמאי נהגו למעשה כדעתם?
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-Yevamot · bavli · narrative · awaiting_user_review
+גם כסף ושטר הם לצורך ביאה ולכן היא העיקר לעניין הלשון.
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-015.htm) — Daf 15, question 6(a,b) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-015.htm)
-
-המעשה מתאר הסרת מעזיבה וסיכוך מעל מיטת התינוק; הדחייה מציעה שהרואה ייחס זאת לאוורור.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.38b228552a8ccff79fe4`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**יבמות 15a:16**
+**קידושין 2b:12**
 
-> מתיב מר זוטרא מעשה וילדה כלתו של שמאי הזקן ופיחת את המעזיבה וסיכך על גבי מטה בשביל קטן ש"מ עשו התם הרואה אומר לאפושי אויר קעביד
+> ותני תרתי אטו חדא הנך נמי צורך ביאה נינהו
 
-## EVAL-017
+## EVAL-KID-002-9c
 
-מה אמר רב נחמן על איסור שניות לעריות אצל גרים?
+כיצד רבי שמעון מסביר שהאיש מחזר אחר האישה, ואיך הדבר מסייע ללשון דרכים?
 
-Yevamot · bavli · factual · awaiting_user_review
+Kiddushin · bavli · source_review · awaiting_user_review
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-022.htm) — Daf 22, question 3(c) (translated_and_paraphrased; accessed 2026-11-30).
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 9c (independently_worded_hebrew; accessed 2026-11-30).
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-022.htm)
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-רב נחמן משווה את גזרת השניות לגזרת העריות אצל גרים ודוחה את הצורך לגזור שניות.
+משל בעל האבדה מסביר את דרכו של האיש לחזר; לשון דרך מתייחסת להתנהגות זו.
 
-### Evidence group 1
-
-Unit: `bavli.e51e55e88203c13df0ba`
-
-**יבמות 22a:7**
-
-> אמר ליה רבא לרב נחמן חזי מר האי מרבנן דאתא ממערבא ואמר בעו במערבא גזרו שניות בגרים או לא גזרו שניות בגרים
-
-**יבמות 22a:8**
-
-> אמר ליה השתא ומה ערוה גופה אי לאו שלא יאמרו באין מקדושה חמורה לקדושה קלה לא גזרו בהו רבנן שניות מיבעיא
-
-## EVAL-018
-
-האם אחים שהתגיירו יכולים להעיד זה לזה, ובמה נחלקו רב נחמן ואמימר?
-
-Yevamot · bavli · dispute · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-022.htm) — Daf 22, question 4(a-c) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-022.htm)
-
-הקטע מציג את ההבחנה בין אחי האב לאחי האם ואת דעת אמימר, ואחריו טעם ההבדל מעריות.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.e51e55e88203c13df0ba`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**יבמות 22a:9**
+**קידושין 2b:13**
 
-> אמר רב נחמן גרים הואיל ואתו לידן נימא בהו מלתא אחין מן האם לא יעידו ואם העידו עדותן עדות אחין מן האב מעידין לכתחלה אמימר אמר אפילו אחין מן האם נמי מעידין לכתחלה
+> ואי בעית אימא הא מני ר' שמעון היא דתניא ר"ש אומר מפני מה אמרה תורה כי יקח איש אישה (דברים כב,יג) ולא כתב כי תלקח אשה לאיש מפני שדרכו של איש לחזר על אשה ואין דרכה של אשה לחזר על איש משל לאדם שאבדה לו אבידה מי חוזר על מי בעל האבידה מחזר על אבידתו
 
-**יבמות 22a:10**
+## EVAL-KID-002-9d
 
-> ומ"ש מעריות ערוה לכל מסורה עדות לבית דין מסורה וגר שנתגייר כקטן שנולד דמי:
+מדוע גם במשנת הזב נאמר דרכים ולא דברים?
 
-## EVAL-019
+Kiddushin · bavli · source_review · awaiting_user_review
 
-מה מודיעים למי שמבקש להתגייר בתחילת התהליך?
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — 9d (independently_worded_hebrew; accessed 2026-11-30).
 
-Yevamot · bavli · factual · awaiting_user_review
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-047.htm) — Daf 47, question 5(a,c) (translated_and_paraphrased; accessed 2026-11-30).
+[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+אכילה ושתייה מרובות הן דרכים המביאות לידי זיבה.
 
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-047.htm)
-
-הברייתא מתארת את בירור הרצון להתגייר ואת ההודעה על מצוות ועונשים.
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `bavli.b41ee4481008b2df7dbf`
+Unit: `bavli.b541fcbfe8159c585355`
 
-**יבמות 47a:13**
+**קידושין 2b:14**
 
-> תנו רבנן גר שבא להתגייר בזמן הזה אומרים לו מה ראית שבאת להתגייר אי אתה יודע שישראל בזמן הזה דוויים דחופים סחופים ומטורפין ויסורין באין עליהם אם אומר יודע אני ואיני כדאי מקבלין אותו מיד
+> והא דתנן בז' דרכים בודקין את הזב ליתני דברים התם הא קמ"ל דדרכא דמיכלא יתירא לאותיי לידי זיבה ודרכה דמישתיא יתירא לאתויי לידי זיבה
 
-**יבמות 47a:14**
+## EVAL-YEV-121-1a
 
-> ומודיעין אותו מקצת מצות קלות ומקצת מצות חמורות ומודיעין אותו עון לקט שכחה ופאה ומעשר עני ומודיעין אותו ענשן של מצות אומרים לו הוי יודע שעד שלא באת למדה זו אכלת חלב אי אתה ענוש כרת חללת שבת אי אתה ענוש סקילה ועכשיו אכלת חלב ענוש כרת חללת שבת ענוש סקילה
+מהן שתי האפשרויות לפרש את מחלוקת רבי יהודה בן בבא על זיהוי מת לאחר שלושה ימים?
 
-## EVAL-020
+Yevamot · bavli · source_review · awaiting_user_review
 
-מה מעמדו של גר שטבל ואחר כך חזר בו, לעניין קידושין?
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 1a (independently_worded_hebrew; accessed 2026-11-30).
 
-Yevamot · bavli · case · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-047.htm) — Daf 47, question 12(a) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-047.htm)
-
-הגמרא מבהירה שחזרה לאחר גיור אינה מבטלת את תוקף הקידושין כישראל מומר.
-
-### Evidence group 1
-
-Unit: `bavli.b41ee4481008b2df7dbf`
-
-**יבמות 47b:15**
-
-> טבל ועלה הרי הוא כישראל לכל דבריו: למאי הלכתא דאי הדר ביה ומקדש בת ישראל ישראל מומר קרינא ביה וקידושיו קידושין:
-
-## EVAL-021
-
-האם מי שנולדו לו ילדים לפני שהתגייר קיים מצוות פרייה ורבייה?
-
-Yevamot · bavli · dispute · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-062.htm) — Daf 62, question 4(a) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-062.htm)
-
-הקטע מביא את מחלוקת רבי יוחנן וריש לקיש ואת נימוקיהם.
-
-### Evidence group 1
-
-Unit: `bavli.93882daca2babf9a528b`
-
-**יבמות 62a:9**
-
-> איתמר היו לו בנים בהיותו עובד כוכבים ונתגייר ר' יוחנן אמר קיים פריה ורביה וריש לקיש אמר לא קיים פריה ורביה רבי יוחנן אמר קיים פריה ורביה דהא הוו ליה וריש לקיש אמר לא קיים פריה ורביה גר שנתגייר כקטן שנולד דמי
-
-## EVAL-022
-
-מה הסיבה שניתנה בגמרא למות תלמידיו של רבי עקיבא?
-
-Yevamot · bavli · narrative · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-062.htm) — Daf 62, question 9(c) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-062.htm)
-
-הקטע מייחס את מות התלמידים לכך שלא נהגו כבוד זה לזה.
-
-### Evidence group 1
-
-Unit: `bavli.4dfc2879fa29cfda37d1`
-
-**יבמות 62b:9**
-
-> ר"ע אומר למד תורה בילדותו ילמוד תורה בזקנותו היו לו תלמידים בילדותו יהיו לו תלמידים בזקנותו שנא' בבקר זרע את זרעך וגו' אמרו שנים עשר אלף זוגים תלמידים היו לו לרבי עקיבא מגבת עד אנטיפרס וכולן מתו בפרק אחד מפני שלא נהגו כבוד זה לזה
-
-## EVAL-023
-
-מדוע נענתה תפילת יצחק, ומה אומרת הגמרא על עקרות האבות?
-
-Yevamot · bavli · conceptual · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-064.htm) — Daf 64, question 4(b,c) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-064.htm)
-
-הקטעים מסבירים את עדיפות תפילת צדיק בן צדיק ואת רצון הקב״ה בתפילת הצדיקים.
-
-### Evidence group 1
-
-Unit: `bavli.ad142fafd2ea385489c9`
-
-**יבמות 64a:8**
-
-> אמר רבי יצחק יצחק אבינו עקור היה שנאמר (בראשית כה, כא) ויעתר יצחק לה' לנכח אשתו על אשתו לא נאמר אלא לנוכח מלמד ששניהם עקורים היו א"ה ויעתר לו ויעתר להם מיבעי ליה לפי שאינו דומה תפלת צדיק בן צדיק לתפלת צדיק בן רשע
-
-**יבמות 64a:9**
-
-> א"ר יצחק מפני מה היו אבותינו עקורים מפני שהקב"ה מתאוה לתפלתן של צדיקים א"ר יצחק למה נמשלה תפלתן של צדיקים כעתר מה עתר זה מהפך התבואה ממקום למקום כך תפלתן של צדיקים מהפכת מדותיו של הקב"ה ממדת רגזנות למדת רחמנות אמר רבי אמי אברהם ושרה טומטמין היו שנאמר (ישעיהו נא, א) הביטו אל צור
-
-## EVAL-024
-
-אילו תקופות אינן נכללות במניין עשר השנים שבהן בני זוג לא ילדו?
-
-Yevamot · bavli · factual · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-064.htm) — Daf 64, question 2(b) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-064.htm)
-
-הברייתא מונה ישיבת חוץ לארץ, מחלה ומאסר כתקופות שאינן עולות למניין.
-
-### Evidence group 1
-
-Unit: `bavli.ad142fafd2ea385489c9`
-
-**יבמות 64a:5**
-
-> אע"פ שאין ראיה לדבר זכר לדבר (בראשית טז, ג) מקץ עשר שנים לשבת אברם בארץ כנען ללמדך שאין ישיבת חו"ל עולה לו מן המנין לפיכך חלה הוא או שחלתה היא או שניהם חבושים בבית האסורים אין עולין לו מן המנין
-
-## EVAL-025
-
-האם בת כהן שחזרה לבית אביה רשאית לאכול גם חזה ושוק?
-
-Yevamot · bavli · factual · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-087.htm) — Daf 87, question 2(a,b) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-087.htm)
-
-הברייתא מבחינה בין חזרה לתרומה לבין חזרה לחזה ושוק ומביאה דרשות לכך.
-
-### Evidence group 1
-
-Unit: `bavli.7a4cbd22ef5ec46adb97`
-
-**יבמות 87a:5**
-
-> תנו רבנן כשהיא חוזרת חוזרת לתרומה ואינה חוזרת לחזה ושוק אמר רב חסדא אמר רבינא בר שילא מאי קרא (ויקרא כב, יב) היא בתרומת הקדשים לא תאכל במורם מן הקדשים לא תאכל רב נחמן אמר רבה בר אבוה מלחם ולא כל לחם פרט לחזה ושוק
-
-Unit: `bavli.f0433fb221027b487e12`
-
-**יבמות 68b:3**
-
-> ואכתי מיבעי ליה לכדתניא כשהיא חוזרת חוזרת לתרומה ואינה חוזרת לחזה ושוק ואמר רב חסדא אמר רבינא בר רב שילא מאי קרא דכתיב (ויקרא כב, יב) ובת כהן כי תהיה לאיש זר היא בתרומת הקדשים לא תאכל לא תאכל במורם מן הקדשים
-
-## EVAL-026
-
-כיצד לומדים שמעוברת אינה חוזרת לאכול בתרומת בית אביה?
-
-Yevamot · bavli · conceptual · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-087.htm) — Daf 87, question 5(a) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-087.htm)
-
-הברייתא דורשת כנעוריה למעט מעוברת מחזרה לתרומת בית אביה.
-
-### Evidence group 1
-
-Unit: `bavli.ab70e93fa2544eec1111`
-
-**יבמות 87a:12**
-
-> בת כהן שניסת לישראל וכו': ת"ר ושבה אל בית אביה פרט לשומרת יבם כנעוריה פרט למעוברת
-
-Unit: `bavli.d5012050919bad2f6e72`
-
-**יבמות 67b:13**
-
-> גמ׳ העובר: אי בת כהן לישראל היא פסיל לה (ויקרא כב, יג) כנעוריה פרט למעוברת אי בת ישראל לכהן היא לא מאכיל לה ילוד מאכיל שאינו ילוד אינו מאכיל:
-
-## EVAL-027
-
-כיצד מגדירה הגמרא מים שיש להם סוף?
-
-Yevamot · bavli · factual · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — Daf 121, question 3(a) (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
 [Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
 
-אביי מגדיר את המים לפי יכולת העומד לראות מארבע הרוחות.
+הגמרא מסתפקת אם הוא חולק להקל או להחמיר.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.78cc72874a4bdaa5b194`
+
+**יבמות 121a:3**
+
+> רבי יהודה אומר לא כל וכו': איבעיא להו רבי יהודה בן בבא לקולא פליג או לחומרא פליג
+
+## EVAL-YEV-121-1b
+
+כיצד פסקו רב דימי ורבא לגבי גופות שנמשו מן המים לאחר כמה ימים, ומה חשיבות הזיהוי מיד עם העלאתן?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 1b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הם התירו את הנשים; נדרש זיהוי מיד בהעלאה. באתר נכתב שלושה ימים גם במעשה רבא, ואילו נוסח הקורפוס אומר חמישה; השאלה נוסחה בלי לקבע את הסתירה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.78cc72874a4bdaa5b194`
+
+**יבמות 121a:4**
+
+> תא שמע דההוא גברא דטבע בכרמי ואסקוהו אבי הדיא לבתר תלתא יומין ואנסבה רב דימי מנהרדעא לדביתהו ותו ההוא גברא דאטבע בדגלת ואסקוהו אגישרא דשביסתנא ואנסבה רבא לדביתהו אפומא דשושביני לבתר חמשה יומי
+
+**יבמות 121a:6**
+
+> והאמרת מיא מרזו מכה ה"מ היכא דאיכא מכה אבל היכא דליכא מכה מיצמת צמית והני מילי דכי אסקיה חזייה בשעתיה אבל אישתהי מיתפח תפח:
+
+## EVAL-YEV-121-1c
+
+מדוע ההיתרים של רב דימי ורבא נראים כראיה שרבי יהודה בן בבא מקל?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 1c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+אלמלא ההקלה לא הייתה לכאורה דעה התומכת בזיהוי המאוחר.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.78cc72874a4bdaa5b194`
+
+**יבמות 121a:4**
+
+> תא שמע דההוא גברא דטבע בכרמי ואסקוהו אבי הדיא לבתר תלתא יומין ואנסבה רב דימי מנהרדעא לדביתהו ותו ההוא גברא דאטבע בדגלת ואסקוהו אגישרא דשביסתנא ואנסבה רבא לדביתהו אפומא דשושביני לבתר חמשה יומי
+
+**יבמות 121a:5**
+
+> אי אמרת בשלמא לקולא פליג אינהו דעביד כרבי יהודה בן בבא אלא אי אמרת לחומרא פליג אינהו דעביד כמאן שאני מיא דצמתי
+
+## EVAL-YEV-121-1d
+
+כיצד ניתן להסביר את היתרי הזיהוי לאחר טביעה גם כחכמים, למרות השפעת המים על פצע?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 1d (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הגמרא מבחינה בין גוף פצוע לבין גוף ללא פצע, שהמים מצמיתים אותו.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.78cc72874a4bdaa5b194`
+
+**יבמות 121a:5**
+
+> אי אמרת בשלמא לקולא פליג אינהו דעביד כרבי יהודה בן בבא אלא אי אמרת לחומרא פליג אינהו דעביד כמאן שאני מיא דצמתי
+
+**יבמות 121a:6**
+
+> והאמרת מיא מרזו מכה ה"מ היכא דאיכא מכה אבל היכא דליכא מכה מיצמת צמית והני מילי דכי אסקיה חזייה בשעתיה אבל אישתהי מיתפח תפח:
+
+## EVAL-YEV-121-2a
+
+מדוע רבי מאיר אוסר את האישה לאחר שבעלה נפל למים, גם כאשר יש להם סוף?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 2a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+המעשה באדם שעלה מן הבור אחרי שלושה ימים מראה שאפשר לשרוד.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:7**
+
+> מתני׳ נפל למים בין שיש להן סוף בין שאין להן סוף אשתו אסורה אמר רבי מאיר מעשה באחד שנפל לבור הגדול ועלה לאחר שלשה ימים
+
+**יבמות 121a:9**
+
+> גמ׳ תנו רבנן נפל למים בין שיש להם סוף בין שאין להם סוף אשתו אסורה דברי רבי מאיר וחכ"א מים שיש להם סוף אשתו מותרת ושאין להם סוף אשתו אסורה
+
+## EVAL-YEV-121-2b
+
+איזה מעשה באדם שנפל לבור מביא רבי מאיר כראיה לשיטתו?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 2b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+המעשה מתאר אדם שעלה אחרי שלושה ימים.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:7**
+
+> מתני׳ נפל למים בין שיש להן סוף בין שאין להן סוף אשתו אסורה אמר רבי מאיר מעשה באחד שנפל לבור הגדול ועלה לאחר שלשה ימים
+
+## EVAL-YEV-121-2c
+
+מה אירע לסומא ולמלווהו במערה, וכיצד עדות רבי יוסי חולקת על רבי מאיר?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 2c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+לאחר שהמתינו כדי שתצא נפשם התירו את נשותיהם; זהו היתר במים שיש להם סוף.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:8**
+
+> אמר רבי יוסי מעשה בסומא שירד לטבול במערה וירד מושכו אחריו ושהו כדי שתצא נפשם והשיאו את נשותיהם ושוב מעשה בעסיא באחד ששלשלוהו לים ולא עלתה בידם אלא רגלו אמרו חכמים מן הארכובה ולמעלה תנשא מן הארכובה ולמטה לא תנשא:
+
+## EVAL-YEV-121-2d
+
+מה פסקו חכמים כאשר מן האיש שהורד לים הועלתה רק רגלו?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 2d (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הדין תלוי אם הרגל נקטעה מעל הארכובה או מתחתיה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:8**
+
+> אמר רבי יוסי מעשה בסומא שירד לטבול במערה וירד מושכו אחריו ושהו כדי שתצא נפשם והשיאו את נשותיהם ושוב מעשה בעסיא באחד ששלשלוהו לים ולא עלתה בידם אלא רגלו אמרו חכמים מן הארכובה ולמעלה תנשא מן הארכובה ולמטה לא תנשא:
+
+## EVAL-YEV-121-3a
+
+מהו המבחן להגדרת מים שיש להם סוף?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 3a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+העומד רואה את ארבע רוחות המקום.
+
+Corpus support: **supported**.
 
 ### Evidence group 1
 
@@ -678,19 +974,217 @@ Unit: `bavli.6b6dacefd41d3dc15b5c`
 
 > היכי דמי מים שיש להם סוף אמר אביי כל שעומד ורואה מארבע רוחותיו
 
-## EVAL-028
+## EVAL-YEV-121-3b
 
-כיצד ניצל רבי עקיבא מטביעה, ואיך התמודד עם הגלים?
+כיצד הגיב שמואל להצעת רב לנדות את רב שילא בעקבות היתר שנתן לאשת הטובע?
 
-Yevamot · bavli · narrative · awaiting_user_review
+Yevamot · bavli · source_review · awaiting_user_review
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — Daf 121, question 5(c) (translated_and_paraphrased; accessed 2026-11-30).
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 3b (independently_worded_hebrew; accessed 2026-11-30).
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
 [Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
 
-עדותו של רבי עקיבא מתארת היאחזות בדף הספינה והרכנת הראש לכל גל.
+שמואל הציע לשלוח לרב שילא ולברר תחילה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:11**
+
+> ההוא גברא דטבע באגמא דסמקי אנסבה רב שילא לדביתהו אמר ליה רב לשמואל תא נשמתיה אמר ליה נשלח ליה ברישא
+
+## EVAL-YEV-121-3c
+
+מה היה שיקולו של רב שילא בהיתר אשת הטובע באגם, ומה הייתה טעותו?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 3c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הוא דימה מים עומדים למים שיש להם סוף, בלי להביא בחשבון גלים הנושאים את הטובע.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:12**
+
+> שלחו ליה מים שאין להם סוף אשתו אסורה או מותרת שלח להו אשתו אסורה ואגמא דסמקי מים שיש להם סוף או מים שאין להם סוף שלח להו מים שאין להם סוף הוא ומר מאי טעמא עבד הכי
+
+**יבמות 121a:13**
+
+> מיטעא טעינא אנא סברי כיון דקוו וקיימי כמים שיש להם סוף דמי ולא היא כיון דאיכא גלי אימור גלי אשפלו
+
+## EVAL-YEV-121-3d
+
+איזה פסוק אמר רב בשבח שמואל לאחר בירור המעשה של רב שילא?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 3d (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+רב ציטט ותשועה ברוב יועץ.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:14**
+
+> קרי שמואל עליה דרב (משלי יב, כא) לא יאונה לצדיק כל און קרי רב עליה דשמואל (משלי יא, יד) ותשועה ברוב יועץ
+
+## EVAL-YEV-121-4a
+
+מה אירע לדייג שנכנס למחילת דגים בירדן, ומה מצא כשחזר לביתו?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 4a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+החשכה הסתירה את הפתח; בבוקר יצא ומצא הספד בביתו.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:15**
+
+> תניא אמר רבי מעשה בשני בני אדם מכמרין מכמורין בירדן ונכנס אחד מהם למחילה של דגים ושקעה חמה ולא ראה פתחה של מחילה ושהה חברו כדי שתצא נפשו ובא והודיע בתוך ביתו למחר זרחה חמה והכיר פתחה של מחילה ובא ומצא הספד גדול בתוך ביתו אמר רבי כמה גדולים דברי חכמים שאמרו מים שיש להם סוף אשתו מותרת שאין להם סוף אשתו אסורה
+
+## EVAL-YEV-121-4b
+
+מה אמר רבי בעקבות חזרתו של הדייג שנחשב לטבוע?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 4b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הוא שיבח את הבחנת חכמים בין מים שיש להם סוף למים שאין להם סוף.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:15**
+
+> תניא אמר רבי מעשה בשני בני אדם מכמרין מכמורין בירדן ונכנס אחד מהם למחילה של דגים ושקעה חמה ולא ראה פתחה של מחילה ושהה חברו כדי שתצא נפשו ובא והודיע בתוך ביתו למחר זרחה חמה והכיר פתחה של מחילה ובא ומצא הספד גדול בתוך ביתו אמר רבי כמה גדולים דברי חכמים שאמרו מים שיש להם סוף אשתו מותרת שאין להם סוף אשתו אסורה
+
+## EVAL-YEV-121-4c
+
+מדוע אין חוששים למחילת דגים גם במים שיש להם סוף?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 4c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+מחילה כזאת אינה שכיחה במים שיש להם סוף.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:16**
+
+> אי הכי מים שיש להם סוף נמי ליחוש למחילה של דגים במים שיש להם סוף מחילה של דגים לא שכיחא
+
+## EVAL-YEV-121-5a
+
+מדוע רב אשי מציע להקל באשת תלמיד חכם שטבע במים שאין להם סוף?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 5a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+אילו ניצל תלמיד חכם, היה יוצא קול על כך.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:17**
+
+> אמר רב אשי הא דאמרו רבנן מים שאין להם סוף אשתו אסורה הני מילי באיניש דעלמא אבל צורבא מרבנן לא אי דסליק קלא אית ליה ולא היא לא שנא איניש דעלמא ולא שנא צורבא מרבנן דיעבד אין לכתחלה לא
+
+## EVAL-YEV-121-5b
+
+מה המסקנה בנוגע לאשת תלמיד חכם שטבע במים שאין להם סוף, ומה ההבדל בין לכתחילה לבדיעבד?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 5b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+אין הבדל מתלמיד חכם לאדם אחר: לא מתירים לכתחילה, אך נישואים קיימים אינם מתבטלים מטעם זה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.6b6dacefd41d3dc15b5c`
+
+**יבמות 121a:17**
+
+> אמר רב אשי הא דאמרו רבנן מים שאין להם סוף אשתו אסורה הני מילי באיניש דעלמא אבל צורבא מרבנן לא אי דסליק קלא אית ליה ולא היא לא שנא איניש דעלמא ולא שנא צורבא מרבנן דיעבד אין לכתחלה לא
+
+## EVAL-YEV-121-5c
+
+כיצד ניצל רבי עקיבא מן הספינה שנשברה, ומה למדו חכמים מהתנהגותו כלפי הגלים?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 5c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+דף הספינה והרכנת הראש לגלים הביאו ללימוד על התנהגות מול רשעים.
+
+Corpus support: **supported**.
 
 ### Evidence group 1
 
@@ -700,427 +1194,642 @@ Unit: `bavli.7f68465bf91a4b34fef1`
 
 > תניא אר"ג פעם אחת הייתי מהלך בספינה וראיתי ספינה אחת שנשברה והייתי מצטער על תלמיד חכם שבה ומנו רבי עקיבא וכשעליתי ביבשה בא וישב ודן לפני בהלכה אמרתי לו בני מי העלך אמר לי דף של ספינה נזדמן לי וכל גל וגל שבא עלי נענעתי לו ראשי
 
-## EVAL-029
+**יבמות 121a:19**
 
-לפי המשנה, באילו דרכים אישה קונה את עצמה?
+> מכאן אמרו חכמים אם יבואו רשעים על אדם ינענע לו ראשו אמרתי באותה שעה כמה גדולים דברי חכמים שאמרו מים שיש להם סוף מותרת מים שאין להם סוף אסורה
 
-Kiddushin · mishnah · factual · awaiting_user_review
+## EVAL-YEV-121-5d
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — Daf 2, question 1(b); adapted to Mishnah (translated_and_paraphrased; accessed 2026-11-30).
+מי היה החכם שניצל מן הספינה שעליה סיפר רבי עקיבא במעשה המקביל?
 
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Yevamot · bavli · source_review · awaiting_user_review
 
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 5d (independently_worded_hebrew; accessed 2026-11-30).
 
-המשנה מונה גט ומיתת הבעל כדרכים שבהן האישה קונה את עצמה.
-
-### Evidence group 1
-
-Unit: `mishnah.770fad5d171d6682d5d8`
-
-**משנה קידושין 1:1**
-
-> א
-> הָאִשָּׁה נִקְנֵית בִּשְׁלוֹשָׁה דְרָכִים,
-> וְקוֹנָה אֶת עַצְמָהּ בִּשְׁתֵּי דְרָכִים:
-> נִקְנֵית בַּכֶּסֶף, וּבִשְׁטָר, וּבַבִּיאָה.
-> בַּכֶּסֶף, בֵּית שַׁמַּי אוֹמְרִים:
-> בְּדִינָר, וּבְשׁוֹוֶה דִינָר.
-> וּבֵית הֶלֵּל אוֹמְרִים:
-> בִּפְרוּטָה, וּבְשׁוֹוֶה פְרוּטָה.
-> וְכַמָּה הִיא פְרוּטָה?
-> אֶחָד מִשְּׁמוֹנָה בְאִסָּר הָאִיטַלְקִי.
-> וְקוֹנָה אֶת עַצְמָהּ בְּגֵט וּבְמִיתַת הַבַּעַל.
-> הַיְבָמָה נִקְנֵית בַּבִּיאָה,
-> וְקוֹנָה אֶת עַצְמָהּ בַּחֲלִיצָה, וּבְמִיתַת הַיָּבָם.
-
-## EVAL-030
-
-מה קובעת המשנה על חיוב נשים במצוות עשה שהזמן גרמן ובמצוות לא תעשה?
-
-Kiddushin · mishnah · comparison · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm) — Daf 29, question 2(c,d); adapted to Mishnah (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm)
-
-המשנה מבחינה במצוות עשה לפי תלותן בזמן ומפרטת חריגים לחיוב במצוות לא תעשה.
-
-### Evidence group 1
-
-Unit: `mishnah.d2e6564667f389bd96bb`
-
-**משנה קידושין 1:7**
-
-> ז
-> כָּל מִצְוֹת הָאָב עַל הַבֵּן,
-> הָאֲנָשִׁים חַיָּבִים, וְהַנָּשִׁים פְּטוּרוֹת.
-> כָּל מִצְוֹת הַבֵּן עַל הָאָב,
-> אֶחָד אֲנָשִׁים וְאֶחָד נָשִׁים חַיָּבִין.
-> כָּל מִצְוַת עֲשֵׂה שֶׁהַזְּמַן גְּרָמָהּ,
-> הָאֲנָשִׁים חַיָּבִין, וְהַנָּשִׁים פְּטוּרוֹת.
-> וְכָל מִצְוַת עֲשֵׂה שֶׁלֹּא הַזְּמַן גְּרָמָהּ,
-> אֶחָד אֲנָשִׁים וְאֶחָד נָשִׁים חַיָּבִין.
-> וְכָל מִצְוָה בְּלֹא תַעֲשֶׂה,
-> בֵּין שֶׁהַזְּמַן גְּרָמָהּ וּבֵין שֶׁלֹּא הַזְּמַן גְּרָמָהּ,
-> אֶחָד אֲנָשִׁים וְאֶחָד נָשִׁים חַיָּבִין,
-> חוּץ מִ'בַּל תַּקִּיף',
-> וּמִ'בַּל תַּשְׁחִית',
-> וּמִ'בַּל תִּטַּמֵּא לַמֵּתִים'.
-
-## EVAL-031
-
-מדוע רבי נהוראי מעדיף ללמד את בנו תורה, לפי המשנה?
-
-Kiddushin · mishnah · conceptual · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm) — Daf 82, question 5(d), 6(a); adapted to Mishnah (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-082.htm)
-
-דברי רבי נהוראי במשנה משווים את קיום שכר התורה להגבלת האומנויות בזמן מחלה וזקנה.
-
-### Evidence group 1
-
-Unit: `mishnah.ca744c0920df2a46a968`
-
-**משנה קידושין 4:14**
-
-> יו
-> רְבִּי יְהוּדָה אוֹמֵר:
-> לֹא יִרְעֶה רְוָק בְּהֵמָה,
-> וְלֹא יִישְׁנוּ שְׁנֵי רְוָקִים בְּטַלֵּת אַחַת; <אחד>
-> וַחֲכָמִים מַתִּירִין.
-> כָּל שֶׁעִסְקוֹ עִם הַנָּשִׁים,
-> לֹא יִתְיַחֵד עִם הַנָּשִׁים.
-> וְלֹא יְלַמֵּד אָדָם אֶת בְּנוֹ אֻמָּנוּת בֵּין הַנָּשִׁים.
-> <ליתא בכ"י קאופמן. וראה להלן יט-כ>
-> (רְבִּי מֵאִיר אוֹמֵר:
-> לְעוֹלָם יְלַמֵּד אָדָם אֶת בְּנוֹ אֻמָּנוּת נְקִיָּה וְקַלָּה,
-> וְיִתְפַּלֵּל לְמִי שֶׁהָעֹשֶׂר וְהַנְּכָסִים שֶׁלּוֹ.
-> שֶׁאֵין אֻמָּנוּת שֶׁאֵין בָּהּ עֲנִיּוּת וַעֲשִׁירוּת,
-> שֶׁלֹּא עֲנִיּוּת מִן הָאֻמָּנוּת,
-> וְלֹא עֲשִׁירוּת מִן הָאֻמָּנוּת,
-> אֶלָּא הַכֹּל לְפִי זְכוּתוֹ.
-> רְבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר:
-> רָאִיתָ מִיָּמֶיךָ חַיָּה וָעוֹף שֶׁיֵּשׁ לָהֶם אֻמָּנוּת?
-> וְהֵן מִתְפַּרְנְסִין שֶׁלֹּא בְצַעַר;
-> וַהֲלֹא לֹא נִבְרְאוּ אֶלָּא לְשַׁמְּשֵׁנִי,
-> וַאֲנִי נִבְרֵאתִי לְשַׁמֵּשׁ אֶת קוֹנִי,
-> אֵינוּ דִין שֶׁאֶתְפַּרְנֵס שֶׁלֹּא בְצַעַר?
-> אֶלָּא שֶׁהֲרֵעוֹתִי מַעֲשַׂי וְקִפַּחְתִּי אֶת פַּרְנָסָתִי.
-> אַבָּא גֻרְיָן אִישׁ צַיְדָּן אוֹמֵר מִשֵּׁם אַבָּא גֻרְיָא:)
-> יז
-> רְבִּי מֵאִיר אוֹמֵר:
-> לֹא יְלַמֵּד אָדָם אֶת בְּנוֹ חַמָּר, גַּמָּל,
-> סַפָּר, סַפָּן, חַנְוָנִי וְרוֹעֶה,
-> מִפְּנֵי שֶׁאֻמָּנוּתָן אֻמָּנוּת לֶסְטִים.
-> יח
-> רְבִּי מֵאִיר אוֹמֵר:
-> לְעוֹלָם לֹא יְלַמֵּד אָדָם אֶת בְּנוֹ
-> אֶלָּא מִכָּל מָקוֹם שֶׁאָדָם מִתְפַּרְנֵס.
-> אַשְׁרֵי מִי שֶׁלָּמַד אֻמָּנוּת קְטַנָּה,
-> לִהְיוֹת מִתְפַּרְנֵס מִמֶּנָּה,
-> וְרוּחַ הַבְּרִיּוֹת נוֹחָה מִמֶּנָּה.
-> <ליתא בכ"י קאופמן>
-> (רְבִּי יְהוּדָה אוֹמֵר מִשְּׁמוֹ:
-> הַחַמָּרִין רֻבָּן רְשָׁעִים,
-> וְהַגַּמָּלִין רֻבָּן כְּשֵׁרִים,
-> הַסַּפָּנִין רֻבָּן חֲסִידִים;
-> טוֹב שֶׁבָּרוֹפְאִים, לְגֵיהִנָּם,
-> וְהַכָּשֵׁר שֶׁבַּטַּבָּחִים שֻׁתָּפוֹ שֶׁלַּעֲמָלֵק.)
-> יט
-> רְבִּי יְהוּדָה אוֹמֵר:
-> לְעוֹלָם לֹא יְלַמֵּד אָדָן אֶת בְּנוֹ
-> אֶלָּא אֻמָּנוּת נְקִיָּה וְקַלָּה,
-> שֶׁאֵין לָךְ אֻמָּנוּת שֶׁאֵין בָּהּ עֲנִיִּים וַעֲשִׁירִים,
-> אֶלָּא הַכֹּל לְפִי זְכוּתוֹ שֶׁלָּאָדָן.
-> כ
-> הוּא הָיָה אוֹמֵר:
-> הֲרָאִיתָ מִיָּמֶיךָ אֲרִי סַבָּל,
-> צְבִי קַיָּץ, שׁוּעָל חַנְוָנִי, זְאֵב גּוֹדֵר גְּדֵרוֹת?
-> וַהֲרֵי הַדְּבָרִים קַל וָחֹמֶר: <קול>
-> וּמָה אִם אֵלּוּ שֶׁנִּבְרְאוּ שֶׁלֹּא לְשַׁמֵּשׁ אֶת קוֹנָן,
-> הֲרֵי הֵן מִתְפַּרְנְסִים שֶׁלֹּא בְצַעַר,
-> אֲנִי, שֶׁנִּבְרֵאתִי לְשַׁמֵּשׁ אֶת קוֹנִי,
-> אֵינוּ דִין שֶׁתְּהֵא פַרְנָסָתִי שֶׁלֹּא בְצַעַר?
-> וּמִי גָרַם לִי לִהְיוֹת מִתְפַּרְנֵס בְּצַעַר?
-> הֱוֵי אוֹמֵר, חֲטָאַי,
-> לְפִי שֶׁהֵרַעְתִּי אֶת מַעֲשַׂי וְקִפַּחְתִּי אֶת פַּרְנָסָתִי.
-> [כא]
-> אָמַר לָהֶם רְבִּי נְהוֹרַי:
-> מַנִּיחַ אֲנִי כָל אֻמָּנוּת שֶׁבָּעוֹלָם, <את כל>
-> וְאֵינִי מְלַמֵּד אֶת בָּנַי אֶלָּא תוֹרָה,
-> כְּדֵי שֶׁיֹּאכְלוּ שְׂכַר עֲמָלָהּ בָּעוֹלָם הַזֶּה,
-> וְקֶרֶן קַיֶּמֶת לָהֶם לָעוֹלָם הַבָּא.
-> שֶׁאֵין לָךְ אֻמָּנוּת שֶׁעוֹמֶדֶת לָאָדָן
-> אֶלָּא בְנַעְרוּתוֹ בִלְבַד,
-> אֶלָּא אִם בָּא לִידֵי חֹלִי,
-> אוֹ לְמִדָּה שֶׁלְּיִסּוּרִין,
-> אוֹ יִכָּנֵס לִימֵי זִקְנָה,
-> וְאֵין יָכוֹל לַעֲמֹד בִּמְלַאכְתּוֹ,
-> נִמְצָא מֵת בְּרָעָב.
-> אֲבָל הַתּוֹרָה אֵינָה כֵן,
-> אֶלָּא מְשַׁמֶּרֶת אֶת הָאָדָם מִכָּל רַע בְּנַעְרוּתוֹ, <אדם>
-> וְנוֹתֶנֶת לוֹ אַחֲרִית וְתִקְוָה בְזִקְנוּתוֹ.
-> בְּנַעְרוּתוֹ מַה הוּא אוֹמֵר? (ישעיה מ,לא)
-> "וְקוֹיֵ יי יַחֲלִיפוּ כֹחַ, יַעֲלוּ אֵבֶר כַּנְּשָׁרִים,
-> יָרוּצוּ וְלֹא יִיגָעוּ, יֵלְכוּ וְלֹא יִיעָפוּ. "
-> בְּזִקְנוּתוֹ מַה הוּא אוֹמֵר? (תהלים צב,טו)
-> "עוֹד יְנוּבוּן בְּשֵׂיבָה, דְּשֵׁנִים וְרַעֲנַנִּים יִהְיוּ."
-> [כב]
-> וְכֵן אַתְּ מוֹצֵא בְאָבִינוּ אַבְרָהָם,
-> שֶׁשִּׁמֵּר אֶת הַתּוֹרָה עַד שֶׁלֹּא בָאת לָעוֹלָם,
-> שֶׁנֶּאֱמַר: (בראשית כו,ה)
-> "עֵקֶב אֲשֶׁר שָׁמַע אַבְרָהָם בְּקֹלִי,
-> וַיִּשְׁמֹר מִשְׁמַרְתִּי מִצְוֹתַי חֻקּוֹתַי וְתוֹרֹתָי".
-> [כג] <הושלם מכ"י פרמה>
-> וְכֵן אַתְּ מוֹצֵא [בְאָבִינוּ אַבְרָהָם],
-> שֶׁבֵּרְכוֹ הַמָּקוֹם בָּרוּךְ הוּא בְּנַעְרוּתוֹ וּבְזִקְנוּתוֹ.
-> בְּנַעְרוּתוֹ [מַה הוּא אוֹמֵר? (בראשית יב,ב)
-> "וְאֶעֶשְׂךָ לְגוֹי גָּדוֹל וַאֲבָרֶכְךָ,
-> וַאֲגַדְּלָה שְׁמֶךָ וֶהְיֵה בְּרָכָה."
-> בְּזִקְנוּתוֹ] מַה הוּא אוֹמֵר? (בראשית כד,א)
-> "וְאַבְרָהָם זָקֵן בָּא בַּיָּמִים,
-> וַיי בֵּרַךְ אֶת אַבְרָהָם בַּכֹּל. "
-> חסל מסכתא קידושין
-> חסל סדר נשים
-> סדר נזקים
-
-## EVAL-032
-
-איזה בן פוטר את אשת אביו מן הייבום, ואילו בנים מוציאה המשנה מן הכלל?
-
-Yevamot · mishnah · factual · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-022.htm) — Daf 22, question 6(a-c); adapted to Mishnah (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-022.htm)
-
-המשנה קובעת שבן מכל מקום פוטר מן הייבום, ומחריגה בן מן השפחה ומן הנכרית.
-
-### Evidence group 1
-
-Unit: `mishnah.7175f5cf6f62fc8485a2`
-
-**משנה יבמות 2:5**
-
-> ה
-> מִי שֶׁיֶּשׁ לוֹ אָח מִכָּל מָקוֹם,
-> זוֹקֵק אֶת אֵשֶׁת אָחִיו לַיִּבּוּם.
-> וְאָחִיו לְכָל דָּבָר,
-> חוּץ מִמַּה שֶּׁיֶּשׁ לוֹ מִן הַשִּׁפְחָה וּמִן הַנָּכְרִית.
-> ו
-> מִי שֶׁיֶּשׁ לוֹ בֵן מִכָּל מָקוֹם,
-> פּוֹטֵר אֶת אֵשֶׁת אָבִיו מִן הַיִּבּוּם,
-> וְחַיָּב עַל מַכָּתוֹ וְעַל קִלְלָתוֹ.
-> וּבְנוֹ הוּא לְכָל דָּבָר,
-> חוּץ מִמַּה שֶּׁיֶּשׁ לוֹ מִן הַשִּׁפְחָה וּמִן הַנָּכְרִית.
-
-## EVAL-033
-
-לפי המשנה, האם אישה שהתגרשה לאחר עשר שנים ללא ילדים רשאית להינשא לאחר, וכיצד הפלה משפיעה על המניין?
-
-Yevamot · mishnah · case · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-064.htm) — Daf 64, question 1(b,c); adapted to Mishnah (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
-
-[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-064.htm)
-
-המשנה מתירה נישואים לאחר ומתחילה את מניין השנים מחדש לאחר הפלה.
-
-### Evidence group 1
-
-Unit: `mishnah.7d3eda525ca02ddfc19d`
-
-**משנה יבמות 6:6**
-
-> ז
-> לֹא יִבָּטֵל אָדָם מִפִּרְיָה וְרִבְיָה,
-> אֶלָּא אִם כֵּן יֵשׁ לוֹ בָנִים.
-> בֵּית שַׁמַּי אוֹמְרִים: שְׁנֵי זְכָרִים.
-> וּבֵית הֶלֵּל אוֹמְרִים: זָכָר וּנְקֵבָה, שֶׁנֶּאֱמַר: (בראשית ה,ב)
-> "זָכָר וּנְקֵבָה בְרָאָם".
-> נָשָׂא אִשָּׁה, וְשָׁהָה עִמָּהּ עֶשֶׂר שָׁנִים וְלֹא יָלְדָה,
-> אֵינוּ רַשַּׁי לִבָּטֵל.
-> גֵּרְשָׁהּ, מֻתֶּרֶת לְהִנָּשֵׂא לְאַחֵר.
-> רַשַּׁי הַשֵּׁנִי לִשְׁהוֹת עִמָּהּ עֶשֶׂר שָׁנִים.
-> וְאִם הִפִּילָה, מוֹנֶה מִשָּׁעָה שֶׁהִפִּילָה.
-> הָאִישׁ מְצֻוֶּה עַל פִּרְיָה וְרִבְיָה,
-> אֲבָל לֹא הָאִשָּׁה.
-> רְבִּי יוֹחָנָן בֶּן בְּרוֹקָא אוֹמֵר:
-> עַל שְׁנֵיהֶם הוּא אוֹמֵר (בראשית א,כח)
-> "וַיְבָרֶךְ אֹתָם אֱלהִים וַיֹּאמֶר לָהֶם אֱלהִים:
-> פְּרוּ וּרְבוּ!"
-
-## EVAL-034
-
-מה מגבלת הזמן לעדות על זיהוי מת במשנה, ומה הסתייגותו של רבי יהודה בן בבא?
-
-Yevamot · mishnah · dispute · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — Daf 121, question 1(a); adapted to Mishnah (translated_and_paraphrased; accessed 2026-11-30).
-
-Narrowed to material supported by the imported primary text; commentary-only parts omitted.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
 [Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
 
-המשנה מגבילה את העדות לשלושה ימים ומביאה את הסתייגות רבי יהודה בן בבא לפי אדם, מקום ושעה.
+הגמרא מזהה את הניצול כרבי מאיר.
+
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `mishnah.b66d5b4f72234a8e45d0`
+Unit: `bavli.7f68465bf91a4b34fef1`
 
-**משנה יבמות 16:3**
+**יבמות 121a:20**
 
-> ג
-> אֵין מְעִידִין אֶלָּא עַל פַּרְסוּף הַפָּנִים עִם הַחֹטֶם,
-> אַף עַל פִּי שֶׁיֵּשׁ סִימָנִים בְּגוּפוֹ וּבְכֵלָיו.
-> אֵין מְעִידִין אֶלָּא עַד שְׁלֹשָׁה יָמִים.
-> אֲפִלּוּ רָאוּהוּ מְגֻיָּד, וְצָלוּב, עַל הַצָּלוּב,
-> וְהַחַיָּה אוֹכֶלֶת בּוֹ,
-> אֵין מְעִידִין עַד שֶׁתֵּצֵא נַפְשׁוֹ.
-> ד
-> רְבִּי יְהוּדָה בֶן בָּבָא אוֹמֵר:
-> לֹא כָל אָדָם, וְלֹא כָל הַמְּקוֹמוֹת,
-> וְלֹא כָל הַשָּׁעוֹת שָׁוִין.
+> תניא א"ר עקיבא פעם אחת הייתי מהלך בספינה וראיתי ספינה אחת שמטרפת בים והייתי מצטער על תלמיד חכם שבה ומנו רבי מאיר כשעליתי למדינת קפוטקיא בא וישב ודן לפני בהלכה אמרתי לו בני מי העלך אמר לי גל טרדני לחברו וחברו לחברו עד שהקיאני ליבשה אמרתי באותה שעה כמה גדולים דברי חכמים שאמרו מים שיש להם סוף אשתו מותרת מים שאין להם סוף אשתו אסורה
 
-## EVAL-035
+## EVAL-YEV-121-6b
 
-לפי התוספתא, האם שטר הקידושין עצמו צריך להיות שווה פרוטה, ועל מה אפשר לכתוב אותו?
+מדוע תנא קמא אינו חושש שהנופל לבור נחשים ניצל בזכות היותו חבר, בניגוד לרבי יהודה המוזכר בשאלה?
 
-Kiddushin · tosefta · case · awaiting_user_review
+Yevamot · bavli · source_review · awaiting_user_review
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) — Daf 2, question 1(a); derived question on the Tosefta parallel (derived_from_review_topic; accessed 2026-11-30).
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 6b (independently_worded_hebrew; accessed 2026-11-30).
 
-Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.
-
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm)
-
-התוספתא מאפשרת כתיבה על חרס או נייר ואינה דורשת ששווי השטר יהיה פרוטה.
-
-### Evidence group 1
-
-Unit: `tosefta.9915aa94adb1fbc027dd`
-
-**תוספתא קידושין 1:1**
-
-> האשה נקנית בשלש דרכים וקונה א"ע בשתי דרכים נקנית בכסף בשטר בביאה. בכסף כיצד נתן לה כסף או שוה כסף אמר לה הרי את מקודשת לי הרי את מאורסת לי הרי את לי לאינתו ה"ז מקודשת אבל נתנה היא לו כסף או שוה כסף ואמרה לו הריני מאורסת לך הריני מקודשת לך הריני לך לאינתו אינה מקודשת ובשטר כיצד צ"ל בשטר שיש בו ש"פ והלא היא מקודשת בדבר שיש בו ש"פ אלא אפילו כתב על חרס ונתן לה על נייר ונתן לה ה"ז מקודשת ובביאה כל ביאה שהיא לשם קדושין מקודשת שאינה לשם קדושין אינה מקודשת.
-
-## EVAL-036
-
-אילו דוגמאות מביאה התוספתא למצוות עשה שהזמן גרמן ולמצוות שאינן תלויות בזמן?
-
-Kiddushin · tosefta · comparison · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm) — Daf 29, question 2(c); derived question on the Tosefta parallel (derived_from_review_topic; accessed 2026-11-30).
-
-Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.
-
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm)
-
-התוספתא מונה דוגמאות לשני סוגי המצוות; אלה נבדקו בנוסח המהדורה המיובאת.
-
-### Evidence group 1
-
-Unit: `tosefta.394680b35a9b0c0928c8`
-
-**תוספתא קידושין 1:8**
-
-> איזו היא מצות עשה שהזמן גרמא כגון סוכה ולולב ותפלין איזו היא מ"ע שלא הזמן גרמא כגון אבידה ושילוח הקן [מעקה] וציצית ר"ש פוטר את הנשים מן הציצית מפני שהוא מצות עשה שהזמן גרמא איזו היא מצות הבן על האב מאכיל ומשקה מלביש ומכסה מוציא ומכניס ומרחיץ את פניו ידיו ורגליו אחד האיש ואחד האשה אלא שהאיש סיפק בידו לעשות ואשה אין סיפק בידה לעשות מפני שיש רשות אחרים עליה איזו היא מצות אב על הבן למולו ולפדותו וללמדו תורה וללמדו אומנות ולהשיאו אשה וי"א אף להשיטו בנהר ר' יהודה אומר כל שאין מלמד את בנו אומנות כאילו מלמדו לסטות.
-
-## EVAL-037
-
-כיצד מתארת התוספתא את ההבדל ביכולת של איש ואישה לקיים את חובות הטיפול בהוריהם?
-
-Kiddushin · tosefta · comparison · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm) — Daf 29, question 3(a); derived question on the Tosefta parallel (derived_from_review_topic; accessed 2026-11-30).
-
-Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.
-
-[Published answers](https://www.dafyomi.co.il/kidushin/review/kd-rg-029.htm)
-
-התוספתא מחייבת איש ואישה ומבחינה ביכולת המעשית כשיש רשות אחרים עליה.
-
-### Evidence group 1
-
-Unit: `tosefta.394680b35a9b0c0928c8`
-
-**תוספתא קידושין 1:8**
-
-> איזו היא מצות עשה שהזמן גרמא כגון סוכה ולולב ותפלין איזו היא מ"ע שלא הזמן גרמא כגון אבידה ושילוח הקן [מעקה] וציצית ר"ש פוטר את הנשים מן הציצית מפני שהוא מצות עשה שהזמן גרמא איזו היא מצות הבן על האב מאכיל ומשקה מלביש ומכסה מוציא ומכניס ומרחיץ את פניו ידיו ורגליו אחד האיש ואחד האשה אלא שהאיש סיפק בידו לעשות ואשה אין סיפק בידה לעשות מפני שיש רשות אחרים עליה איזו היא מצות אב על הבן למולו ולפדותו וללמדו תורה וללמדו אומנות ולהשיאו אשה וי"א אף להשיטו בנהר ר' יהודה אומר כל שאין מלמד את בנו אומנות כאילו מלמדו לסטות.
-
-## EVAL-038
-
-מה אומרת התוספתא על עדות מיתה כאשר אדם נפל לבור אריות?
-
-Yevamot · tosefta · case · awaiting_user_review
-
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — Daf 121, question 6(a); derived question on the Tosefta parallel (derived_from_review_topic; accessed 2026-11-30).
-
-Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
 [Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
 
-התוספתא קובעת שאין מעידים על מיתה מכוח נפילה לבור אריות.
+הצפיפות גורמת לנחשים להזיק גם לחבר. האתר מייחס את הדעה לבן בבא, אך הקורפוס לבן בתירא; השם המלא נשמר כהערת מקור ולא תוקן בטקסט הקורפוס.
+
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `tosefta.2c44f0759e5be922b8b1`
+Unit: `bavli.661bdacb49325968e9ab`
 
-**תוספתא יבמות 14:6**
+**יבמות 121a:21**
 
-> שתי נשים לזו עדים ובנים ולזו [אין] עדים ובנים שתיהן מותרות נפל לבור אריות אין מעידין עליו לתוך כבשן האש מעידין עליו [רשב"א אומר יכול הוא ליכוות ולחיות].
+> נפל לגוב אריות אין מעידין עליו לחפורה מלאה נחשים ועקרבים מעידין עליו רבי יהודה בן בתירא אומר אף לחפורה מלאה נחשים ועקרבים אין מעידין עליו חיישינן
 
-## EVAL-039
+**יבמות 121b:1**
 
-מהי מחלוקת רבי אחא וחכמים בתוספתא על מי שנפל ליורה של יין או שמן?
+> שמא חבר הוא ות"ק אגב איצצא מזקי ליה
 
-Yevamot · tosefta · dispute · awaiting_user_review
+## EVAL-YEV-121-7a1
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — Daf 121, question 7(a-c); derived question on the Tosefta parallel (derived_from_review_topic; accessed 2026-11-30).
+מה הדין בעדות על אדם שנפל לכבשן אש לעניין היתר אשתו?
 
-Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 7a1 (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
 [Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
 
-התוספתא מביאה את ההבחנה של רבי אחא בין יין לשמן לצד הדעה שמעידים בשניהם.
+תנא קמא מתיר להעיד עליו.
+
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `tosefta.821060f6305259f5ed7b`
+Unit: `bavli.661bdacb49325968e9ab`
 
-**תוספתא יבמות 14:7**
+**יבמות 121b:2**
 
-> נפל [לבור שמלא נחשים ועקרבים] מעידין עליו ר' יהודה בן בתירה אומר [חוששין שמא חבר הוא נפל ליורה של שמן ושל יין] מעידין עליו ר' אחא [אומר] של שמן מעידין עליו ושל יין אין מעידין עליו אליעזר בן מהבאי אומר מעידין על השומא מת פלוני אבד פלוני נהרג פלוני אין פלוני בעולם אין ממנו כלום [תנשא אשתו] אין מעידין עליו.
+> תנו רבנן נפל לתוך כבשן האש מעידין עליו ליורה מלאה יין ושמן מעידין עליו משום רבי אחא אמרו של שמן מעידין עליו מפני שהוא מבעיר של יין אין מעידין עליו מפני שהוא מכבה אמרו לו תחלתו מכבה וסופו מבעיר:
 
-## EVAL-040
+## EVAL-YEV-121-7a2
 
-כיצד נחלקו רבי מאיר וחכמים בתוספתא על אישה שבעלה נפל למים שיש להם סוף?
+מה הדין לפי תנא קמא כשאדם נפל ליורה של יין או שמן רותחים?
 
-Yevamot · tosefta · dispute · awaiting_user_review
+Yevamot · bavli · source_review · awaiting_user_review
 
-Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — Daf 121, question 2(a), 3(a); derived question on the Tosefta parallel (derived_from_review_topic; accessed 2026-11-30).
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 7a2 (independently_worded_hebrew; accessed 2026-11-30).
 
-Adapted to the Tosefta parallel; the publisher did not pose this as a Tosefta question.
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
 
 [Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
 
-התוספתא מביאה את איסור רבי מאיר בשני סוגי המים ואת ההיתר של חכמים במים שיש להם סוף.
+תנא קמא מתיר להעיד בשני המקרים.
+
+Corpus support: **supported**.
 
 ### Evidence group 1
 
-Unit: `tosefta.fdb0ce37fdbd01ccc746`
+Unit: `bavli.661bdacb49325968e9ab`
 
-**תוספתא יבמות 14:8**
+**יבמות 121b:2**
 
-> נפל למים בין שיש להם סוף בין שאין להם סוף אשתו אסורה [דברי ר' מאיר וחכ"א מים שיש להם סוף אשתו מותרת מים שאין להם סוף אשתו אסורה] שמא גל טורד אותו ומעלה אותו ליבשה א"ר עקיבה כשהייתי בא בים ראיתי ספינה שטבעה בים והייתי מצטער על תלמיד חכם שבתוכה וכשבאתי למדינות קפוטקיא [ראיתיו יושב ושואל] לפני בהלכה נמתי לו בני היאך עלית מן הים גם לי טרדני גל לחבירו וחבירו לחבירו עד שהגעתי ליבשה אמרתי כמה גדולים דברי חכמים [שהיו אומרים] מים שיש להם סוף אשתו מותרת מים שאין להם סוף אשתו אסורה.
+> תנו רבנן נפל לתוך כבשן האש מעידין עליו ליורה מלאה יין ושמן מעידין עליו משום רבי אחא אמרו של שמן מעידין עליו מפני שהוא מבעיר של יין אין מעידין עליו מפני שהוא מכבה אמרו לו תחלתו מכבה וסופו מבעיר:
+
+## EVAL-YEV-121-7b
+
+מדוע רבי אחא מבחין בין יורת שמן ליורת יין?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 7b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+השמן מבעיר ואילו היין מכבה בתחילה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.661bdacb49325968e9ab`
+
+**יבמות 121b:2**
+
+> תנו רבנן נפל לתוך כבשן האש מעידין עליו ליורה מלאה יין ושמן מעידין עליו משום רבי אחא אמרו של שמן מעידין עליו מפני שהוא מבעיר של יין אין מעידין עליו מפני שהוא מכבה אמרו לו תחלתו מכבה וסופו מבעיר:
+
+## EVAL-YEV-121-7c
+
+מה משיבים חכמים לטענת רבי אחא שהיין מכבה את האש?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 7c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+תחילתו מכבה וסופו מבעיר.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.661bdacb49325968e9ab`
+
+**יבמות 121b:2**
+
+> תנו רבנן נפל לתוך כבשן האש מעידין עליו ליורה מלאה יין ושמן מעידין עליו משום רבי אחא אמרו של שמן מעידין עליו מפני שהוא מבעיר של יין אין מעידין עליו מפני שהוא מכבה אמרו לו תחלתו מכבה וסופו מבעיר:
+
+## EVAL-YEV-121-8a
+
+איזה נס מזהים חכמים בהישרדות האיש בבור שלושה ימים?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 8a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הנס הוא היעדר שינה, לא היעדר אכילה ושתייה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.db1c2da84cd0f6ad32dd`
+
+**יבמות 121b:3**
+
+> ר מאיר מעשה באחד שנפל לבור הגדול וכו': תניא אמרו לו לרבי מאיר אין מזכירין מעשה נסים מאי מעשה נסים אילימא דלא אכיל ולא אישתי והכתיב (אסתר ד, טז) וצומו עלי ואל תאכלו ואל תשתו
+
+**יבמות 121b:4**
+
+> אלא דלא ניים דאמר רבי יוחנן שבועה שלא אישן שלשה ימים מלקין אותו ויישן לאלתר
+
+## EVAL-YEV-121-8b
+
+מה אמר רבי יוחנן על הנשבע שלא יישן במשך שלושה ימים?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 8b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+מלקים אותו והוא ישן מיד.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.db1c2da84cd0f6ad32dd`
+
+**יבמות 121b:4**
+
+> אלא דלא ניים דאמר רבי יוחנן שבועה שלא אישן שלשה ימים מלקין אותו ויישן לאלתר
+
+## EVAL-YEV-121-8c
+
+מה הראיה שאפשר להתקיים שלושה ימים בלי אכילה ושתייה?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 8c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הגמרא מצטטת את הצום שביקשה אסתר; אין צורך בקורפוס תנ״ך נפרד כדי לאתר את הראיה המצוטטת כאן.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.db1c2da84cd0f6ad32dd`
+
+**יבמות 121b:3**
+
+> ר מאיר מעשה באחד שנפל לבור הגדול וכו': תניא אמרו לו לרבי מאיר אין מזכירין מעשה נסים מאי מעשה נסים אילימא דלא אכיל ולא אישתי והכתיב (אסתר ד, טז) וצומו עלי ואל תאכלו ואל תשתו
+
+## EVAL-YEV-121-8d
+
+כיצד משיב רבי מאיר לטענה שקירות השיש בבור אינם מאפשרים להישען ולישון?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 8d (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+רבי מאיר סבור שאפשר להיאחז מעט ולישון מעט.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.db1c2da84cd0f6ad32dd`
+
+**יבמות 121b:5**
+
+> ורבי מאיר מאי טעמא אמר רב כהנא כיפין על גב כיפין הוו ורבנן דשישא הוו ור"מ א"א דלא מסריך וניים פורתא
+
+## EVAL-YEV-121-9a
+
+באיזו שעה הודיע רבי חנינא בן דוסא שבתו של נחוניא עלתה מן הבור?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 9a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+בשעה השלישית אמר עלתה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.db1c2da84cd0f6ad32dd`
+
+**יבמות 121b:6**
+
+> ת"ר מעשה בבתו של נחוניא חופר שיחין שנפלה לבור הגדול ובאו והודיעו לרבי חנינא בן דוסא שעה ראשונה אמר להם שלום שניה אמר להם שלום שלישית אמר להם עלתה
+
+## EVAL-YEV-121-9d
+
+איזה אסון נזכר בהמשך למעשה בת נחוניא, ומה למדו ממנו רבי אבא ורבי חנינא?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 9d (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+בנו מת בצמא, והדרשות מלמדות על דקדוק הדין עם הקרובים לקב״ה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.db1c2da84cd0f6ad32dd`
+
+**יבמות 121b:8**
+
+> אמר רבי אבא אע"פ כן מת בנו בצמא שנאמר (תהלים נ, ג) וסביביו נשערה מאד מלמד שהקדוש ברוך הוא מדקדק עם סביביו כחוט השערה ר' חנינא אמר מהכא (תהלים פט, ח) אל נערץ בסוד קדושים רבה ונורא על כל סביביו:
+
+## EVAL-YEV-121-10a
+
+האם אפשר להעיד על מות אדם על סמך שיחת נשים שלא נאמרה כעדות רשמית?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 10a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+המשנה מקבלת שמיעה מן הנשים גם בלי כוונת עדות.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.44453e7e0761cf01605d`
+
+**יבמות 121b:9**
+
+> מתני׳ אפילו שמע מן הנשים אומרות מת איש פלוני דיו ר' יהודה אומר אפי' שמע מן התינוקות אומרים הרי אנו הולכין לספוד ולקבור את איש פלוני בין שהוא מתכוין ובין שאינו מתכוין
+
+**יבמות 121b:10**
+
+> ר' יהודה בן בבא אומר בישראל אע"פ שהוא מתכוין ובעובד כוכבים אם היה מתכוין אין עדותו עדות:
+
+## EVAL-YEV-121-10b
+
+מה צריכים הילדים לומר כדי שנדע שהשתתפו בהספד ובקבורה ולא רק התכוונו ללכת?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 10b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הגמרא מעמידה את דבריהם בלשון חזרה מן ההספד והקבורה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.44453e7e0761cf01605d`
+
+**יבמות 121b:9**
+
+> מתני׳ אפילו שמע מן הנשים אומרות מת איש פלוני דיו ר' יהודה אומר אפי' שמע מן התינוקות אומרים הרי אנו הולכין לספוד ולקבור את איש פלוני בין שהוא מתכוין ובין שאינו מתכוין
+
+**יבמות 121b:11**
+
+> גמ׳ ודלמא לא אזלי אמר רב יהודה אמר שמואל דקאמרי הרינו באין מלספוד ומלקבור את איש פלוני
+
+## EVAL-YEV-121-10c
+
+כיצד מוודאים שהילדים דיברו על אדם שמת ולא על חגב שקראו בשמו?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 10c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הילדים מזכירים חכמים ומספידים שהיו שם.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.44453e7e0761cf01605d`
+
+**יבמות 121b:12**
+
+> ודלמא קמצא בעלמא שכיב ליה ואסיקו ליה על שמיה דקאמרי כן וכן רבנן הוו התם כן וכן ספדני הוו התם:
+
+## EVAL-YEV-121-11a
+
+מה ההבדל בקבלת עדות מיתה בין אישה או ילד לבין גוי מבחינת כוונתם להעיד?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 11a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+בישראל מתקבלת גם כוונה, ואילו בגוי מתקבלת מסירה לפי תומו.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.44453e7e0761cf01605d`
+
+**יבמות 121b:9**
+
+> מתני׳ אפילו שמע מן הנשים אומרות מת איש פלוני דיו ר' יהודה אומר אפי' שמע מן התינוקות אומרים הרי אנו הולכין לספוד ולקבור את איש פלוני בין שהוא מתכוין ובין שאינו מתכוין
+
+**יבמות 121b:10**
+
+> ר' יהודה בן בבא אומר בישראל אע"פ שהוא מתכוין ובעובד כוכבים אם היה מתכוין אין עדותו עדות:
+
+### Evidence group 2
+
+Unit: `bavli.639961f8d793af9d7788`
+
+**יבמות 121b:15**
+
+> אלא מתניתין דקתני ובעובד כוכבים אם היה מתכוין אין עדותו עדות היכי משכחת לה במסיח לפי תומו כי ההוא דהוה קאמר ואזיל מאן איכא בי חיואי מאן איכא בי חיואי שכיב חיואי ואנסבה רב יוסף לדביתהו ההוא דהוה קאמר ואזיל ווי ליה לפרשא זריזא דהוה בפומבדיתא דשכיב ואנסבה רב יוסף ואיתימא רבא לדביתהו
+
+## EVAL-YEV-121-11b
+
+כיצד מבחינים בדברי הגוי בין כוונה להעיד לבין כוונה להתיר את האישה לפי שמואל?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 11b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הוספת הבקשה להשיא את האישה מראה כוונת היתר.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.639961f8d793af9d7788`
+
+**יבמות 121b:13**
+
+> אם היה מתכוין וכו': אמר רב יהודה אמר שמואל לא שנו אלא שנתכוין להתיר אבל נתכוין להעיד עדותו עדות היכי ידעינן אמר רב יוסף בא לבית דין ואמר איש פלוני מת השיאו את אשתו זהו נתכוין להתיר מת סתם זהו נתכוין לעדות
+
+## EVAL-YEV-121-11c
+
+מה הייתה עמדת הזקנים ביחס לגוי המתכוון להעיד, וכיצד מעמידים בעקבותיה את המשנה?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 11c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+לא הסכימו לקבל כוונת עדות, והמשנה מתפרשת במסיח לפי תומו.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.639961f8d793af9d7788`
+
+**יבמות 121b:14**
+
+> איתמר נמי אמר ריש לקיש לא שנו אלא שנתכוין להתיר אבל נתכוין להעיד עדותו עדות אמר ליה ר' יוחנן לא כך היה מעשה באושעיא ברבי שהתירם עם שמנים וחמשה זקנים אמר להם לא שנו אלא שנתכוין להתיר אבל נתכוין להעיד עדותו עדות ולא הודו לו חכמים
+
+**יבמות 121b:15**
+
+> אלא מתניתין דקתני ובעובד כוכבים אם היה מתכוין אין עדותו עדות היכי משכחת לה במסיח לפי תומו כי ההוא דהוה קאמר ואזיל מאן איכא בי חיואי מאן איכא בי חיואי שכיב חיואי ואנסבה רב יוסף לדביתהו ההוא דהוה קאמר ואזיל ווי ליה לפרשא זריזא דהוה בפומבדיתא דשכיב ואנסבה רב יוסף ואיתימא רבא לדביתהו
+
+## EVAL-YEV-121-11d
+
+איזה מקרה בגמרא מדגים גוי המסיח לפי תומו על מותו של יהודי?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 11d (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הקריאה לאנשי בית חיואי והידיעה על מותו מדגימות מסיח לפי תומו.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.639961f8d793af9d7788`
+
+**יבמות 121b:15**
+
+> אלא מתניתין דקתני ובעובד כוכבים אם היה מתכוין אין עדותו עדות היכי משכחת לה במסיח לפי תומו כי ההוא דהוה קאמר ואזיל מאן איכא בי חיואי מאן איכא בי חיואי שכיב חיואי ואנסבה רב יוסף לדביתהו ההוא דהוה קאמר ואזיל ווי ליה לפרשא זריזא דהוה בפומבדיתא דשכיב ואנסבה רב יוסף ואיתימא רבא לדביתהו
+
+## EVAL-YEV-121-12a
+
+מה אמר רב נחמן על חסא הטובע, ואיך הבינה זאת אשת חסא?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 12a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+האמירה שהדגים אכלוהו הובילה אותה להינשא.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.639961f8d793af9d7788`
+
+**יבמות 121b:16**
+
+> ההוא דהוה קאמר ואזיל מאן איכא בי חסא טבע חסא אמר רב נחמן האלקים אכלו כוורי לחסא מדיבוריה דרב נחמן אזלא דביתהו דחסא ואינסבא ולא אמרו לה ולא מידי אמר רב אשי שמע מינה הא דאמור רבנן מים שאין להם סוף אשתו אסורה הני מילי לכתחלה אבל אי נסיב לא מפקינן לה מיניה
+
+## EVAL-YEV-121-12b
+
+מה נלמד מכך שלא מחו בנישואי אשת חסא?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 12b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+אם נישאה אחרי טביעה במים שאין להם סוף אין מוציאים אותה בדיעבד.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.639961f8d793af9d7788`
+
+**יבמות 121b:16**
+
+> ההוא דהוה קאמר ואזיל מאן איכא בי חסא טבע חסא אמר רב נחמן האלקים אכלו כוורי לחסא מדיבוריה דרב נחמן אזלא דביתהו דחסא ואינסבא ולא אמרו לה ולא מידי אמר רב אשי שמע מינה הא דאמור רבנן מים שאין להם סוף אשתו אסורה הני מילי לכתחלה אבל אי נסיב לא מפקינן לה מיניה
+
+## EVAL-YEV-121-12c
+
+על סמך מה התיר רב נחמן את אשת חסא לפי הלשון האחרת?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 12c (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הוא הסתמך על חשיבות חסא ועל כך שהיה יוצא קול אילו ניצל.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.639961f8d793af9d7788`
+
+**יבמות 121b:17**
+
+> איכא דאמרי אנסבה רב נחמן לדביתהו אמר חסא גברא רבה איתיה אם איתא דסליק קלא אית ליה למילתא ולא היא לא שנא גברא רבה לא שנא לאו גברא רבה דיעבד אין לכתחלה לא:
+
+## EVAL-YEV-121-12d
+
+האם הגמרא מקבלת להלכה את ההיתר המיוחד שנתן רב נחמן לאשת חסא?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 12d (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+המסקנה שוללת חילוק בין אדם חשוב לאחר ומבחינה בין לכתחילה לבדיעבד.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.639961f8d793af9d7788`
+
+**יבמות 121b:17**
+
+> איכא דאמרי אנסבה רב נחמן לדביתהו אמר חסא גברא רבה איתיה אם איתא דסליק קלא אית ליה למילתא ולא היא לא שנא גברא רבה לא שנא לאו גברא רבה דיעבד אין לכתחלה לא:
+
+## EVAL-YEV-121-13a
+
+כיצד איים הגוי על היהודי כדי שיכין מספוא לבהמתו בשבת?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 13a (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+הוא איים להורגו כפי שלטענתו הרג יהודי אחר שסירב לבשל בשבת.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.639961f8d793af9d7788`
+
+**יבמות 121b:18**
+
+> ההוא עובד כוכבים דהוה קאמר ליה לישראל קטול אספסתא ושדי לחיואי בשבתא ואי לא קטילנא לך כדקטילנא לפלוני בר ישראל דאמרי ליה בשיל לי קדירה בשבת ולא בשיל לי וקטילתיה שמעה דביתהו ואתאי לקמיה דאביי שהיתא
+
+## EVAL-YEV-121-13b
+
+מה למד רב יוסף מן הדין של מוכר גוי הטוען שפירותיו ערלה או נטע רבעי לעניין איום המיתה?
+
+Yevamot · bavli · source_review · awaiting_user_review
+
+Origin: [Kollel Iyun Hadaf — Rabbi Eliezer Chrysler](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) — 13b (independently_worded_hebrew; accessed 2026-11-30).
+
+Covers the full intent of this source subquestion; details requiring commentary are flagged rather than omitted.
+
+[Published answers](https://www.shemayisrael.com/dafyomi2/yevamos/reviewa/ye-ra-121.htm)
+
+אמירה שנועדה להשביח מקח אינה מתקבלת כפשוטה; כך גם טענה שנועדה לאיים אינה ראיית מיתה מהימנה.
+
+Corpus support: **supported**.
+
+### Evidence group 1
+
+Unit: `bavli.639961f8d793af9d7788`
+
+**יבמות 122a:2**
+
+> אזלה קמיה פשט מהא מתניתין עובד כוכבים שהיה מוכר פירות בשוק ואמר פירות הללו של ערלה הן של עזיקה הן של נטע רבעי הן לא אמר כלום לא נתכוון אלא להשביח מקחו
+
+**יבמות 121b:18**
+
+> ההוא עובד כוכבים דהוה קאמר ליה לישראל קטול אספסתא ושדי לחיואי בשבתא ואי לא קטילנא לך כדקטילנא לפלוני בר ישראל דאמרי ליה בשיל לי קדירה בשבת ולא בשיל לי וקטילתיה שמעה דביתהו ואתאי לקמיה דאביי שהיתא

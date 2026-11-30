@@ -3,9 +3,15 @@ import copy
 import json
 from pathlib import Path
 
-from mekorot_search.evaluation import score, validate, load_dataset, review_markdown, evaluate
+from mekorot_search.evaluation import score, validate, load_dataset, review_markdown, evaluate, question_metrics
 
 DATASET = Path(__file__).resolve().parents[1] / 'evaluation/questions.json'
+
+
+def test_external_questions_are_retained_but_not_scored():
+    assert question_metrics({'support_status': 'external', 'evidence_groups': []}, []) is None
+    assert question_metrics({'support_status': 'partial', 'evidence_groups': [[{'unit_id': 'a'}]]}, ['a']) is None
+    assert question_metrics({'support_status': 'supported', 'evidence_groups': [[{'unit_id': 'a'}]]}, ['a'])['hit@5'] == 1
 
 
 def test_metrics_with_alternatives_and_multiple_groups():
@@ -23,7 +29,10 @@ def test_validation_rejects_missing_source():
 
 def test_pinned_dataset_and_generated_review():
     dataset, units = load_dataset(DATASET)
-    assert len(dataset['questions']) == 40
+    assert len(dataset['questions']) == 72
+    assert {p['id']: len(p['expected_locators']) for p in dataset['source_pages']} == {'KID-002': 34, 'YEV-121': 48}
+    assert {p['id']: len(p['excluded_locators']) for p in dataset['source_pages']} == {'KID-002': 5, 'YEV-121': 5}
+    assert all(q['support_status'] == 'supported' for q in dataset['questions'])
     assert (DATASET.parent / 'review.md').read_text(encoding='utf-8') == review_markdown(dataset)
     for mutation in ('unit_id', 'ref', 'excerpt'):
         bad = copy.deepcopy(dataset)
@@ -34,6 +43,20 @@ def test_pinned_dataset_and_generated_review():
             evidence['segments'][0][mutation] = 'absent'
         with pytest.raises(ValueError):
             validate(bad, units)
+
+
+def test_complete_source_coverage_and_v1_compatibility():
+    dataset, units = load_dataset(DATASET)
+    incomplete = copy.deepcopy(dataset)
+    incomplete['questions'].pop()
+    with pytest.raises(ValueError, match='coverage'):
+        validate(incomplete, units)
+    duplicate = copy.deepcopy(dataset)
+    duplicate['questions'][1]['source_locator'] = duplicate['questions'][0]['source_locator']
+    with pytest.raises(ValueError, match='coverage'):
+        validate(duplicate, units)
+    old, _ = load_dataset(DATASET.with_name('questions-v1.json'))
+    assert len(old['questions']) == 40
 
 
 def test_cutoffs_and_duplicate_results():
@@ -68,9 +91,11 @@ def test_evaluation_report_and_snapshot_guard(tmp_path, monkeypatch):
     monkeypatch.setenv('MEKOROT_COMMIT', 'test-implementation')
     metrics = evaluate(DATASET, tmp_path / 'run')
     report = json.loads((tmp_path / 'run/results.json').read_text())
-    assert len(report['questions']) == 40
+    assert len(report['questions']) == 72
+    assert report['question_counts'] == {'total': 72, 'scored': 72, 'excluded': 0}
+    assert all(q['metrics'] is not None for q in report['questions'])
     assert report['metrics'] == metrics
-    assert set(report['breakdowns']['primary_corpus']) == {'bavli', 'mishnah', 'tosefta'}
+    assert set(report['breakdowns']['primary_corpus']) == {'bavli'}
     assert (tmp_path / 'run/report.md').is_file()
     monkeypatch.setattr(core, 'search', lambda *args, **kwargs: {'snapshot': 'other', 'results': []})
     with pytest.raises(ValueError, match='snapshot changed'):

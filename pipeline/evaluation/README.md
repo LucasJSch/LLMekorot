@@ -1,16 +1,26 @@
-# Hebrew retrieval development benchmark
+# Hebrew retrieval evaluation: selected review pages
 
-`questions.json` is the editable source of truth. `review.md` is generated for human review. These 40 questions are separate from corpus QA: 20 per tractate, each with 14 Bavli, 3 Mishnah, and 3 Tosefta questions. All labels await user review.
+`questions.json` is the editable source of truth; `review.md` is the generated review packet. This replaces the original 40-question selection with supported questions from the two pages selected by the user.
 
-The questions were adapted into Hebrew from Kollel Iyun Hadaf's public review questions by Rabbi Eliezer Chrysler. Each entry cites its page and question locator. Kiddushin's current pages include answers; the older Yevamot archive links separate answer pages. Tosefta entries are explicitly marked as questions derived from the published review topic and retargeted to a verified Tosefta parallel. They are not claimed to be original Tosefta questions from that publisher. Commentary-dependent parts were omitted. This first set uses one publisher and is a development benchmark, not a held-out test set or a representative survey of all study styles.
+| Source | Leaf subquestions on page | Removed | Retained |
+|---|---:|---:|---:|
+| [Kiddushin 2](https://www.dafyomi.co.il/kidushin/review/kd-rg-002.htm) | 34 | 5 | 29 |
+| [Yevamot 121](https://www.shemayisrael.com/dafyomi2/yevamos/reviewq/ye-rq-121.htm) | 48 | 5 | 43 |
+| Total | 82 | 10 | 72 |
 
-Source research also considered Yeshiva's tests and Har Etzion's lessons. The accessible, numbered review questions provided more reproducible locators for this version. Broken legacy Kiddushin `reviewq` links were replaced with the publisher's working `review/kd-rg-*` pages. No search snippets were used as final provenance.
+Every source subquestion was considered. At the user's request, questions with partial support or external-source dependencies were removed. They are not queried or scored. The source manifest retains only their locators and removal reasons for audit. Validation requires every remaining locator exactly once.
+
+Questions are independently worded in Hebrew with self-contained context. Numbered subdivisions such as 4(d)(1) and 4(d)(2) are separate entries; multiple sentences within a letter remain one question. IDs preserve source numbering, for example `EVAL-KID-002-4d1` and `EVAL-YEV-121-12d`. The previous three-corpus quotas and 40-question limit no longer apply. These are Bavli study questions; supporting passages can occur beyond the daf named in the source page.
+
+The source publisher is Kollel Iyun Hadaf and the author is Rabbi Eliezer Chrysler. Every entry cites its question page, locator, and published answers. No source question is represented solely on the basis of a search snippet.
 
 ## Review
 
-For each `EVAL-*` entry, check that the Hebrew question is clear, the source citation is appropriate, and the quoted passages support the whole question. Set `review_status` to `approved` or `needs_revision` in JSON. Prior approval of QA-001 through QA-005 does not approve any evaluation label. Expected sources are curated positive labels, not an exhaustive catalog of every relevant passage; plausible unlabelled hits should be reviewed before making performance claims.
+All 72 retained labels await user review, independently of corpus QA. Check wording, source locator, exact excerpts, and whether the evidence supports the whole question. Prior QA approval does not approve these evaluation labels.
 
-An evidence group contains alternative acceptable units. Different groups represent evidence required together. Supporting segments retain exact original text, including vocalization and editorial markers. References are checked against the pinned imported edition rather than inferred from printed Mishnah or Tosefta numbering. Unit IDs, segment references, and excerpts must all resolve.
+The source pages and imported edition differ in two places: Yevamot 1(b) describes Rava's case as three days while the imported text says five; 6(b) names Yehudah ben Bava while the imported text names Yehudah ben Beteira. Their questions avoid embedding the disputed detail and their notes identify both readings. Corpus text and boundaries have not been changed.
+
+Separate evidence groups represent sources required together; alternatives within a group are interchangeable. Segment references and excerpts are checked against the pinned snapshot `personal-reviewed-v2-2026-11-27`. Heading fragments from split references are not counted as required evidence. Positive labels are curated rather than exhaustive; inspect plausible unlabelled hits before declaring them irrelevant.
 
 Regenerate the review packet from `pipeline/`:
 
@@ -32,26 +42,24 @@ After importing the pinned corpus, run from `pipeline/`:
 mekorot evaluate --dataset evaluation/questions.json --output evaluation/runs/local
 ```
 
-For Docker (the image includes the evaluation dataset):
+For Docker:
 
 ```bash
 docker compose build api
+mkdir -p evaluation/runs
 docker compose run --rm -T --no-deps \
+  --user "$(id -u):$(id -g)" \
   -e MEKOROT_COMMIT="$(git rev-parse HEAD)" \
   -v "$PWD/evaluation/runs:/results" \
   api mekorot evaluate --dataset /app/evaluation/questions.json --output /results/local
 ```
 
-Build from a clean implementation commit so the reported hash identifies the code being measured. Regenerate/rebuild after editing labels. The evaluator validates the package checksum and active database snapshot before querying, and rejects a snapshot switch during the run. No network calls or model calls occur during evaluation.
+Build from a clean implementation commit so the hash identifies the measured code. Rebuild after changing the dataset. The runner validates package checksums and the active database snapshot and rejects a snapshot switch during a run. Evaluation makes no network or model calls.
 
-Every question is sent unchanged to `all_terms` search, with `limit=10` and no filters. The current search requires all query terms within one segment; natural questions are expected to expose this limitation. Do not strip question words or otherwise tune retrieval during this baseline measurement.
+All 72 questions are sent unchanged to `all_terms` search with `limit=10` and no filters. Hit@K measures any expected unit in the first K results. MRR@10 uses the first expected rank. Evidence-group Recall@8 measures the fraction of required groups covered in the first eight; complete evidence requires recall 1. Scores are macro-averaged overall and by source tractate and primary corpus. Low retrieval scores are findings, not CI failures.
 
-Metrics: Hit@K is 1 if any expected unit appears in the first K results; MRR@10 uses the rank of the first expected unit; evidence-group Recall@8 is the fraction of required groups covered in the first eight. A multi-group question has complete evidence only at recall 1. Metrics are macro-averaged overall and by tractate and primary corpus. Zero results score zero. A retrieval miss is recorded, not treated as a failed dataset validation or CI gate.
+The current search requires every query term within one segment. This benchmark deliberately retains full study questions rather than rewriting them into keywords. It is a development set drawn from two selected pages, not a representative or independent held-out test set. Freeze reviewed labels before release comparisons.
 
-Reports include expected source ranks, returned units, snapshot, package and dataset checksums, implementation commit, and search parameters. Freeze reviewed labels before release comparisons; do not relabel questions based on what the current search happens to retrieve.
+## History
 
-## First baseline: 2026-11-30
-
-The [baseline report](runs/baseline-2026-11-30/report.md) and [raw results](runs/baseline-2026-11-30/results.json) record implementation `8b469b7a9c73f1bddd6601ef96dc4125581f1b28`. All 40 full questions returned zero results, so Hit@5/8/10, MRR@10, and evidence-group Recall@8 are all zero. Labels remain provisional.
-
-A separate control confirmed that the active index contains 917 units and `אתרוג` returns five results. The failure is therefore consistent with the current all-terms, single-segment retrieval behavior, rather than an absent index. This benchmark deliberately retains natural questions and does not rewrite them into keyword queries. Improving question retrieval is a subsequent task; neither corpus boundaries nor search behavior was changed for this evaluation.
+The original selection is preserved in `questions-v1.json` and `review-v1.md`. Its [40-question baseline](runs/baseline-2026-11-30/report.md) recorded zero results for all questions under implementation `8b469b7a9c73f1bddd6601ef96dc4125581f1b28`. That report is not the score for the current 72-question set.
