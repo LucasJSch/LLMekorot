@@ -1,0 +1,159 @@
+"""Snapshot-pinned retrieval evaluation; labels never depend on search results."""
+import hashlib
+import json
+import os
+import subprocess
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+
+
+def checksum(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def score(groups, retrieved):
+    ranks = {identifier: i for i, identifier in reversed(list(enumerate(retrieved[:10], 1)))}
+    group_ranks = [min((ranks.get(x['unit_id'], 11) for x in group), default=11) for group in groups]
+    first = min(group_ranks, default=11)
+    return {**{f'hit@{k}': int(first <= k) for k in (5, 8, 10)},
+            'mrr@10': 1 / first if first <= 10 else 0,
+            'evidence_recall@8': sum(r <= 8 for r in group_ranks) / len(groups) if groups else 0}
+
+
+def validate(dataset, units):
+    try:
+        if dataset['schema_version'] != 1 or dataset['language'] != 'he':
+            raise ValueError('unsupported evaluation schema or language')
+        questions = dataset['questions']
+        ids, texts = set(), set()
+        counts = Counter()
+        for q in questions:
+            if q['id'] in ids or q['question'] in texts or not q['question'].strip():
+                raise ValueError('duplicate or empty question')
+            ids.add(q['id']); texts.add(q['question'])
+            counts[q['tractate'], q['primary_corpus']] += 1
+            if q['review_status'] not in {'awaiting_user_review', 'approved', 'needs_revision'} or not q['category']:
+                raise ValueError('invalid review status or category')
+            for field in ('url', 'publisher', 'locator', 'accessed', 'adaptation'):
+                if not q['provenance'][field]:
+                    raise ValueError(f'missing provenance {field}')
+            if not q['evidence_groups'] or not q['rationale']:
+                raise ValueError('missing evidence or rationale')
+            primary_present = False
+            for group in q['evidence_groups']:
+                if not group:
+                    raise ValueError('empty evidence group')
+                for evidence in group:
+                    unit = units[evidence['unit_id']]
+                    primary_present |= unit['corpus'] == q['primary_corpus'] and q['tractate'] in unit['source_ref']
+                    if not evidence['segments']:
+                        raise ValueError('empty supporting segments')
+                    for segment in evidence['segments']:
+                        if not segment['excerpt'] or not any(
+                            s['ref'] == segment['ref'] and segment['excerpt'] in s['text']
+                            for s in unit['segments']
+                        ):
+                            raise ValueError(f"invalid excerpt for {q['id']}")
+            if not primary_present:
+                raise ValueError(f"missing primary corpus evidence for {q['id']}")
+        expected = Counter({(t, c): n for t in ('Kiddushin', 'Yevamot')
+                            for c, n in [('bavli', 14), ('mishnah', 3), ('tosefta', 3)]})
+        if counts != expected or ids != {f'EVAL-{i:03}' for i in range(1, 41)}:
+            raise ValueError('expected 40 questions with the agreed distribution')
+    except (KeyError, TypeError) as exc:
+        raise ValueError(f'invalid evaluation data: {exc}') from exc
+
+
+def load_dataset(path):
+    path = Path(path).resolve()
+    dataset = json.loads(path.read_text(encoding='utf-8'))
+    package = (path.parent / dataset['package_path']).resolve()
+    if checksum(package) != dataset['package_sha256']:
+        raise ValueError('package checksum mismatch')
+    manifest = json.loads(package.read_text(encoding='utf-8'))
+    if manifest['snapshot'] != dataset['snapshot']:
+        raise ValueError('package snapshot mismatch')
+    units = {}
+    for work in manifest['works']:
+        file = package.parent / work['file']
+        if checksum(file) != work['sha256']:
+            raise ValueError(f'corpus checksum mismatch: {file}')
+        for line in file.read_text(encoding='utf-8').splitlines():
+            unit = json.loads(line)
+            units[unit['id']] = unit
+    validate(dataset, units)
+    return dataset, units
+
+
+def review_markdown(dataset):
+    counts = Counter(q['review_status'] for q in dataset['questions'])
+    lines = ['# Hebrew retrieval evaluation review', '',
+             'Development benchmark. Corpus QA approval does not approve these labels.', '',
+             'Label review status: ' + ', '.join(f'{k}: {v}' for k, v in sorted(counts.items())), '',
+             f"Snapshot: `{dataset['snapshot']}`", '',
+             'Review whether each question is clear and each evidence group supports it. Alternatives within a group are interchangeable; all groups are required for complete evidence.', '']
+    for q in dataset['questions']:
+        p = q['provenance']
+        lines += [f"## {q['id']}", '', q['question'], '',
+                  f"{q['tractate']} · {q['primary_corpus']} · {q['category']} · {q['review_status']}", '',
+                  f"Origin: [{p['publisher']}]({p['url']}) — {p['locator']} ({p['adaptation']}; accessed {p['accessed']}).", '',
+                  p.get('note', ''), '',
+                  f"[Published answers]({p['answer_url']})" if p.get('answer_url') else '', '',
+                  q['rationale'], '']
+        for i, group in enumerate(q['evidence_groups'], 1):
+            lines += [f'### Evidence group {i}', '']
+            for e in group:
+                lines += [f"Unit: `{e['unit_id']}`", '']
+                for s in e['segments']:
+                    lines += [f"**{s['ref']}**", '', '> ' + s['excerpt'].replace('\n', '\n> '), '']
+    return '\n'.join(lines)
+
+
+def evaluate(path, output):
+    from . import core
+    dataset, _ = load_dataset(path)
+    with core.connect() as db:
+        active = db.execute('SELECT name,manifest_sha256 FROM snapshots WHERE active').fetchone()
+    if not active or active['name'] != dataset['snapshot'] or active['manifest_sha256'] != dataset['package_sha256']:
+        raise ValueError('active snapshot does not match evaluation package')
+    commit = os.getenv('MEKOROT_COMMIT')
+    if not commit:
+        commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
+    rows = []
+    for q in dataset['questions']:
+        response = core.search(q['question'], limit=10)
+        if response['snapshot'] != dataset['snapshot']:
+            raise ValueError('snapshot changed during evaluation')
+        retrieved = response['results']
+        rows.append({**q, 'retrieved': [{'id': r['id'], 'ref': r['ref']} for r in retrieved],
+                     'metrics': score(q['evidence_groups'], [r['id'] for r in retrieved])})
+    def average(items):
+        return {k: sum(r['metrics'][k] for r in items) / len(items) for k in rows[0]['metrics']}
+    report = {'snapshot': dataset['snapshot'], 'package_sha256': dataset['package_sha256'],
+              'dataset_sha256': checksum(path), 'implementation_commit': commit,
+              'created_at': datetime.now(timezone.utc).isoformat(),
+              'search_options': {'mode': 'all_terms', 'limit': 10, 'filters': None},
+              'label_review_counts': dict(Counter(r['review_status'] for r in rows)), 'metrics': average(rows),
+              'breakdowns': {field: {v: average([r for r in rows if r[field] == v])
+                                    for v in sorted({r[field] for r in rows})}
+                             for field in ('tractate', 'primary_corpus')}, 'questions': rows}
+    output = Path(output); output.mkdir(parents=True, exist_ok=True)
+    (output / 'results.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    lines = ['# Retrieval baseline', '', f"Snapshot: `{report['snapshot']}`", '',
+             f"Implementation: `{commit}`", '', f"Dataset SHA-256: `{report['dataset_sha256']}`", '',
+             'Label review status: ' + json.dumps(report['label_review_counts']), '',
+             'Questions are submitted unchanged, without filters.', '',
+             '| Group | Hit@5 | Hit@8 | Hit@10 | MRR@10 | Evidence recall@8 |',
+             '|---|---:|---:|---:|---:|---:|']
+    for label, metrics in [('All', report['metrics'])] + [(k, v) for group in report['breakdowns'].values() for k, v in group.items()]:
+        lines.append('| ' + label + ' | ' + ' | '.join(f'{v:.3f}' for v in metrics.values()) + ' |')
+    for row in rows:
+        ids = [r['id'] for r in row['retrieved']]
+        lines += ['', f"## {row['id']}", '', row['question'], '']
+        for i, group in enumerate(row['evidence_groups'], 1):
+            lines += [f"Expected group {i}: " + '; '.join(
+                f"`{e['unit_id']}` ({', '.join(s['ref'] for s in e['segments'])}), rank {ids.index(e['unit_id']) + 1 if e['unit_id'] in ids else 'MISS'}" for e in group), '']
+        lines += ['Retrieved: ' + ('; '.join(f"{i}. {r['ref']} (`{r['id']}`)" for i, r in enumerate(row['retrieved'], 1)) or 'none'), '']
+    (output / 'report.md').write_text('\n'.join(lines), encoding='utf-8')
+    return report['metrics']

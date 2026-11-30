@@ -3,6 +3,7 @@ WORKDIR /app
 COPY pyproject.toml ./
 COPY src ./src
 COPY tests ./tests
+COPY evaluation ./evaluation
 COPY alembic.ini ./
 COPY migrations ./migrations
 RUN pip install --no-cache-dir . pytest httpx

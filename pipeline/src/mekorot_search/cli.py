@@ -7,6 +7,9 @@ from . import core
 def main():
     parser = argparse.ArgumentParser(prog='mekorot')
     commands = parser.add_subparsers(dest='command', required=True)
+    evaluation = commands.add_parser('evaluate')
+    evaluation.add_argument('--dataset', required=True)
+    evaluation.add_argument('--output', required=True)
     imp = commands.add_parser('import')
     imp.add_argument('--package', required=True)
     find = commands.add_parser('search')
@@ -25,6 +28,10 @@ def main():
     serve.add_argument('--host', default='127.0.0.1')
     serve.add_argument('--port', type=int, default=8000)
     args = parser.parse_args()
+    if args.command == 'evaluate':
+        from .evaluation import evaluate
+        print(json.dumps(evaluate(args.dataset, args.output), indent=2))
+        return
     if args.command == 'serve':
         import uvicorn
         uvicorn.run('mekorot_search.api:app', host=args.host, port=args.port)
