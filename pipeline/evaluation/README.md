@@ -62,4 +62,6 @@ The current search requires every query term within one segment. This benchmark 
 
 ## History
 
+The [current 72-question baseline](runs/baseline-v2-2026-11-30/report.md), with [raw results](runs/baseline-v2-2026-11-30/results.json), records implementation `d649997`. All 72 retained full questions returned zero results. The removed 10 questions were not submitted. Retrieval behavior was unchanged.
+
 The original selection is preserved in `questions-v1.json` and `review-v1.md`. Its [40-question baseline](runs/baseline-2026-11-30/report.md) recorded zero results for all questions under implementation `8b469b7a9c73f1bddd6601ef96dc4125581f1b28`. That report is not the score for the current 72-question set.
