@@ -11,7 +11,7 @@ Answers describe the retrieved sources, preserve disagreements, and abstain when
 ## Architecture and User Experience
 
 - **Application:** Python FastAPI backend serving a lightweight HTML/CSS/JavaScript interface. Use Hebrew labels, right-to-left layout, and accessible keyboard navigation.
-- **Storage:** SQLite for original texts, metadata, and lexical indexing using [FTS5](https://www.sqlite.org/fts5.html). Store normalized embeddings in a local, memory-mapped NumPy matrix.
+- **Storage:** PostgreSQL for original texts, metadata, and lexical indexing. The first application milestone exposes search through FastAPI and a CLI; embeddings and answer generation follow after retrieval evaluation.
 - **Inference:** Ollama on localhost, with configurable generation and embedding models through its [chat](https://docs.ollama.com/api/chat) and [embedding](https://docs.ollama.com/api/embed) APIs. No cloud fallback.
 - **Interface:** question field, submit button, loading/error states, concise answer, and source cards. Clicking a citation opens the original unit and highlights the supporting passage.
 - **Operations:** CLI commands for corpus validation, indexing, model readiness checks, and starting the app. Process one answer request at a time to bound GPU memory usage.

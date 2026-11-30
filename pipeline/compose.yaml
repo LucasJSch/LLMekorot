@@ -1,0 +1,27 @@
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: mekorot
+      POSTGRES_PASSWORD: mekorot
+      POSTGRES_DB: mekorot
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mekorot"]
+      interval: 2s
+      retries: 15
+    ports: ["127.0.0.1:5432:5432"]
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://mekorot:mekorot@db:5432/mekorot
+    ports: ["127.0.0.1:8000:8000"]
+    volumes:
+      - ../source-to-ingestion/data/corpus/ingestion:/corpus:ro
+      - ../source-to-ingestion/data/corpus/ingestion:/source-to-ingestion/data/corpus/ingestion:ro
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  pgdata:

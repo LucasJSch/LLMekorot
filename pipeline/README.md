@@ -1,0 +1,18 @@
+# Mekorot lexical search
+
+This API and CLI search the reviewed corpus in PostgreSQL. The index stores exact source text and a separate normalized search form. Search results link back to a full sugya, mishnah, or Tosefta unit. There is no answer generation in this release.
+
+From `pipeline/`:
+
+```bash
+docker compose up -d --build
+python3 -m venv .venv
+.venv/bin/pip install -e .
+DATABASE_URL=postgresql://mekorot:mekorot@localhost:5432/mekorot .venv/bin/alembic upgrade head
+DATABASE_URL=postgresql://mekorot:mekorot@localhost:5432/mekorot .venv/bin/mekorot import --package ../source-to-ingestion/data/corpus/ingestion/personal-reviewed-v2-2026-11-27/package.json
+DATABASE_URL=postgresql://mekorot:mekorot@localhost:5432/mekorot .venv/bin/mekorot search 'האשה נקנית'
+```
+
+The API is at http://localhost:8000/docs. Alternatively, run the CLI inside the container with `docker compose exec api mekorot import --package /corpus/personal-reviewed-v2-2026-11-27/package.json` after applying migrations there with `docker compose exec api alembic upgrade head` (the image includes the migration files).
+
+Search modes are `all_terms` (default) and `phrase`. Filters include `corpus`, `work` (the Hebrew name in the record), and `unit_type`. PostgreSQL's simple text search does not stem Hebrew or understand synonyms; this lexical baseline provides exact-term retrieval. A later RAG stage can add embeddings and answer generation.

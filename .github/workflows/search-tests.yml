@@ -1,0 +1,30 @@
+name: search-tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: mekorot
+          POSTGRES_PASSWORD: mekorot
+          POSTGRES_DB: mekorot
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U mekorot" --health-interval 2s --health-timeout 5s --health-retries 15
+    defaults:
+      run:
+        working-directory: pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -e . pytest httpx
+      - run: alembic upgrade head
+        env:
+          DATABASE_URL: postgresql://mekorot:mekorot@localhost:5432/mekorot
+      - run: pytest -q
+        env:
+          DATABASE_URL: postgresql://mekorot:mekorot@localhost:5432/mekorot

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mekorot-search"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "psycopg[binary,pool]>=3.2,<4", "alembic>=1.14,<2", "sqlalchemy>=2,<3"]
+
+[project.scripts]
+mekorot = "mekorot_search.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
