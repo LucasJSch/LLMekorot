@@ -112,25 +112,31 @@ def search(query, mode='all_terms', limit=10, offset=0, corpus=None, work=None, 
     if mode not in {'all_terms', 'phrase'} or not 1 <= limit <= 50 or offset < 0:
         raise ValueError('invalid search options')
     query_function = 'phraseto_tsquery' if mode == 'phrase' else 'plainto_tsquery'
+    hebrew_fragment = mode == 'all_terms' and all('\u05d0' <= char <= '\u05ea' for char in normalized)
     with connect() as db:
         snapshot = active(db)
         rows = db.execute(f'''
             WITH query AS (SELECT {query_function}('simple', %s) AS q),
-            ranked AS (
+            matched AS (
                 SELECT u.id, u.payload, s.ordinal,
-                       ts_rank_cd(s.search_vector, query.q) AS score,
-                       row_number() OVER (PARTITION BY u.id ORDER BY ts_rank_cd(s.search_vector, query.q) DESC, s.ordinal) AS within_unit
+                       CASE WHEN s.search_vector @@ query.q THEN ts_rank_cd(s.search_vector, query.q)
+                            ELSE 0.01 END AS score
                 FROM segments s JOIN units u ON u.snapshot=s.snapshot AND u.id=s.unit_id
                 CROSS JOIN query
-                WHERE u.snapshot=%s AND s.search_vector @@ query.q
+                WHERE u.snapshot=%s AND (s.search_vector @@ query.q OR (%s AND s.text_search LIKE %s))
                   AND (%s::text IS NULL OR u.corpus=%s)
                   AND (%s::text IS NULL OR u.work=%s)
                   AND (%s::text IS NULL OR u.unit_type=%s)
+            ), ranked AS (
+                SELECT id, payload, ordinal, score,
+                       row_number() OVER (PARTITION BY id ORDER BY score DESC, ordinal) AS within_unit
+                FROM matched
             )
             SELECT id, payload, max(score) AS score,
                    array_agg(ordinal ORDER BY score DESC, ordinal) FILTER (WHERE within_unit<=3) AS matched_ordinals
             FROM ranked GROUP BY id,payload ORDER BY score DESC,id LIMIT %s OFFSET %s
-        ''', (normalized, snapshot, corpus, corpus, work, work, unit_type, unit_type, limit, offset)).fetchall()
+        ''', (normalized, snapshot, hebrew_fragment, f'%{normalized}%', corpus, corpus,
+              work, work, unit_type, unit_type, limit, offset)).fetchall()
         results = []
         for row in rows:
             unit = row['payload']

@@ -44,3 +44,12 @@ def test_rejects_modified_package_without_changing_active_snapshot(tmp_path):
         core.import_package(modified)
     assert core.status()['snapshot'] == manifest['snapshot']
     assert core.status()['units'] == 917
+
+
+def test_single_hebrew_word_finds_inflected_form_in_kiddushin():
+    core.import_package(PACKAGE)
+    results = core.search('אתרוג', limit=50)['results']
+    target = next((r for r in results if r['source_ref'] == 'Kiddushin sugya-0165'), None)
+    assert target is not None
+    assert any('באתרוגייהו' in match['text'] for match in target['matches'])
+    assert results[0]['score'] > target['score']
