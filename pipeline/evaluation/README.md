@@ -49,3 +49,9 @@ Every question is sent unchanged to `all_terms` search, with `limit=10` and no f
 Metrics: Hit@K is 1 if any expected unit appears in the first K results; MRR@10 uses the rank of the first expected unit; evidence-group Recall@8 is the fraction of required groups covered in the first eight. A multi-group question has complete evidence only at recall 1. Metrics are macro-averaged overall and by tractate and primary corpus. Zero results score zero. A retrieval miss is recorded, not treated as a failed dataset validation or CI gate.
 
 Reports include expected source ranks, returned units, snapshot, package and dataset checksums, implementation commit, and search parameters. Freeze reviewed labels before release comparisons; do not relabel questions based on what the current search happens to retrieve.
+
+## First baseline: 2026-11-30
+
+The [baseline report](runs/baseline-2026-11-30/report.md) and [raw results](runs/baseline-2026-11-30/results.json) record implementation `8b469b7a9c73f1bddd6601ef96dc4125581f1b28`. All 40 full questions returned zero results, so Hit@5/8/10, MRR@10, and evidence-group Recall@8 are all zero. Labels remain provisional.
+
+A separate control confirmed that the active index contains 917 units and `אתרוג` returns five results. The failure is therefore consistent with the current all-terms, single-segment retrieval behavior, rather than an absent index. This benchmark deliberately retains natural questions and does not rewrite them into keyword queries. Improving question retrieval is a subsequent task; neither corpus boundaries nor search behavior was changed for this evaluation.
