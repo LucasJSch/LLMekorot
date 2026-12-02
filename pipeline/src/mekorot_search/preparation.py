@@ -129,13 +129,17 @@ def description_cards(unit_id, annotation, fits):
     return cards
 
 
-def review_markdown(annotations):
+def review_markdown(annotations, units=None):
     lines = ['# Provisional sugya descriptions', '', 'Generated annotations, not authoritative source text.', '']
     for identifier, annotation in sorted(annotations.items()):
-        lines += [f'## {identifier}', '', f"Review status: {annotation.get('review_status', 'unreviewed')}", '', annotation['summary'], '']
+        unit = (units or {}).get(identifier, {})
+        label = unit.get('source_ref', identifier)
+        lines += [f'## {label}', '', f"{unit.get('ref', '')} — `{identifier}`", '',
+                  f"Review status: {annotation.get('review_status', 'unreviewed')}", '', annotation['summary'], '']
         for topic in annotation['topics']:
             lines += [f"- {topic['label']}: {', '.join(topic['keywords'])}"]
             for e in topic['evidence']:
-                lines += [f"  - Segment {e['ordinal']}, characters [{e['start']}, {e['end']}): {e['quote']}"]
+                reference = unit['segments'][e['ordinal']]['ref'] if unit else f"Segment {e['ordinal']}"
+                lines += [f"  - {reference}, characters [{e['start']}, {e['end']}): {e['quote']}"]
         lines.append('')
     return '\n'.join(lines)

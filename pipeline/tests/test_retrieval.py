@@ -267,3 +267,14 @@ def test_evaluation_keeps_evidence_without_duplicating_annotations():
     assert 'text' not in saved['results'][0]['matches'][0]
     assert saved['results'][0]['matches'][0]['spans'][0]['text'] == 'אבג'
     assert 'description' in source['results'][0]
+
+
+def test_description_review_shows_human_source_references():
+    from mekorot_search.preparation import review_markdown
+    annotations = {'opaque-id': {'summary': 'קניין', 'topics': [{'label': 'קידושין', 'keywords': [],
+                   'evidence': [{'ordinal': 0, 'start': 0, 'end': 4, 'quote': 'האשה'}]}]}}
+    units = {'opaque-id': {'source_ref': 'Kiddushin sugya-0001', 'ref': 'קידושין ב', 'segments': [{'ref': 'Kiddushin 2a:1'}]}}
+    rendered = review_markdown(annotations, units)
+    assert 'Kiddushin sugya-0001' in rendered
+    assert 'Kiddushin 2a:1' in rendered
+    assert 'opaque-id' in rendered

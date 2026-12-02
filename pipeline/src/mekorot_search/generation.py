@@ -231,5 +231,5 @@ def generate_package(prepared, output, cache, generator, pilot=False, workers=1)
             executor.shutdown(wait=True, cancel_futures=True)
             generator.unload()
     checkpoint(complete=not pilot and not failures)
-    Path(output).with_suffix('.md').write_text(review_markdown(annotations))
+    Path(output).with_suffix('.md').write_text(review_markdown(annotations, {u['id']: u for u in units}))
     return {'completed': len(annotations), 'failures': failures, 'pilot': pilot}
