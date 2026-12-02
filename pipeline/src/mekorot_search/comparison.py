@@ -1,5 +1,6 @@
 """Controlled nine-run development benchmark; no generated questions or gold labels."""
 import math
+import html
 import os
 import statistics
 import subprocess
@@ -12,6 +13,14 @@ from .evaluation import load_dataset, score, checksum, evaluate
 from .models import MODELS
 from .preparation import write_json
 from .retrieval import retrieve
+
+
+def render_hit(hit):
+    """Render the highest-ranked exact child passage for a parent hit."""
+    passage = hit['matches'][0]
+    quotation = '\n'.join(span['text'] for span in passage['spans'])
+    references = ', '.join(dict.fromkeys(span['ref'] for span in passage['spans']))
+    return f"**{html.escape(hit['ref'])}** ({html.escape(references)})\n\n<div dir=\"rtl\">{html.escape(quotation).replace(chr(10), '<br>')}</div>"
 
 
 def compact_response(response):
@@ -107,6 +116,12 @@ def compare(dataset_path, output):
                  'question_count': len(item['questions']),
                  'results_file': f"{item['model']}/{item['strategy']}/results.json"}
                 for item in report['runs']]})
+    render_report(report, dataset, output)
+    return {'runs': [{'model': r['model'], 'strategy': r['strategy'], 'status': r['status'], 'metrics': r['metrics']} for r in report['runs']]}
+
+
+def render_report(report, dataset, output):
+    """Render stored run data without repeating a benchmark."""
     lines = ['# Three-model parent–child retrieval comparison', '',
              'Development set; unreviewed labels from two source pages. Operational failures are not zero retrieval scores.', '',
              '| Model | Strategy | Status | Hit@8 | MRR@10 | Matched excerpt recall@8 |',
@@ -125,7 +140,10 @@ def compare(dataset_path, output):
                 choices.append((run['model'], [r['id'] for r in row['retrieval']['results'][:8]]))
         if len({tuple(ids) for _, ids in choices}) > 1:
             lines += [f"### {question['id']}", '', question['question'], '']
-            lines.extend(f'- {model}: ' + ', '.join(ids) for model, ids in choices)
-            lines.append('')
-    (output / 'report.md').write_text('\n'.join(lines) + '\n')
-    return {'runs': [{'model': r['model'], 'strategy': r['strategy'], 'status': r['status'], 'metrics': r['metrics']} for r in report['runs']]}
+            for model, _ in choices:
+                run = next(r for r in report['runs'] if r['model'] == model and r['strategy'] == 'combined')
+                row = next(r for r in run['questions'] if r['id'] == question['id'])
+                lines += [f'#### {model}', '']
+                for rank, hit in enumerate(row['retrieval']['results'][:8], 1):
+                    lines += [f'{rank}. {render_hit(hit)}', '']
+    (Path(output) / 'report.md').write_text('\n'.join(lines) + '\n')
