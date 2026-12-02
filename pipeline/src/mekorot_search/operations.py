@@ -40,8 +40,10 @@ def doctor():
         with core.connect() as db:
             extension = db.execute("SELECT extversion FROM pg_extension WHERE extname='vector'").fetchone()
             migration = db.execute('SELECT version_num FROM alembic_version').fetchone()
-            checks['database'] = {'ready': bool(extension and migration and migration['version_num'] == '0002'),
-                                  'pgvector': extension, 'migration': migration}
+            collation = db.execute('SELECT datcollversion AS stored,pg_database_collation_actual_version(oid) AS actual FROM pg_database WHERE datname=current_database()').fetchone()
+            checks['database'] = {'ready': bool(extension and migration and migration['version_num'] == '0002'
+                                               and collation and collation['stored'] == collation['actual']),
+                                  'pgvector': extension, 'migration': migration, 'collation': collation}
     except Exception as exc:
         checks['database'] = {'ready': False, 'details': str(exc)}
     return {'ready': all(c['ready'] for c in checks.values()), 'checks': checks}

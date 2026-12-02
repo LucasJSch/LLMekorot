@@ -72,3 +72,9 @@ Ruling: Offer at most two concurrent description requests while holding the GPU
 generation lock; the default remains one. Two slots are used for the full local
 run to reduce processing time; peak generation memory must be observed.
 Latest suite: 38 passed after bounded-submission/checkpoint regression fixes.
+
+Deployment correction: PostgreSQL's original volume used glibc collation 2.41.
+The initial Bookworm pgvector image provided 2.36. Switched to the official pinned
+`0.8.7-pg18-trixie` image, updated the extension, verified 2.41 == 2.41, and reindexed
+the database before any real embedding builds. Doctor now rejects a collation
+mismatch. Latest full suite: 41 passed. Persistent `pipeline/.venv` is installed.

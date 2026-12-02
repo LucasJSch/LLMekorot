@@ -278,3 +278,26 @@ def test_description_review_shows_human_source_references():
     assert 'Kiddushin sugya-0001' in rendered
     assert 'Kiddushin 2a:1' in rendered
     assert 'opaque-id' in rendered
+
+
+def test_doctor_rejects_database_collation_mismatch(monkeypatch):
+    from contextlib import contextmanager
+    from types import SimpleNamespace
+    from mekorot_search import operations, core
+    import httpx
+    class Database:
+        def execute(self, sql):
+            value = ({'extversion': '0.8.7'} if 'pg_extension' in sql else
+                     {'version_num': '0002'} if 'alembic' in sql else
+                     {'stored': '2.41', 'actual': '2.36'})
+            return SimpleNamespace(fetchone=lambda: value)
+    @contextmanager
+    def connect():
+        yield Database()
+    monkeypatch.setattr(core, 'connect', connect)
+    monkeypatch.setattr(operations.subprocess, 'run', lambda *a, **k: SimpleNamespace(returncode=0, stdout='test GPU', stderr=''))
+    monkeypatch.setattr(operations, 'manifest', lambda: {})
+    def offline(*args, **kwargs):
+        raise httpx.ConnectError('test offline')
+    monkeypatch.setattr(operations.httpx, 'get', offline)
+    assert operations.doctor()['checks']['database']['ready'] is False

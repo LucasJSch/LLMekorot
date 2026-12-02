@@ -1,6 +1,6 @@
 services:
   db:
-    image: pgvector/pgvector:0.8.2-pg18-bookworm
+    image: pgvector/pgvector:0.8.7-pg18-trixie
     environment:
       POSTGRES_USER: mekorot
       POSTGRES_PASSWORD: mekorot
