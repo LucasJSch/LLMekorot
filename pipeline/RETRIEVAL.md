@@ -76,11 +76,19 @@ All source characters remain covered. Description cards obey the same token limi
 
 The generator extracts source-linked topics per passage and recursively merges
 summaries in bounded groups of four. All extracted topics are retained. Python
-locates generated quotes exactly to derive source offsets. Invalid outputs receive
+resolves selected source-span IDs into original text and offsets; the model does
+not write authoritative quotations. Invalid outputs receive
 two repair attempts. Cache keys include source, prompt/schema version and digest.
 Completed passage annotations are cached as well as complete sugyot. Units that
 contain only opening markers receive neutral `source_heading` annotations without
 invented subject matter.
+
+Progress is checkpointed after every completed unit. For bounded parallel
+generation, start Ollama with `OLLAMA_NUM_PARALLEL=2` and pass `--workers 2` to
+`describe`; default is one. Embedding work remains excluded throughout generation.
+The ten-sugya pilot passed source-reference validation after this change, but
+spot checks found unreliable Hebrew interpretations. Treat descriptions as
+experimental retrieval annotations, not study explanations or reviewed evidence.
 
 ```bash
 for model in bge-m3 qwen3-embedding-0.6B e5-large; do

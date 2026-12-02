@@ -76,6 +76,7 @@ def register(commands):
     describe.add_argument('--cache', default='.local/annotations')
     describe.add_argument('--generator', default=DEFAULT_GENERATOR)
     describe.add_argument('--pilot', action='store_true')
+    describe.add_argument('--workers', type=int, choices=[1, 2], default=1)
     embed = actions.add_parser('embed')
     embed.add_argument('--prepared', required=True)
     embed.add_argument('--annotations', required=True)
@@ -120,7 +121,7 @@ def run(args):
         if pinned['model'] != args.generator:
             raise ValueError('generator differs from provisioned model')
         return generate_package(json.loads(Path(args.prepared).read_text()), args.output, args.cache,
-                                Generator(args.generator, pinned['digest']), args.pilot)
+                                Generator(args.generator, pinned['digest']), args.pilot, args.workers)
     if action == 'embed':
         from .indexing import build, activate
         prepared = json.loads(Path(args.prepared).read_text())

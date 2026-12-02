@@ -1,0 +1,219 @@
+{
+  "snapshot": "personal-reviewed-v2-2026-11-27",
+  "prepared_hash": "a6456c8416db3bae887eeabd0f0ff938048f1a07499f56a53793aadc4dafe675",
+  "generator_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "annotations": {
+    "bavli.ef69c56798cf14099224": {
+      "summary": "כותרת פתיחה בלבד; אין בקטע תוכן מספיק לזיהוי נושא.",
+      "topics": [
+        {
+          "label": "פתיחת ברייתא",
+          "keywords": [],
+          "evidence": [
+            {
+              "ordinal": 0,
+              "start": 0,
+              "end": 3,
+              "quote": "ת\"ר"
+            }
+          ]
+        }
+      ],
+      "method": "source_heading",
+      "review_status": "unreviewed",
+      "generator_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "prompt_version": 3,
+      "cache_key": "cb76fc347a9bd550c9190d160177646d409696e1139d19259751d72d9f1191c9"
+    },
+    "bavli.91667d64748c3234cac1": {
+      "summary": "כותרת פתיחה בלבד; אין בקטע תוכן מספיק לזיהוי נושא.",
+      "topics": [
+        {
+          "label": "פתיחת גמרא",
+          "keywords": [],
+          "evidence": [
+            {
+              "ordinal": 0,
+              "start": 0,
+              "end": 3,
+              "quote": "גמ׳"
+            }
+          ]
+        }
+      ],
+      "method": "source_heading",
+      "review_status": "unreviewed",
+      "generator_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "prompt_version": 3,
+      "cache_key": "bc0e87d0f12bcc3b41bc6b2bfff31bd33f2b666c4d678cbf8951bca58c8ba7e5"
+    },
+    "bavli.8609fba5bbb2b1efe90e": {
+      "summary": "כותרת פתיחה בלבד; אין בקטע תוכן מספיק לזיהוי נושא.",
+      "topics": [
+        {
+          "label": "פתיחת משנה",
+          "keywords": [],
+          "evidence": [
+            {
+              "ordinal": 0,
+              "start": 0,
+              "end": 5,
+              "quote": "מתני׳"
+            }
+          ]
+        }
+      ],
+      "method": "source_heading",
+      "review_status": "unreviewed",
+      "generator_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "prompt_version": 3,
+      "cache_key": "4734ffef47d622797f9343198b203d7ec8eb2f4bf784c5fdf5a2fb3edba60ef6"
+    },
+    "bavli.141e1add11b3bebbbbf2": {
+      "summary": "רבי נחמן בר יצחק אומר: ארבע נשים יש להן הפסק. רבי חסדא אומר: לא אסרו כלה מפני כלה. רבי אמי אומר: כלת בתו לא אסרו. אביי אומר: כלתה של בר ציתאי, רב פפא, מרי בר איסק.",
+      "topics": [
+        {
+          "evidence": [
+            {
+              "ordinal": 0,
+              "quote": "אמר רב ארבע נשים יש להן הפסק",
+              "start": 0,
+              "end": 28
+            }
+          ],
+          "keywords": [
+            "ארבע נשים",
+            "הפסק"
+          ],
+          "label": "ארבע נשים יש להן הפסק"
+        },
+        {
+          "evidence": [
+            {
+              "ordinal": 1,
+              "quote": "ורב מאי טעמא לא חשיב ליה מיחלפא ליה באשת אבי אביו",
+              "start": 0,
+              "end": 49
+            }
+          ],
+          "keywords": [
+            "אשת אבי אביו",
+            "לא חשיב"
+          ],
+          "label": "אשת אבי אביו לא חשיב"
+        },
+        {
+          "evidence": [
+            {
+              "ordinal": 2,
+              "quote": "וזעירי להתם שכיח ואזיל להכא לא שכיח ואזיל",
+              "start": 0,
+              "end": 41
+            }
+          ],
+          "keywords": [
+            "זעירי",
+            "שכיח"
+          ],
+          "label": "זעירי שכיח או לא שכיח"
+        },
+        {
+          "evidence": [
+            {
+              "ordinal": 4,
+              "quote": "אימא כלת בנו וכלת בנו יש לה הפסק",
+              "start": 52,
+              "end": 84
+            }
+          ],
+          "keywords": [
+            "כלת בנו",
+            "הפסק"
+          ],
+          "label": "כלת בנו יש לה הפסק"
+        }
+      ],
+      "review_status": "unreviewed",
+      "generator_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "prompt_version": 3,
+      "cache_key": "ac51e786a1b09a69564145bd2b0119c83b44b9c27b66716e49d437ce543196b4"
+    },
+    "bavli.0b2d170bef1b10bb86c7": {
+      "summary": "הנביאים מדברים על יבום וחליצה: חייא בר אבא ויווחנן מציינים שבית אחד הוא בונה או חולץ. זוטרא בר טוביה מוסיף שחליצה היא גם בית אחד. רבי יוסף מציין שיחד אחד מחייב יבום, והרבה מחייבים חליצה. יש דיבורים על חליצה ויבום כמקרה של חובה.",
+      "topics": [
+        {
+          "evidence": [
+            {
+              "ordinal": 0,
+              "quote": "בית אחד הוא בונה ואין בונה שני בתים",
+              "start": 88,
+              "end": 123
+            }
+          ],
+          "keywords": [
+            "יבום",
+            "בית אחד"
+          ],
+          "label": "יבום של בית אחד"
+        },
+        {
+          "evidence": [
+            {
+              "ordinal": 1,
+              "quote": "בית חלוץ הנעל בית אחד הוא חולץ",
+              "start": 60,
+              "end": 90
+            }
+          ],
+          "keywords": [
+            "חליצה",
+            "בית אחד"
+          ],
+          "label": "חליצה של בית אחד"
+        },
+        {
+          "evidence": [
+            {
+              "ordinal": 2,
+              "quote": "אם לא יחפוץ הא חפץ ייבם",
+              "start": 46,
+              "end": 69
+            }
+          ],
+          "keywords": [
+            "החליצה",
+            "היבום"
+          ],
+          "label": "היבום והחליצה מחייבים עליון"
+        },
+        {
+          "evidence": [
+            {
+              "ordinal": 4,
+              "quote": "איכא חדא תתקיים מצות יבום",
+              "start": 9,
+              "end": 34
+            }
+          ],
+          "keywords": [
+            "מצות יבום",
+            "החד"
+          ],
+          "label": "החד מחייב מצות יבום"
+        }
+      ],
+      "review_status": "unreviewed",
+      "generator_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "prompt_version": 3,
+      "cache_key": "b5b4ca6148984ab995f35e65672dbcffab1680b73d264afa8df7a73da33b7ed5"
+    }
+  },
+  "failures": {
+    "bavli.e7c34947e6d6c0a80bb8": "description failed for bavli.e7c34947e6d6c0a80bb8: \nPrevious output invalid: evidence quote is not an exact substring of supplied source. Correct the output.",
+    "bavli.00b9216371553333e27e": "description failed for bavli.00b9216371553333e27e: \nPrevious output invalid: evidence quote is not an exact substring of supplied source. Correct the output.",
+    "bavli.63f2734df12e5007ffb1": "description failed for bavli.63f2734df12e5007ffb1: \nPrevious output invalid: evidence quote is not an exact substring of supplied source. Correct the output.",
+    "bavli.a873c10a86bd3d59d8b1": "description failed for bavli.a873c10a86bd3d59d8b1: \nPrevious output invalid: evidence quote is not an exact substring of supplied source. Correct the output.",
+    "bavli.782652b161fbf1db223a": "description failed for bavli.782652b161fbf1db223a: \nPrevious output invalid: evidence quote is not an exact substring of supplied source. Correct the output."
+  },
+  "complete": false
+}

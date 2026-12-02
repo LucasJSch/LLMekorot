@@ -197,3 +197,60 @@ def test_heading_only_source_does_not_invent_a_topic(tmp_path):
     result = describe_unit(unit, 'digest', tmp_path, should_not_generate)
     assert result['method'] == 'source_heading'
     assert result['topics'][0]['label'] == 'פתיחת משנה'
+
+
+def test_generator_selects_source_ids_and_server_resolves_quotes(tmp_path):
+    from mekorot_search.generation import describe_unit
+    unit = {'id': 'u', 'segments': [{'ref': 'a', 'text': 'האשה נקנית'}]}
+    calls = []
+    def generate(*args):
+        calls.append(1)
+        return {'summary': 'קניין', 'topics': [{'label': 'קידושין', 'keywords': [],
+                'evidence': [{'span_id': 'invented' if len(calls) == 1 else 's0'}]}]}
+    result = describe_unit(unit, 'digest', tmp_path, generate)
+    assert len(calls) == 2
+    assert result['topics'][0]['evidence'] == [{'ordinal': 0, 'start': 0, 'end': 10, 'quote': 'האשה נקנית'}]
+
+
+def test_generation_checkpoints_progress_before_next_unit(tmp_path, monkeypatch):
+    import json
+    from mekorot_search.generation import generate_package
+    from mekorot_search import worker
+    monkeypatch.setattr(worker, 'unload_worker', lambda: None)
+    monkeypatch.setenv('MEKOROT_GPU_LOCK', str(tmp_path / 'gpu.lock'))
+    output = tmp_path / 'descriptions.json'
+    units = [{'id': str(i), 'unit_type': 'sugya', 'segments': [{'ref': 'a', 'text': 'האשה נקנית'}]} for i in range(2)]
+    class Generator:
+        digest = 'test'
+        calls = 0
+        def __call__(self, prompt, schema):
+            if self.calls:
+                progress = json.loads(output.read_text())
+                assert len(progress['annotations']) == 1
+                assert progress['complete'] is False
+            self.calls += 1
+            return {'summary': 'קניין', 'topics': [{'label': 'קידושין', 'keywords': [], 'evidence': [{'span_id': 's0'}]}]}
+        def unload(self):
+            pass
+    generate_package({'snapshot': 's', 'units': units}, output, tmp_path / 'cache', Generator())
+    assert json.loads(output.read_text())['complete'] is True
+
+
+def test_generation_can_batch_two_independent_units(tmp_path, monkeypatch):
+    import threading
+    from mekorot_search.generation import generate_package
+    from mekorot_search import worker
+    monkeypatch.setattr(worker, 'unload_worker', lambda: None)
+    monkeypatch.setenv('MEKOROT_GPU_LOCK', str(tmp_path / 'gpu.lock'))
+    barrier = threading.Barrier(2)
+    class Generator:
+        digest = 'test'
+        def __call__(self, prompt, schema):
+            barrier.wait(timeout=5)
+            return {'summary': 'קניין', 'topics': [{'label': 'קידושין', 'keywords': [], 'evidence': [{'span_id': 's0'}]}]}
+        def unload(self):
+            pass
+    units = [{'id': str(i), 'unit_type': 'sugya', 'segments': [{'ref': 'a', 'text': 'האשה נקנית'}]} for i in range(2)]
+    result = generate_package({'snapshot': 's', 'units': units}, tmp_path / 'out.json', tmp_path / 'cache', Generator(), workers=2)
+    assert result['completed'] == 2
+    assert not result['failures']

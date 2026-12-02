@@ -59,3 +59,16 @@ is insufficient source content for a meaningful generated topic.
 Latest suite: 35 passed, including the heading-only regression. An unprivileged
 sandbox run hung in the ASGI concurrency test and was interrupted; the full
 outside-sandbox suite passed.
+
+Pilot: the free-quotation version passed only 5/10 units; failures were altered
+quotes. The source-ID version passed 10/10 source-reference checks. Spot checks
+still found unreliable Hebrew paraphrases; descriptions remain provisional and
+must not be presented as study answers. Failure/pilot artifacts are retained.
+
+Ruling: The generator selects supplied source-span IDs; Python resolves exact
+quotations and offsets. This removes quote-reproduction failures but does not
+validate the model's interpretation of the selected evidence.
+Ruling: Offer at most two concurrent description requests while holding the GPU
+generation lock; the default remains one. Two slots are used for the full local
+run to reduce processing time; peak generation memory must be observed.
+Latest suite: 38 passed after bounded-submission/checkpoint regression fixes.
