@@ -44,3 +44,18 @@ inference dependencies, including the reviewer regression cases. One dependency
 deprecation warning is emitted by Starlette's httpx TestClient integration.
 Compose host-network override validates. Real-model provisioning/pilot and full
 comparison are the remaining runtime verification, not simulated by unit tests.
+
+Runtime verification: all three embedding models loaded offline on CUDA, returned
+normalized 1024-dimensional vectors, and passed batch/single consistency checks.
+Prepared 1462 shared passages covering every character of all 917 source units.
+Native worker HTTP smoke passed. Docker suite: 32 passed, 2 optional inference
+tests skipped. API lexical control still returns five results for אתרוג.
+
+Ruling: Use the explicit Qwen3 4B instruction tag rather than `qwen3:4b`, which now
+aliases the thinking variant; this matches the approved non-thinking generation
+setting but requires a different pinned model download.
+Ruling: Opening-marker-only units get neutral deterministic annotations; there
+is insufficient source content for a meaningful generated topic.
+Latest suite: 35 passed, including the heading-only regression. An unprivileged
+sandbox run hung in the ASGI concurrency test and was interrupted; the full
+outside-sandbox suite passed.

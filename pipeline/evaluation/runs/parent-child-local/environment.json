@@ -1,0 +1,14 @@
+{
+  "python": "3.10.12",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "4.57.6",
+    "huggingface-hub": "0.36.2",
+    "fastapi": "0.162.5",
+    "psycopg": "3.3.9"
+  },
+  "implementation_commit": "3f9c499e6a1272dabc631daf6ad63735cc1f6d27",
+  "gpu": "name, memory.total [MiB], driver_version\nNVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 580.178.04",
+  "ollama": "0.40.19",
+  "status": "model provisioning; evaluation not yet run"
+}

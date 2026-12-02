@@ -1,0 +1,32 @@
+[
+  {
+    "model": "bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "device": "cuda",
+    "load_seconds": 1.448886472004233,
+    "seconds": 1.7074430400025449,
+    "peak_memory_bytes": 1144613376,
+    "batch_single_cosine": 0.9999985525365718,
+    "query_dimension": 1024
+  },
+  {
+    "model": "qwen3-embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "device": "cuda",
+    "load_seconds": 1.195976723000058,
+    "seconds": 2.301896201999625,
+    "peak_memory_bytes": 1202920960,
+    "batch_single_cosine": 0.999992596440883,
+    "query_dimension": 1024
+  },
+  {
+    "model": "e5-large",
+    "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+    "device": "cuda",
+    "load_seconds": 1.8362332199976663,
+    "seconds": 1.850058814001386,
+    "peak_memory_bytes": 1129597952,
+    "batch_single_cosine": 0.999999638785596,
+    "query_dimension": 1024
+  }
+]

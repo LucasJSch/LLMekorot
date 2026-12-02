@@ -9,6 +9,7 @@ import httpx
 
 from .models import MODELS, TokenBudget, manifest, model_root, provision
 from .preparation import CHUNKER_VERSION, chunk_unit, fingerprint, load_package, write_json
+from .generation import DEFAULT_GENERATOR
 
 
 def doctor():
@@ -62,7 +63,7 @@ def register(commands):
     actions = parser.add_subparsers(dest='retrieval_action', required=True)
     actions.add_parser('doctor')
     download = actions.add_parser('provision')
-    download.add_argument('--generator', default='qwen3:4b')
+    download.add_argument('--generator', default=DEFAULT_GENERATOR)
     worker = actions.add_parser('worker')
     worker.add_argument('--device', choices=['cuda', 'cpu'], default='cuda')
     worker.add_argument('--port', type=int, default=8001)
@@ -73,7 +74,7 @@ def register(commands):
     describe.add_argument('--prepared', required=True)
     describe.add_argument('--output', required=True)
     describe.add_argument('--cache', default='.local/annotations')
-    describe.add_argument('--generator', default='qwen3:4b')
+    describe.add_argument('--generator', default=DEFAULT_GENERATOR)
     describe.add_argument('--pilot', action='store_true')
     embed = actions.add_parser('embed')
     embed.add_argument('--prepared', required=True)

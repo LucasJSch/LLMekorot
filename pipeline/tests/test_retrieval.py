@@ -187,3 +187,13 @@ def test_busy_worker_rejects_embed_but_can_unload(tmp_path, monkeypatch):
             futures = [pool.submit(client.post, '/embed', json={'model': 'bge-m3', 'texts': ['x']}) for _ in range(45)]
             assert client.post('/unload').status_code == 200
             assert all(f.result(timeout=5).status_code == 503 for f in futures)
+
+
+def test_heading_only_source_does_not_invent_a_topic(tmp_path):
+    from mekorot_search.generation import describe_unit
+    unit = {'id': 'u', 'segments': [{'ref': 'a', 'text': 'מתני׳'}]}
+    def should_not_generate(*args):
+        raise AssertionError('A heading has no subject matter to summarize')
+    result = describe_unit(unit, 'digest', tmp_path, should_not_generate)
+    assert result['method'] == 'source_heading'
+    assert result['topics'][0]['label'] == 'פתיחת משנה'

@@ -41,6 +41,8 @@ def main():
             parser.exit(1)
         if args.retrieval_action == 'benchmark' and any(r['status'] != 'complete' for r in result['runs']):
             parser.exit(1)
+        if args.retrieval_action == 'describe' and result.get('failures'):
+            parser.exit(1)
         return
     if args.command == 'evaluate':
         from .evaluation import evaluate

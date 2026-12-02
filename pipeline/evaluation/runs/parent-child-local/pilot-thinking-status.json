@@ -1,0 +1,6 @@
+{
+  "status": "stopped",
+  "model": "qwen3:4b",
+  "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "reason": "Generic tag resolves to a thinking variant. Replaced with explicit instruction variant to match non-thinking design. No complete pilot or quality score claimed."
+}

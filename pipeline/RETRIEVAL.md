@@ -31,7 +31,9 @@ mekorot retrieval provision
 mekorot retrieval doctor
 ```
 
-Provisioning downloads the generator and three embedding checkpoints, recording
+The default generator is explicitly `qwen3:4b-instruct-2507-q4_K_M`; the generic
+`qwen3:4b` tag currently resolves to a thinking variant. Provisioning downloads
+the generator and three embedding checkpoints, recording
 Ollama's digest and Hugging Face revisions. Checkpoints live in immutable revision
 directories. Runtime inference is local/offline with no implicit model download.
 
@@ -76,6 +78,9 @@ The generator extracts source-linked topics per passage and recursively merges
 summaries in bounded groups of four. All extracted topics are retained. Python
 locates generated quotes exactly to derive source offsets. Invalid outputs receive
 two repair attempts. Cache keys include source, prompt/schema version and digest.
+Completed passage annotations are cached as well as complete sugyot. Units that
+contain only opening markers receive neutral `source_heading` annotations without
+invented subject matter.
 
 ```bash
 for model in bge-m3 qwen3-embedding-0.6B e5-large; do
