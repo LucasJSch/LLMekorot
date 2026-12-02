@@ -1,0 +1,46 @@
+# Parent–child retrieval implementation record
+
+Approved design: parent–child retrieval with three local embedding models.
+
+Use the pinned 917-unit corpus, shared passages constrained by all three tokenizers,
+581 provisional source-linked sugya descriptions via local Ollama, and separate
+Transformers adapters for BGE-M3, Qwen3-Embedding-0.6B, multilingual-e5-large.
+Store exact source spans and versioned embeddings in PostgreSQL/pgvector. Keep the
+old lexical interface. Add direct, hierarchy, and combined retrieval and a nine-run
+evaluation matrix with provenance and operational measurements.
+
+Implementation stages:
+1. Deterministic passages and validated annotations.
+2. Local model provisioning, adapters, worker, and generation.
+3. Versioned database builds, retrieval, API and CLI.
+4. Comparison reports, deployment, tests, and review.
+
+Hardware preflight: nvidia-smi cannot communicate with the driver. Ollama is not
+on PATH. Real GPU builds and comparisons remain conditional on these prerequisites.
+Do not substitute mock scores for real measurements.
+
+Work on main as explicitly requested; preserve untracked corpus QA work.
+
+Progress:
+- Source span/Unicode/annotation tests added before implementation.
+- Additive migration applied after backup to `/tmp/mekorot-before-pgvector.dump`.
+- Fixed existing Alembic driver selection to use the installed psycopg3 driver.
+- Database activation/expansion/resume and lexical regression tests pass.
+- Fresh review found checkpoint download, mutable revision directories, malformed
+  generation, GPU contention, comparison errors, and measurement replay issues.
+  Regression fixes are being verified.
+- GPU works outside the sandbox: RTX 4060 Laptop, 8188 MiB, driver 580.178.04.
+  PyTorch CUDA operation succeeded. Earlier failure was a sandbox restriction.
+
+Ruling: Compute quote offsets deterministically rather than asking the generator
+to count characters; repeated quotes use the first match in the supplied span.
+Ruling: Busy GPU requests fail promptly instead of occupying worker threads;
+this prevents generation/unload deadlock, but concurrent clients must retry.
+Ruling: Preserve extracted passage topics while merging summaries; this protects
+secondary topics at the cost of potentially longer topic lists.
+
+Verification: 34 tests passed with PostgreSQL 18 / pgvector 0.8.2 and optional
+inference dependencies, including the reviewer regression cases. One dependency
+deprecation warning is emitted by Starlette's httpx TestClient integration.
+Compose host-network override validates. Real-model provisioning/pilot and full
+comparison are the remaining runtime verification, not simulated by unit tests.

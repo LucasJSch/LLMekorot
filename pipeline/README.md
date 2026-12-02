@@ -1,4 +1,7 @@
-# Mekorot lexical search
+# Mekorot search
+
+See [RETRIEVAL.md](RETRIEVAL.md) for parent–child retrieval, local embedding models,
+searchable sugya descriptions, and reproducible comparisons.
 
 This API and CLI search the reviewed corpus in PostgreSQL. The index stores exact source text and a separate normalized search form. Search results link back to a full sugya, mishnah, or Tosefta unit. There is no answer generation in this release.
 

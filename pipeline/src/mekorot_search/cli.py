@@ -7,6 +7,8 @@ from . import core
 def main():
     parser = argparse.ArgumentParser(prog='mekorot')
     commands = parser.add_subparsers(dest='command', required=True)
+    from .operations import register
+    register(commands)
     evaluation = commands.add_parser('evaluate')
     evaluation.add_argument('--dataset', required=True)
     evaluation.add_argument('--output', required=True)
@@ -28,6 +30,18 @@ def main():
     serve.add_argument('--host', default='127.0.0.1')
     serve.add_argument('--port', type=int, default=8000)
     args = parser.parse_args()
+    if args.command == 'retrieval':
+        from .operations import run
+        try:
+            result = run(args)
+        except (ValueError, RuntimeError, OSError) as exc:
+            parser.exit(1, f'{exc}\n')
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        if args.retrieval_action == 'doctor' and not result['ready']:
+            parser.exit(1)
+        if args.retrieval_action == 'benchmark' and any(r['status'] != 'complete' for r in result['runs']):
+            parser.exit(1)
+        return
     if args.command == 'evaluate':
         from .evaluation import evaluate
         print(json.dumps(evaluate(args.dataset, args.output), indent=2))

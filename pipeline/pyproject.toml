@@ -6,7 +6,10 @@ build-backend = "setuptools.build_meta"
 name = "mekorot-search"
 version = "0.1.0"
 requires-python = ">=3.10"
-dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "psycopg[binary,pool]>=3.2,<4", "alembic>=1.14,<2", "sqlalchemy>=2,<3"]
+dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "psycopg[binary,pool]>=3.2,<4", "alembic>=1.14,<2", "sqlalchemy>=2,<3", "httpx>=0.27,<1"]
+
+[project.optional-dependencies]
+inference = ["torch>=2.6,<3", "transformers>=4.51,<5", "huggingface-hub>=0.30,<1", "sentencepiece>=0.2,<1"]
 
 [project.scripts]
 mekorot = "mekorot_search.cli:main"

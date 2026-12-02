@@ -1,0 +1,10 @@
+# Linux host-network override: API and native inference worker stay on loopback.
+# docker compose -f compose.yaml -f compose.retrieval.yaml up -d --build
+services:
+  api:
+    network_mode: host
+    ports: !reset []
+    environment:
+      DATABASE_URL: postgresql://mekorot:mekorot@127.0.0.1:5432/mekorot
+      MEKOROT_EMBED_URL: http://127.0.0.1:8001
+    command: ["uvicorn", "mekorot_search.api:app", "--host", "127.0.0.1", "--port", "8000"]
