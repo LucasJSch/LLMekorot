@@ -20,8 +20,18 @@ stored text and canonical references. Their alignment decisions and source
 provenance are preserved. Lettered Menachmiyot subdivisions remain inside their
 numbered parent sugya.
 
-The broader goal includes additional tractates, Yerushalmi, Tanakh, and Rambam.
-These are outside the current prepared corpus.
+### Corpus roadmap
+
+Each version builds on the previous version’s corpus.
+
+| Version | Corpus scope | Status |
+|---|---|---|
+| **v0** | Kiddushin and Yevamot: Bavli, Mishnah, and Tosefta | Current scope; retrieval implemented, review and quality improvements ongoing |
+| **v1** | All tractates in Bavli, Mishnah, and Tosefta | Planned |
+| **v2** | Add **Mishneh Torah** (Rambam) | Planned |
+| **v3** | Add **Mikra and mefarshei haMikra** (Tanakh and biblical commentaries) | Planned; commentary selection remains to be defined |
+
+Yerushalmi remains a possible later expansion without an assigned version.
 
 ## 2. Planned architecture
 
@@ -142,8 +152,10 @@ spot checks found inaccurate interpretations. These annotations remain
 6. **Add grounded answer generation.** Implement structured answers, citation
    validation, evidence checks, and abstention; evaluate answer quality separately
    from retrieval quality.
-7. **Expand the corpus.** Add tractates and other works after verifying edition
-   structure, source provenance, and meaningful unit boundaries.
+7. **Expand the corpus according to the roadmap.** Complete tractate coverage
+   in v1, add Mishneh Torah in v2, then Mikra and its commentaries in v3. Verify
+   edition structure, source provenance, and meaningful unit boundaries for each
+   addition.
 
 ### Where to start
 
@@ -175,7 +187,7 @@ should be reconsidered only against a concrete corpus or evaluation need.
 | Generic `qwen3:4b` description model tag | Replaced with the explicit instruction-model tag after the generic tag resolved to a thinking variant | Compare other generators using pinned versions and reviewed description quality |
 | Questions needing external sources or only partly supported by this corpus | Removed from the scored dataset at the owner's request | Restore as explicitly labelled tests when source coverage expands, or add separate abstention cases |
 | AlHaTorah and other source providers | Outside the current ingestion path, which uses selected Sefaria editions | Additional editions, coverage gaps, and source comparison after evaluating structure and provenance |
-| Yerushalmi, Tanakh, Rambam, and more tractates | Deferred to keep the initial corpus and boundaries manageable | Expand after the current preparation/review workflow is stable |
+| Yerushalmi | Outside the v0–v3 roadmap; retained as a possible later expansion | Reconsider after the planned corpus milestones and suitable boundary sources are assessed |
 | Answer generation and multi-turn study | Deferred while retrieval and source inspection are evaluated | Add generation after evidence quality is measured; consider conversation context later |
 | Approximate vector indexes, reranking, and query rewriting | Potential improvements, not implemented; current corpus uses exact vector search | Benchmark when corpus size, latency, or failure analysis justifies the added complexity |
 
