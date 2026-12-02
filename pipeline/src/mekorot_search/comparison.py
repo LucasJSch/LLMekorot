@@ -14,6 +14,14 @@ from .preparation import write_json
 from .retrieval import retrieve
 
 
+def compact_response(response):
+    results = []
+    for hit in response['results']:
+        results.append({**{k: v for k, v in hit.items() if k not in {'description', 'matches'}},
+                        'matches': [{k: v for k, v in p.items() if k != 'text'} for p in hit['matches']]})
+    return {**response, 'results': results}
+
+
 def excerpt_recall(groups, results, units, expanded=False):
     coverage = {}
     for result in results[:8]:
@@ -82,7 +90,7 @@ def compare(dataset_path, output):
                         metrics['candidate_sugya_recall@20'] = sum(any(e['unit_id'] in parents for e in g) for g in groups)/len(groups)
                     run['questions'].append({'id': question['id'], 'question': question['question'],
                                              'tractate': question['tractate'], 'metrics': metrics,
-                                             'retrieval': response})
+                                             'retrieval': compact_response(response)})
                 rows = run['questions']
                 run['metrics'] = {k: statistics.mean(r['metrics'][k] for r in rows) for k in rows[0]['metrics']}
                 run['tractates'] = {t: {k: statistics.mean(r['metrics'][k] for r in rows if r['tractate'] == t)
@@ -94,7 +102,11 @@ def compare(dataset_path, output):
                 run.update(status='failed', error=str(exc), metrics=None)
             report['runs'].append(run)
             write_json(output / model / strategy / 'results.json', run)
-            write_json(output / 'results.json', report)
+            write_json(output / 'results.json', {**report, 'runs': [
+                {**{k: v for k, v in item.items() if k != 'questions'},
+                 'question_count': len(item['questions']),
+                 'results_file': f"{item['model']}/{item['strategy']}/results.json"}
+                for item in report['runs']]})
     lines = ['# Three-model parent–child retrieval comparison', '',
              'Development set; unreviewed labels from two source pages. Operational failures are not zero retrieval scores.', '',
              '| Model | Strategy | Status | Hit@8 | MRR@10 | Matched excerpt recall@8 |',

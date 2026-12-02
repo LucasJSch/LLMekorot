@@ -254,3 +254,16 @@ def test_generation_can_batch_two_independent_units(tmp_path, monkeypatch):
     result = generate_package({'snapshot': 's', 'units': units}, tmp_path / 'out.json', tmp_path / 'cache', Generator(), workers=2)
     assert result['completed'] == 2
     assert not result['failures']
+
+
+def test_evaluation_keeps_evidence_without_duplicating_annotations():
+    from mekorot_search.comparison import compact_response
+    source = {'snapshot': 's', 'results': [{'id': 'u', 'ref': 'a', 'score': 1,
+              'description': {'summary': 'large annotation'}, 'context': [],
+              'matches': [{'id': 'p', 'text': 'duplicate', 'score': 1, 'routes': ['direct'],
+                           'spans': [{'ordinal': 0, 'start': 0, 'end': 3, 'text': 'אבג'}]}]}]}
+    saved = compact_response(source)
+    assert 'description' not in saved['results'][0]
+    assert 'text' not in saved['results'][0]['matches'][0]
+    assert saved['results'][0]['matches'][0]['spans'][0]['text'] == 'אבג'
+    assert 'description' in source['results'][0]

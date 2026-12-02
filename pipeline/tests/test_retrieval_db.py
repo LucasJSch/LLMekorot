@@ -107,6 +107,8 @@ def test_comparison_preserves_failures_and_all_nine_runs(bundle, monkeypatch, tm
     assert sum(r['status'] == 'failed' for r in report['runs']) == 6
     assert all(r['metrics'] is None for r in report['runs'] if r['status'] == 'failed')
     assert all(r['metrics']['matched_excerpt_recall@8'] == 1 for r in report['runs'] if r['status'] == 'complete')
+    index = json.loads((tmp_path / 'results/results.json').read_text())
+    assert all('questions' not in run and 'results_file' in run for run in index['runs'])
 
 
 def test_benchmark_records_database_outage_as_failed_run(bundle, monkeypatch, tmp_path):
