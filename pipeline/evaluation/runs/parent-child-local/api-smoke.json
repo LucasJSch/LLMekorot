@@ -1,0 +1,78 @@
+{
+  "retrieval": [
+    {
+      "model": "bge-m3",
+      "status": 200,
+      "build_id": "0d03409757dd87143cc3c6ab5a09e2bc1ad848ebc7d1d0ea7c91b8de25f8338e",
+      "top_ref": "Kiddushin sugya-0001",
+      "artifact_links": "passed"
+    },
+    {
+      "model": "qwen3-embedding-0.6B",
+      "status": 200,
+      "build_id": "1ac19369136c890d613781068883564d36d92c68a895160fb136711d8885611a",
+      "top_ref": "Kiddushin sugya-0001",
+      "artifact_links": "passed"
+    },
+    {
+      "model": "e5-large",
+      "status": 200,
+      "build_id": "12a0beb4cbd18a4e189c8a52230f1cc3fd0aba1e994aa90097d470f607d4d7a9",
+      "top_ref": "Kiddushin sugya-0001",
+      "artifact_links": "passed"
+    }
+  ],
+  "lexical_etrog_hits": 5,
+  "status": {
+    "ready": true,
+    "snapshot": "personal-reviewed-v2-2026-11-27",
+    "units": 917,
+    "retrieval": {
+      "builds": [
+        {
+          "id": "0d03409757dd87143cc3c6ab5a09e2bc1ad848ebc7d1d0ea7c91b8de25f8338e",
+          "model": "bge-m3",
+          "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+          "complete": true,
+          "active": true
+        },
+        {
+          "id": "12a0beb4cbd18a4e189c8a52230f1cc3fd0aba1e994aa90097d470f607d4d7a9",
+          "model": "e5-large",
+          "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+          "complete": true,
+          "active": true
+        },
+        {
+          "id": "1ac19369136c890d613781068883564d36d92c68a895160fb136711d8885611a",
+          "model": "qwen3-embedding-0.6B",
+          "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+          "complete": true,
+          "active": true
+        }
+      ],
+      "worker": {
+        "ready": true,
+        "device": "cuda",
+        "loaded_model": "e5-large",
+        "models": {
+          "bge-m3": {
+            "repository": "BAAI/bge-m3",
+            "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+            "path": "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/.local/models/bge-m3/5617a9f61b028005a4858fdac845db406aefb181"
+          },
+          "qwen3-embedding-0.6B": {
+            "repository": "Qwen/Qwen3-Embedding-0.6B",
+            "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+            "path": "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/.local/models/qwen3-embedding-0.6B/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+          },
+          "e5-large": {
+            "repository": "intfloat/multilingual-e5-large",
+            "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+            "path": "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/.local/models/e5-large/3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3"
+          }
+        }
+      }
+    }
+  }
+}

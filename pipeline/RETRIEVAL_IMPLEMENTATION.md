@@ -78,3 +78,20 @@ The initial Bookworm pgvector image provided 2.36. Switched to the official pinn
 `0.8.7-pg18-trixie` image, updated the extension, verified 2.41 == 2.41, and reindexed
 the database before any real embedding builds. Doctor now rejects a collation
 mismatch. Latest full suite: 41 passed. Persistent `pipeline/.venv` is installed.
+
+Completed runtime verification: all 581 descriptions passed source-reference
+checks. All three 5,615-record CUDA builds activated successfully. Build times
+were 64.2 s (BGE), 130.7 s (Qwen), and 63.4 s (E5); peak PyTorch allocation was
+1.10, 1.39, and 1.09 GiB respectively (not total device/process memory).
+All nine 72-question evaluations completed without operational failures.
+BGE hierarchy had the highest development Hit@8 (70.8%); BGE combined scored
+69.4% and remains the default. Unreviewed annotations and labels limit inference
+from these results. No held-out or corpus-wide quality claim is made.
+
+Final native suite: 41 passed. Rebuilt Docker package: 39 passed, two optional
+inference tests skipped. Both emit one Starlette dependency deprecation warning.
+Live HTTP checks passed for all models, including parent/passage/description
+links and the unchanged five-hit אתרוג lexical control. Artifacts are in
+`evaluation/runs/parent-child-local/`; complete JSON and Markdown descriptions
+are in `retrieval-data/`. No deferred minor review issues; semantic annotation
+review remains an explicitly documented next quality step. No push performed.

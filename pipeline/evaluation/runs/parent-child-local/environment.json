@@ -7,8 +7,26 @@
     "fastapi": "0.162.5",
     "psycopg": "3.3.9"
   },
-  "implementation_commit": "3f9c499e6a1272dabc631daf6ad63735cc1f6d27",
+  "implementation_commit": "dbbe1e8d2f05439ce837fd4dceddf4e13e4664cf",
   "gpu": "name, memory.total [MiB], driver_version\nNVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 580.178.04",
   "ollama": "0.40.19",
-  "status": "model provisioning; evaluation not yet run"
+  "status": "complete: 581 descriptions, three activated CUDA builds, nine runs of 72 questions, live API checks passed",
+  "pgvector": "0.8.7",
+  "postgres_image": "pgvector/pgvector:0.8.7-pg18-trixie",
+  "database_collation": {
+    "stored": "2.41",
+    "actual": "2.41"
+  },
+  "generator": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0"
+  },
+  "annotation_status": "unreviewed; source-reference checks passed, semantic correctness not established",
+  "native_tests": {
+    "passed": 41
+  },
+  "docker_tests": {
+    "passed": 39,
+    "skipped": 2
+  }
 }

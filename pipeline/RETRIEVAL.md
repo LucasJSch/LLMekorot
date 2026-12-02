@@ -4,6 +4,34 @@ The lexical API is unchanged. Exact child passages belong to existing source
 units; separate provisional Hebrew descriptions belong to Bavli sugyot. Mishnah
 and Tosefta participate in direct search. Original text and boundaries stay intact.
 
+## Verified local run
+
+The full run generated 581 provisional sugya descriptions and prepared 1,462
+source passages across 917 units. All three CUDA builds are active, each with
+5,615 passage/description records. The live API and source-artifact links passed
+checks for every model; the existing אתרוג lexical search still returns five hits.
+
+All nine runs completed on the 72-question development set:
+
+| Model | Direct Hit@8 | Hierarchy Hit@8 | Combined Hit@8 |
+|---|---:|---:|---:|
+| BGE-M3 | 65.3% | 70.8% | 69.4% |
+| Qwen3 embedding 0.6B | 51.4% | 54.2% | 58.3% |
+| Multilingual E5-large | 61.1% | 66.7% | 65.3% |
+
+BGE-M3 combined remains the default. Its warm median latency was 230 ms and
+p95 was 316 ms. The old full-question all-terms lexical baseline scored zero;
+this comparison changes both dense retrieval and lexical matching, so the gain
+cannot be attributed to embeddings alone. Labels cover only two source pages
+and await review. Source-reference validation passed for all descriptions, but
+spot checks found incorrect interpretations: these are retrieval experiments,
+not trusted explanations.
+
+See the [comparison report](evaluation/runs/parent-child-local/report.md),
+[machine-readable results](evaluation/runs/parent-child-local/results.json), and
+[description review packet](retrieval-data/descriptions.md). Build timings,
+memory measurements, environment, and API smoke evidence accompany the report.
+
 ## Setup
 
 Run from `pipeline/`, with Python 3.10+ and a working NVIDIA driver:
