@@ -4,13 +4,18 @@ from mekorot_search.publisher_sources import chidon_items, zichru_items, classif
 
 BASE=Path(__file__).parents[1]/'evaluation/benchmarks'
 
-def test_chidon_complete_numbered_rows():
+@pytest.fixture
+def source_parsers():
+    pytest.importorskip('fitz', reason='install the benchmarks extra to test PDF extraction')
+    pytest.importorskip('bs4', reason='install the benchmarks extra to test HTML extraction')
+
+def test_chidon_complete_numbered_rows(source_parsers):
     rows=chidon_items(BASE/'chidon-v1/sources/yevamot.html','Yevamot')
     assert len(rows)==621
     assert rows[0]['locator']=='א' and rows[-1]['locator']=='תרכא'
     assert all(r['question'] and r['publisher_reference'] for r in rows)
 
-def test_pdf_questions_and_answer_key_are_separate():
+def test_pdf_questions_and_answer_key_are_separate(source_parsers):
     rows=zichru_items(BASE/'zichru-v1/sources/review-quiz-vayeira-5787.pdf')
     assert len(rows)==50
     q=rows[30]
@@ -42,6 +47,6 @@ def test_all_archived_items_accounted_for_and_no_answer_key_leakage():
             if name=='zichru': assert q['publisher_reference'] not in q['question']
 
 
-def test_missing_chidon_reference_is_preserved_for_audit():
+def test_missing_chidon_reference_is_preserved_for_audit(source_parsers):
     rows=chidon_items(BASE/'chidon-v1/sources/kiddushin.html','Kiddushin')
     assert len(rows)==164 and rows[-1]['publisher_reference']==''
