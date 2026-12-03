@@ -30,6 +30,9 @@ def question_metrics(question, retrieved):
 def validate(dataset, units):
     try:
         version = dataset['schema_version']
+        if version == 3:
+            from .locations import validate_locations
+            return validate_locations(dataset, units)
         if version not in (1, 2) or dataset['language'] != 'he':
             raise ValueError('unsupported evaluation schema or language')
         questions = dataset['questions']
@@ -155,6 +158,9 @@ def review_markdown(dataset):
 def evaluate(path, output):
     from . import core
     dataset, _ = load_dataset(path)
+    if dataset['schema_version'] == 3:
+        from .location_comparison import lexical_evaluate
+        return lexical_evaluate(path, output)
     with core.connect() as db:
         active = db.execute('SELECT name,manifest_sha256 FROM snapshots WHERE active').fetchone()
     if not active or active['name'] != dataset['snapshot'] or active['manifest_sha256'] != dataset['package_sha256']:

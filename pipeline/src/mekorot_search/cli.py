@@ -39,7 +39,7 @@ def main():
         print(json.dumps(result, ensure_ascii=False, indent=2))
         if args.retrieval_action == 'doctor' and not result['ready']:
             parser.exit(1)
-        if args.retrieval_action == 'benchmark' and any(r['status'] != 'complete' for r in result['runs']):
+        if args.retrieval_action == 'benchmark' and (result.get('status') == 'failed' or any(r['status'] != 'complete' for r in result['runs'])):
             parser.exit(1)
         if args.retrieval_action == 'describe' and result.get('failures'):
             parser.exit(1)

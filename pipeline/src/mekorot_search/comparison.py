@@ -63,6 +63,9 @@ def excerpt_recall(groups, results, units, expanded=False):
 
 def compare(dataset_path, output):
     dataset, units = load_dataset(dataset_path)
+    if dataset.get('schema_version') == 3:
+        from .location_comparison import compare_locations
+        return compare_locations(dataset_path, output)
     output = Path(output)
     commit = os.getenv('MEKOROT_COMMIT') or subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
     report = {'snapshot': dataset['snapshot'], 'dataset_sha256': checksum(dataset_path),
