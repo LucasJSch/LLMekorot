@@ -1,0 +1,16 @@
+chidon: bge-m3/direct complete (764 questions)
+chidon: bge-m3/hierarchy failed (528 questions)
+Traceback (most recent call last):
+  File "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/scripts/run_publisher_benchmarks.py", line 57, in <module>
+    if __name__=='__main__': raise SystemExit(main())
+  File "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/scripts/run_publisher_benchmarks.py", line 30, in main
+    result=compare_locations(ROOT/'benchmarks'/(name+'-v1')/'questions.json',output/(name+'-v1'),expected_builds=builds)
+  File "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/src/mekorot_search/location_comparison.py", line 129, in compare_locations
+    response=retrieve(q['question'],model=model,strategy=strategy)
+  File "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/src/mekorot_search/retrieval.py", line 72, in retrieve
+    routes['direct_lexical' if lexical else 'direct_dense'] = candidates(db, build['id'], vector, question, 'passage', lexical, filters)
+  File "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/src/mekorot_search/retrieval.py", line 25, in candidates
+    rows = db.execute(f'''
+  File "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/.venv/lib/python3.10/site-packages/psycopg/connection.py", line 304, in execute
+    raise ex.with_traceback(None)
+KeyboardInterrupt

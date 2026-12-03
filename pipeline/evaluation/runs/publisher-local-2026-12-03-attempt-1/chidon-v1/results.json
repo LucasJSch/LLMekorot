@@ -1,0 +1,213 @@
+{
+  "benchmark_id": "chidon",
+  "benchmark_version": 1,
+  "task_type": "study_question_location",
+  "snapshot": "personal-reviewed-v2-2026-11-27",
+  "dataset_sha256": "469689e8525309090f7a5852b204337203586ed3d68734c42c2bf767675d1814",
+  "package_sha256": "f6b43d63a4126d80d876b15c281a5125f5036ef14a3fe1d9e59cc5f38c7d1661",
+  "implementation_commit": "a9f3c664e1a065b1977b6d043b26ed5576d936c3",
+  "created_at": "2026-12-03T19:59:55.235727+00:00",
+  "query_options": {
+    "filters": null,
+    "parent_limit": 10,
+    "query_rewrite": false
+  },
+  "label_basis": "publisher location only; no generated gold answers or supporting excerpts",
+  "exact_answer_metrics": "N/A: publisher locations are not exact answer labels",
+  "precision_counts": {
+    "daf": 26,
+    "amud": 738
+  },
+  "status": "interrupted",
+  "runs": [
+    {
+      "model": "bge-m3",
+      "strategy": "direct",
+      "status": "complete",
+      "metrics": {
+        "location_hit@5": 0.7447643979057592,
+        "location_hit@8": 0.8089005235602095,
+        "location_hit@10": 0.8259162303664922,
+        "location_mrr@10": 0.6137538435967755,
+        "cited_location_coverage@8": 0.8089005235602095
+      },
+      "build_id": "0d03409757dd87143cc3c6ab5a09e2bc1ad848ebc7d1d0ea7c91b8de25f8338e",
+      "provenance": {
+        "model": "bge-m3",
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "snapshot": "personal-reviewed-v2-2026-11-27",
+        "dimensions": 1024,
+        "record_count": 5615,
+        "normalization": "l2",
+        "prepared_hash": "a6456c8416db3bae887eeabd0f0ff938048f1a07499f56a53793aadc4dafe675",
+        "last_build_run": {
+          "device": "cuda",
+          "seconds": 64.18087600400031,
+          "load_seconds": 2.4896488879967364,
+          "new_embeddings": 5615,
+          "peak_memory_bytes": 1186393088,
+          "embeddings_per_second": 87.487119989606
+        },
+        "package_sha256": "f6b43d63a4126d80d876b15c281a5125f5036ef14a3fe1d9e59cc5f38c7d1661",
+        "adapter_version": 1,
+        "annotation_hash": "ff52cc2655497b46d28e7b06f322f94d6580b7251a5b2365d32a36c781e8985a",
+        "annotation_count": 581
+      },
+      "warmup": {
+        "total_seconds": 0.13059168400650378,
+        "embedding": {
+          "model": "bge-m3",
+          "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+          "device": "cuda",
+          "load_seconds": 0,
+          "seconds": 0.01788346900139004,
+          "peak_memory_bytes": 1145131008
+        }
+      },
+      "tractates": {
+        "Kiddushin": {
+          "location_hit@5": 0.8860759493670886,
+          "location_hit@8": 0.930379746835443,
+          "location_hit@10": 0.9493670886075949,
+          "location_mrr@10": 0.8034785011050833,
+          "cited_location_coverage@8": 0.930379746835443
+        },
+        "Yevamot": {
+          "location_hit@5": 0.7079207920792079,
+          "location_hit@8": 0.7772277227722773,
+          "location_hit@10": 0.7937293729372937,
+          "location_mrr@10": 0.5642876787678768,
+          "cited_location_coverage@8": 0.7772277227722773
+        }
+      },
+      "latency": {
+        "warm_median_seconds": 0.11741505999816582,
+        "warm_p95_seconds": 0.23489902599249035
+      },
+      "question_count": 764,
+      "results_file": "bge-m3/direct/results.json.gz"
+    },
+    {
+      "model": "bge-m3",
+      "strategy": "hierarchy",
+      "status": "failed",
+      "metrics": null,
+      "build_id": "0d03409757dd87143cc3c6ab5a09e2bc1ad848ebc7d1d0ea7c91b8de25f8338e",
+      "provenance": {
+        "model": "bge-m3",
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "snapshot": "personal-reviewed-v2-2026-11-27",
+        "dimensions": 1024,
+        "record_count": 5615,
+        "normalization": "l2",
+        "prepared_hash": "a6456c8416db3bae887eeabd0f0ff938048f1a07499f56a53793aadc4dafe675",
+        "last_build_run": {
+          "device": "cuda",
+          "seconds": 64.18087600400031,
+          "load_seconds": 2.4896488879967364,
+          "new_embeddings": 5615,
+          "peak_memory_bytes": 1186393088,
+          "embeddings_per_second": 87.487119989606
+        },
+        "package_sha256": "f6b43d63a4126d80d876b15c281a5125f5036ef14a3fe1d9e59cc5f38c7d1661",
+        "adapter_version": 1,
+        "annotation_hash": "ff52cc2655497b46d28e7b06f322f94d6580b7251a5b2365d32a36c781e8985a",
+        "annotation_count": 581
+      },
+      "warmup": {
+        "total_seconds": 0.17475441900023725,
+        "embedding": {
+          "model": "bge-m3",
+          "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+          "device": "cuda",
+          "load_seconds": 0,
+          "seconds": 0.008377193997148424,
+          "peak_memory_bytes": 1145131008
+        }
+      },
+      "error": "RuntimeError: no complete active retrieval build for requested snapshot/model",
+      "question_count": 528,
+      "results_file": "bge-m3/hierarchy/results.json.gz"
+    },
+    {
+      "model": "bge-m3",
+      "strategy": "combined",
+      "status": "interrupted",
+      "metrics": null,
+      "build_id": "0d03409757dd87143cc3c6ab5a09e2bc1ad848ebc7d1d0ea7c91b8de25f8338e",
+      "provenance": {
+        "model": "bge-m3",
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "snapshot": "personal-reviewed-v2-2026-11-27",
+        "dimensions": 1024,
+        "record_count": 5615,
+        "normalization": "l2",
+        "prepared_hash": "a6456c8416db3bae887eeabd0f0ff938048f1a07499f56a53793aadc4dafe675",
+        "last_build_run": {
+          "device": "cuda",
+          "seconds": 64.18087600400031,
+          "load_seconds": 2.4896488879967364,
+          "new_embeddings": 5615,
+          "peak_memory_bytes": 1186393088,
+          "embeddings_per_second": 87.487119989606
+        },
+        "package_sha256": "f6b43d63a4126d80d876b15c281a5125f5036ef14a3fe1d9e59cc5f38c7d1661",
+        "adapter_version": 1,
+        "annotation_hash": "ff52cc2655497b46d28e7b06f322f94d6580b7251a5b2365d32a36c781e8985a",
+        "annotation_count": 581
+      },
+      "warmup": {
+        "total_seconds": 0.18002958199940622,
+        "embedding": {
+          "model": "bge-m3",
+          "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+          "device": "cuda",
+          "load_seconds": 0,
+          "seconds": 0.005603561003226787,
+          "peak_memory_bytes": 1145131008
+        }
+      },
+      "error": "Stopped after concurrent test snapshot change invalidated this attempt",
+      "question_count": 100,
+      "results_file": "bge-m3/combined/results.json.gz"
+    }
+  ],
+  "expected_builds": {
+    "e5-large": "12a0beb4cbd18a4e189c8a52230f1cc3fd0aba1e994aa90097d470f607d4d7a9",
+    "bge-m3": "0d03409757dd87143cc3c6ab5a09e2bc1ad848ebc7d1d0ea7c91b8de25f8338e",
+    "qwen3-embedding-0.6B": "1ac19369136c890d613781068883564d36d92c68a895160fb136711d8885611a"
+  },
+  "lexical_baseline": {
+    "benchmark_id": "chidon",
+    "benchmark_version": 1,
+    "task_type": "study_question_location",
+    "snapshot": "personal-reviewed-v2-2026-11-27",
+    "dataset_sha256": "469689e8525309090f7a5852b204337203586ed3d68734c42c2bf767675d1814",
+    "package_sha256": "f6b43d63a4126d80d876b15c281a5125f5036ef14a3fe1d9e59cc5f38c7d1661",
+    "implementation_commit": "a9f3c664e1a065b1977b6d043b26ed5576d936c3",
+    "created_at": "2026-12-03T19:59:56.053570+00:00",
+    "query_options": {
+      "mode": "all_terms",
+      "limit": 10,
+      "filters": null
+    },
+    "label_basis": "publisher location only; no generated gold answers or supporting excerpts",
+    "exact_answer_metrics": "N/A: publisher locations are not exact answer labels",
+    "precision_counts": {
+      "daf": 26,
+      "amud": 738
+    },
+    "status": "complete",
+    "error": null,
+    "question_count": 764,
+    "expected_question_count": 764,
+    "metrics": {
+      "location_hit@5": 0.002617801047120419,
+      "location_hit@8": 0.002617801047120419,
+      "location_hit@10": 0.002617801047120419,
+      "location_mrr@10": 0.001963350785340314,
+      "cited_location_coverage@8": 0.002617801047120419
+    }
+  },
+  "interruption_reason": "Integration tests temporarily switched active snapshot; stopped this attempt and restarted without concurrent database tests."
+}
