@@ -24,6 +24,12 @@
     "Kiddushin": 158,
     "Yevamot": 606
   },
+  "tractate_count_basis": "first publisher-cited tractate; each question counted once",
+  "multi_tractate_questions": [],
+  "tractate_membership_counts": {
+    "Kiddushin": 158,
+    "Yevamot": 606
+  },
   "audited_items": 785,
   "retained_questions": 764,
   "audit_status_counts": {

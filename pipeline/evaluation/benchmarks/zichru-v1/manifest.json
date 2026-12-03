@@ -666,25 +666,33 @@
   ],
   "question_counts": {
     "Kiddushin": 83,
-    "Yevamot": 71
+    "Yevamot": 76
+  },
+  "tractate_count_basis": "first publisher-cited tractate; each question counted once",
+  "multi_tractate_questions": [
+    "ZICHRU-review-quiz-chaye-sara-5786-25",
+    "ZICHRU-review-quiz-chayei-sara-5787-26",
+    "ZICHRU-review-quiz-pinchas-5786-6"
+  ],
+  "tractate_membership_counts": {
+    "Kiddushin": 86,
+    "Yevamot": 76
   },
   "audited_items": 2845,
-  "retained_questions": 154,
+  "retained_questions": 159,
   "audit_status_counts": {
-    "excluded": 2663,
-    "included": 154,
-    "duplicate": 28
+    "excluded": 2657,
+    "included": 159,
+    "duplicate": 29
   },
   "exclusion_reasons": {
     "out_of_corpus": 2622,
     "mixed_out_of_corpus_references": 30,
-    "mixed_tractate_reference_requires_review": 3,
     "exceeds_existing_500_character_query_limit": 1,
-    "ambiguous_reference": 3,
     "commentary_dependency": 4
   },
   "precision_counts": {
-    "daf": 154
+    "daf": 162
   },
   "exact_normalized_overlap_with_legacy": [],
   "source_counts": {
@@ -721,12 +729,13 @@
       "duplicate": 3
     },
     "review-quiz-chaye-sara-5786": {
-      "excluded": 47,
-      "included": 3
+      "excluded": 46,
+      "included": 4
     },
     "review-quiz-chayei-sara-5787": {
-      "excluded": 48,
-      "duplicate": 2
+      "excluded": 47,
+      "duplicate": 2,
+      "included": 1
     },
     "review-quiz-chukas-balak-5786": {
       "excluded": 57,
@@ -741,8 +750,8 @@
       "included": 3
     },
     "review-quiz-haazinu-5786": {
-      "excluded": 47,
-      "included": 3
+      "excluded": 46,
+      "included": 4
     },
     "review-quiz-haazinu-shuva-5787": {
       "excluded": 47,
@@ -798,8 +807,8 @@
       "included": 1
     },
     "review-quiz-pinchas-5786": {
-      "excluded": 48,
-      "included": 2
+      "excluded": 47,
+      "included": 3
     },
     "review-quiz-reeh-5786": {
       "excluded": 47,
@@ -811,8 +820,8 @@
       "included": 3
     },
     "review-quiz-shabbos-chm-sukkos-5786": {
-      "excluded": 45,
-      "included": 4,
+      "excluded": 44,
+      "included": 5,
       "duplicate": 1
     },
     "review-quiz-shavuos-5786": {
@@ -833,8 +842,8 @@
       "included": 3
     },
     "review-quiz-shmini-atzeres-5787": {
-      "excluded": 47,
-      "duplicate": 2,
+      "excluded": 46,
+      "duplicate": 3,
       "included": 1
     },
     "review-quiz-shoftim-5786": {

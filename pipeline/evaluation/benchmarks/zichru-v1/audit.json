@@ -3585,8 +3585,9 @@
     "question": ")ֹלא תִּקַח אִּשָּה לִּבְנִּי מִּבְנוֹת הַכְנַעֲנִּי (שם - נׇכְרִּית מְנָּלַן ָאמַר קְרָּא ֹלא תִּתְחַתֵן בָּם אַשְכַחְנָּא דְלָּא תָּפְסִּי בַּה קִּידּושֵי וְלָּדָּּה כְמוֹתָּּה מְנָּלַן ָאמַר רַבִּי יוֹחָּנָּן מִּשּום רשב\"י דְָאמַר קְרָּא כִּי יָּסִּיר אֶּת בִּנְָך מֵַאחֲרַי בִּנְָך הַבָּא מִּיִּשְרְאֵלִּית קָּרּוי בִּנְָך וְאֵין בִּנְָך הַבָּא מִּן הַנׇכְרִּית קָּרּוי בִּנְָך אֶּלָּא בְנָּה (2)",
     "publisher_reference": "יבמות כג, קידושין סח",
     "source_id": "review-quiz-chaye-sara-5786",
-    "status": "excluded",
-    "reason": "mixed_tractate_reference_requires_review"
+    "status": "included",
+    "reason": null,
+    "question_id": "ZICHRU-review-quiz-chaye-sara-5786-25"
   },
   {
     "locator": "26",
@@ -3996,8 +3997,9 @@
     "question": ")ֹלא תִּקַח אִּשָּה לִּבְנִּי מִּבְנוֹת הַכְנַעֲנִּי (שם - נׇכְרִּית מְנָּלַן ָאמַר קְרָּא ֹלא תִּתְחַתֵן בָּם אַשְכַחְנָּא דְלָּא תָּפְסִּי בַּה קִּידּושֵי וְלָּדָּּה כְמוֹתָּּה מְנָּלַן ָאמַר ר' יוֹחָּנָּן מִּשּום רשב\"י דְָאמַר קְרָּא כִּי יָּסִּיר אֶּת בִּנְָך מֵַאחֲרַי בִּנְָך הַבָּא מִּיִּשְרְאֵלִּית קָּרּוי בִּנְָך וְאֵי( ן בִּנְָך הַבָּא מִּן הַנׇכְרִּית קָּרּוי בִּנְָך אֶּּלָּא בְנָּה2)",
     "publisher_reference": "יבמות כג, קידושין סח",
     "source_id": "review-quiz-chayei-sara-5787",
-    "status": "excluded",
-    "reason": "mixed_tractate_reference_requires_review"
+    "status": "included",
+    "reason": null,
+    "question_id": "ZICHRU-review-quiz-chayei-sara-5787-26"
   },
   {
     "locator": "27",
@@ -5877,10 +5879,13 @@
   {
     "locator": "50",
     "question": ")בְנֵי נֵכָּר (שם, מה - בִנְָך מִיִשְרְאֵלִית קָּרּוי בִנְָך וְאֵין בִנְָך הַבָּא מִן הַגוֹיָּה קָּרּוי בִנְָך אֶׁלָּא בְנָּה",
-    "publisher_reference": "יבמות כג פיסק!א טבא",
+    "publisher_reference": "יבמות כג",
+    "extraction_note": "Detached trailing holiday greeting from final answer-key cell",
+    "raw_answer_extraction": "יבמות כג פיסק!א טבא",
     "source_id": "review-quiz-haazinu-5786",
-    "status": "excluded",
-    "reason": "ambiguous_reference"
+    "status": "included",
+    "reason": null,
+    "question_id": "ZICHRU-review-quiz-haazinu-5786-50"
   },
   {
     "locator": "1",
@@ -11335,8 +11340,9 @@
     "question": "שם - רשב\"י אוֹמֵר גִּּיוֹרֶּת פְחּותָה מִּבַת ג' שָנִּים וְיוֹם א' כְשֵרָה לַכְהּונָה שֶּנֶּאֱ' וְכֹל הַטַף בַנָשִּים הַחֲי ּו לָכֶּם וַהֲֹלא פִּינְחָס הָיָה עִּמָהֶּם וְרַבָנַן ( הַחֲיּו לָכֶּם לַעֲבָדִּים וְלִּשְפָחוֹת2 )",
     "publisher_reference": "יבמות ס, קידושין עח",
     "source_id": "review-quiz-pinchas-5786",
-    "status": "excluded",
-    "reason": "mixed_tractate_reference_requires_review"
+    "status": "included",
+    "reason": null,
+    "question_id": "ZICHRU-review-quiz-pinchas-5786-6"
   },
   {
     "locator": "7",
@@ -12817,10 +12823,13 @@
   {
     "locator": "50",
     "question": ")וְּאִזֵן וְּחִקֵר תִקֵן מְּׁשָלִים הַרְּבֵה (יב,ט - רֶמֶז לִׁשְּנִיוֹת מה\"ת...רַב יְּהּודָה ָאמַר מֵהָכָא וְּאִזֵן וְּחִקֵר תִקֵן מְּׁשָלִים הַרְּבֵה",
-    "publisher_reference": "יבמות כא מועדים לשמחה!",
+    "publisher_reference": "יבמות כא",
+    "extraction_note": "Detached trailing holiday greeting from final answer-key cell",
+    "raw_answer_extraction": "יבמות כא מועדים לשמחה!",
     "source_id": "review-quiz-shabbos-chm-sukkos-5786",
-    "status": "excluded",
-    "reason": "ambiguous_reference"
+    "status": "included",
+    "reason": null,
+    "question_id": "ZICHRU-review-quiz-shabbos-chm-sukkos-5786-50"
   },
   {
     "locator": "1",
@@ -15120,10 +15129,13 @@
   {
     "locator": "50",
     "question": ")וְּאִזֵּׂן וְּחִקֵּׂר תִקֵּׂן מְּשָלִים הַרְּבֵּׂה (יב,ט - רֶמֶז לִשְּנִיוֹת מה\"ת...רַב יְּהּודָה ָאמַר מֵּׂהָכָא וְּאִזֵּׂן וְּחִקֵּׂר תִקֵּׂן מְּשָלִים הַרְּבֵּׂה",
-    "publisher_reference": "יבמות כא חג שמח!",
+    "publisher_reference": "יבמות כא",
+    "extraction_note": "Detached trailing holiday greeting from final answer-key cell",
+    "raw_answer_extraction": "יבמות כא חג שמח!",
     "source_id": "review-quiz-shmini-atzeres-5787",
-    "status": "excluded",
-    "reason": "ambiguous_reference"
+    "status": "duplicate",
+    "reason": "identical_prompt_and_locations",
+    "canonical_id": "ZICHRU-review-quiz-shabbos-chm-sukkos-5786-50"
   },
   {
     "locator": "1",

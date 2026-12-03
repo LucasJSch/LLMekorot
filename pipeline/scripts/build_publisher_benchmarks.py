@@ -98,7 +98,11 @@ def build(name):
     counts=Counter(q['tractate'] for q in questions)
     overlap=[{'id':q['id'],'legacy_id':old['id']} for q in questions for old in OLD['questions'] if normalized(q['question'])==normalized(old['question'])]
     manifest={'benchmark_id':name,'version':1,'accessed':ACCESSED,'sources':sources,
-              'question_counts':dict(counts),'audited_items':len(audit),'retained_questions':len(questions),
+              'question_counts':dict(counts),
+              'tractate_count_basis':'first publisher-cited tractate; each question counted once',
+              'multi_tractate_questions':[q['id'] for q in questions if len({l['tractate'] for l in q['locations']})>1],
+              'tractate_membership_counts':dict(Counter(t for q in questions for t in {l['tractate'] for l in q['locations']})),
+              'audited_items':len(audit),'retained_questions':len(questions),
               'audit_status_counts':dict(Counter(r['status'] for r in audit)),
               'exclusion_reasons':dict(Counter(r['reason'] for r in audit if r['status']=='excluded')),
               'precision_counts':dict(Counter(l['precision'] for q in questions for l in q['locations'])),

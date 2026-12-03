@@ -2,9 +2,53 @@
   "reviewed_on": "2026-12-03",
   "reviewer": "assistant, visual PDF inspection plus extraction checks; not user approval",
   "samples": [
-    {"file": "zichru-v1/sources/review-quiz-vayeira-5787.pdf", "page": 2, "items": {"19": "יבמות עט", "31": "קידושין פא", "32": "יבמות עו", "33": "קידושין עד", "43": "קידושין עב"}, "result": "extracted numbering and answer-key locations match visual columns; visible header is an older template"},
-    {"file": "zichru-v1/sources/review-quiz-mishpatim-5786.pdf", "page": 2, "items": {"34": "יבמות כה", "35": "שקלים יט, יבמות קיט"}, "result": "item 34 retained; mixed-source item 35 excluded; extracted key matches visual columns"},
-    {"file": "chidon-v1/sources/kiddushin.html", "items": ["א", "טז", "לא", "קסג", "קסד"], "result": "HTML row/reference structure checked; same-daf shortened range retained; out-of-range and missing labels excluded"},
-    {"file": "chidon-v1/sources/yevamot.html", "items": ["א", "תרכא"], "result": "621 numbered rows with separate reference markers; first and last rows checked"}
+    {
+      "file": "zichru-v1/sources/review-quiz-vayeira-5787.pdf",
+      "page": 2,
+      "items": {
+        "19": "יבמות עט",
+        "31": "קידושין פא",
+        "32": "יבמות עו",
+        "33": "קידושין עד",
+        "43": "קידושין עב"
+      },
+      "result": "extracted numbering and answer-key locations match visual columns; visible header is an older template"
+    },
+    {
+      "file": "zichru-v1/sources/review-quiz-mishpatim-5786.pdf",
+      "page": 2,
+      "items": {
+        "34": "יבמות כה",
+        "35": "שקלים יט, יבמות קיט"
+      },
+      "result": "item 34 retained; mixed-source item 35 excluded; extracted key matches visual columns"
+    },
+    {
+      "file": "chidon-v1/sources/kiddushin.html",
+      "items": [
+        "א",
+        "טז",
+        "לא",
+        "קסג",
+        "קסד"
+      ],
+      "result": "HTML row/reference structure checked; same-daf shortened range retained; out-of-range and missing labels excluded"
+    },
+    {
+      "file": "chidon-v1/sources/yevamot.html",
+      "items": [
+        "א",
+        "תרכא"
+      ],
+      "result": "621 numbered rows with separate reference markers; first and last rows checked"
+    },
+    {
+      "file": "zichru-v1/sources/review-quiz-haazinu-5786.pdf",
+      "page": 2,
+      "items": {
+        "50": "יבמות כג"
+      },
+      "result": "Visual key confirms Yevamot23; trailing פיסקא טבא greeting is a separate footer, not part of the reference."
+    }
   ]
 }

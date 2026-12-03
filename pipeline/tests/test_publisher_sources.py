@@ -50,3 +50,14 @@ def test_all_archived_items_accounted_for_and_no_answer_key_leakage():
 def test_missing_chidon_reference_is_preserved_for_audit(source_parsers):
     rows=chidon_items(BASE/'chidon-v1/sources/kiddushin.html','Kiddushin')
     assert len(rows)==164 and rows[-1]['publisher_reference']==''
+
+
+def test_multiple_in_corpus_locations_are_retained():
+    locations,reason=classify_zichru({'question':'טקסט','publisher_reference':'יבמות כג, קידושין סח'})
+    assert reason is None and {l['tractate'] for l in locations}=={'Kiddushin','Yevamot'}
+
+
+def test_greeting_is_not_part_of_last_answer_cell(source_parsers):
+    row=zichru_items(BASE/'zichru-v1/sources/review-quiz-haazinu-5786.pdf')[-1]
+    assert row['publisher_reference']=='יבמות כג'
+    assert row['extraction_note']

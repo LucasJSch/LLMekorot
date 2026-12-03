@@ -5,7 +5,7 @@ These datasets supplement the original 72-question development benchmark; they d
 | Dataset | Task | Retained | Kiddushin | Yevamot | Audited publisher items |
 |---|---|---:|---:|---:|---:|
 | [Chidon v1](chidon-v1/review.md) | Numbered Part A study questions | 764 | 158 | 606 | 785 |
-| [Zichru v1](zichru-v1/review.md) | Locate a supplied quotation associated with a verse | 154 | 83 | 71 | 2,845 |
+| [Zichru v1](zichru-v1/review.md) | Locate a supplied quotation associated with a verse | 159 | 83 | 76 | 2,845 |
 
 Each directory contains `questions.json`, generated `review.md`, `manifest.json`, a complete item-level `audit.json`, and original downloaded files in `sources/`. References come from the publishers, not retrieval results or generated answers. The HTML reference marker / PDF answer key is stored separately and never appended to the query. Numbered multi-part questions stay intact. The source files are study materials, not indexed retrieval documents.
 
@@ -13,9 +13,9 @@ Chidon covers both complete Part A pages (164 Kiddushin and 621 Yevamot question
 
 Zichru covers 55 publicly indexed quiz PDFs with 5786–5787 filenames, discovered on the publisher's [weekly files index](https://www.zichru.com/blog/chumash-simanim/mega-files-page) by 2026-12-03. All were accessible. This is a reproducible discovery scope, not a claim of complete archive coverage. The manifest records each adjacent weekly heading and extracted PDF header; visible headers sometimes reuse older templates, so scope uses the publisher's indexed filename year. The original PDFs are authoritative for visual inspection. Holiday quizzes appearing in the same series are included in the audit.
 
-Zichru excludes out-of-corpus, commentary-dependent, mixed or ambiguous references. A mixed citation is not assumed to provide an independently usable alternative. Twenty-eight duplicate eligible occurrences point to retained canonical questions. One otherwise eligible 515-character prompt is excluded because the unchanged retrieval API accepts at most 500 characters; it is not truncated. No exact normalized question overlap with the legacy benchmark was found. This does not rule out semantic overlap or model pretraining exposure.
+Zichru excludes out-of-corpus, commentary-dependent, and mixed out-of-corpus references. References to both Kiddushin and Yevamot are retained. The table counts each question once, by its first cited tractate; the manifest also records membership counts (86 Kiddushin and 76 Yevamot, including three cross-tractate prompts). A mixed citation is not assumed to provide an independently usable alternative. Twenty-nine duplicate eligible occurrences point to retained canonical questions. One otherwise eligible 515-character prompt is excluded because the unchanged retrieval API accepts at most 500 characters; it is not truncated. No exact normalized question overlap with the legacy benchmark was found. This does not rule out semantic overlap or model pretraining exposure.
 
-PDF extraction inhibits inferred inter-letter spaces and collapses whitespace, preserving Hebrew marks and wording. Parenthesis order and some existing visual spacing can differ from the rendered PDF. The review files are provisional, and the user has not reviewed every label.
+PDF extraction inhibits inferred inter-letter spaces and collapses whitespace, preserving Hebrew marks and wording. Three trailing holiday greetings were detached from the final answer-key cell, with raw extraction and notes retained in the audit. Parenthesis order and some existing visual spacing can differ from the rendered PDF. The review files are provisional, and the user has not reviewed every label.
 
 ## Scoring
 
@@ -59,3 +59,5 @@ To freeze the same build map across both datasets and produce a separate-table o
 .venv/bin/python scripts/run_publisher_benchmarks.py \
   --output evaluation/runs/publisher-local-2026-12-03
 ```
+
+Run database integration tests before evaluation, or use a separate test database. The existing test fixtures temporarily activate test snapshots in their configured database; running them concurrently will invalidate the benchmark's fixed-snapshot guard.

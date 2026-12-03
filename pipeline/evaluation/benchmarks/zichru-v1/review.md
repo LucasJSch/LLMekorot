@@ -2,7 +2,7 @@
 
 Publicly indexed 5786–5787 quiz files observed by 2026-12-03; not a claim of complete publisher archive
 
-154 retained questions; 2845 publisher items audited.
+159 retained questions; 2845 publisher items audited.
 
 Publisher references are location labels, not verified exact answers. No answer-key location is appended to the retrieval query.
 
@@ -240,6 +240,15 @@ Publisher reference: **קידושין ב**
 
 Occurrences: 2
 
+## ZICHRU-review-quiz-chaye-sara-5786-25
+
+)ֹלא תִּקַח אִּשָּה לִּבְנִּי מִּבְנוֹת הַכְנַעֲנִּי (שם - נׇכְרִּית מְנָּלַן ָאמַר קְרָּא ֹלא תִּתְחַתֵן בָּם אַשְכַחְנָּא דְלָּא תָּפְסִּי בַּה קִּידּושֵי וְלָּדָּּה כְמוֹתָּּה מְנָּלַן ָאמַר רַבִּי יוֹחָּנָּן מִּשּום רשב"י דְָאמַר קְרָּא כִּי יָּסִּיר אֶּת בִּנְָך מֵַאחֲרַי בִּנְָך הַבָּא מִּיִּשְרְאֵלִּית קָּרּוי בִּנְָך וְאֵין בִּנְָך הַבָּא מִּן הַנׇכְרִּית קָּרּוי בִּנְָך אֶּלָּא בְנָּה (2)
+
+Publisher reference: **יבמות כג, קידושין סח**
+[Zichru](https://files.zichru.com/files/review-quiz-chaye-sara-5786.pdf) — item 25
+
+Occurrences: 1
+
 ## ZICHRU-review-quiz-chaye-sara-5786-27
 
 שם - ר"מ אוֹמֵר כׇל תְנַאי שֶּאֵינוֹ כִּתְנַאי בְנֵי ּגָּד ּובְנֵי רְאּובֵן אֵינוֹ תְנַאי
@@ -257,6 +266,15 @@ Publisher reference: **יבמות נ**
 [Zichru](https://files.zichru.com/files/review-quiz-chaye-sara-5786.pdf) — item 43
 
 Occurrences: 2
+
+## ZICHRU-review-quiz-chayei-sara-5787-26
+
+)ֹלא תִּקַח אִּשָּה לִּבְנִּי מִּבְנוֹת הַכְנַעֲנִּי (שם - נׇכְרִּית מְנָּלַן ָאמַר קְרָּא ֹלא תִּתְחַתֵן בָּם אַשְכַחְנָּא דְלָּא תָּפְסִּי בַּה קִּידּושֵי וְלָּדָּּה כְמוֹתָּּה מְנָּלַן ָאמַר ר' יוֹחָּנָּן מִּשּום רשב"י דְָאמַר קְרָּא כִּי יָּסִּיר אֶּת בִּנְָך מֵַאחֲרַי בִּנְָך הַבָּא מִּיִּשְרְאֵלִּית קָּרּוי בִּנְָך וְאֵי( ן בִּנְָך הַבָּא מִּן הַנׇכְרִּית קָּרּוי בִּנְָך אֶּּלָּא בְנָּה2)
+
+Publisher reference: **יבמות כג, קידושין סח**
+[Zichru](https://files.zichru.com/files/review-quiz-chayei-sara-5787.pdf) — item 26
+
+Occurrences: 1
 
 ## ZICHRU-review-quiz-chukas-balak-5786-34
 
@@ -347,6 +365,15 @@ Publisher reference: **קידושין לב**
 [Zichru](https://files.zichru.com/files/review-quiz-haazinu-5786.pdf) — item 16
 
 Occurrences: 2
+
+## ZICHRU-review-quiz-haazinu-5786-50
+
+)בְנֵי נֵכָּר (שם, מה - בִנְָך מִיִשְרְאֵלִית קָּרּוי בִנְָך וְאֵין בִנְָך הַבָּא מִן הַגוֹיָּה קָּרּוי בִנְָך אֶׁלָּא בְנָּה
+
+Publisher reference: **יבמות כג**
+[Zichru](https://files.zichru.com/files/review-quiz-haazinu-5786.pdf) — item 50
+
+Occurrences: 1
 
 ## ZICHRU-review-quiz-ki-savo-5786-3
 
@@ -699,6 +726,15 @@ Publisher reference: **קידושין עז**
 
 Occurrences: 1
 
+## ZICHRU-review-quiz-pinchas-5786-6
+
+שם - רשב"י אוֹמֵר גִּּיוֹרֶּת פְחּותָה מִּבַת ג' שָנִּים וְיוֹם א' כְשֵרָה לַכְהּונָה שֶּנֶּאֱ' וְכֹל הַטַף בַנָשִּים הַחֲי ּו לָכֶּם וַהֲֹלא פִּינְחָס הָיָה עִּמָהֶּם וְרַבָנַן ( הַחֲיּו לָכֶּם לַעֲבָדִּים וְלִּשְפָחוֹת2 )
+
+Publisher reference: **יבמות ס, קידושין עח**
+[Zichru](https://files.zichru.com/files/review-quiz-pinchas-5786.pdf) — item 6
+
+Occurrences: 1
+
 ## ZICHRU-review-quiz-pinchas-5786-23
 
 שם - וַיְבַקֵש דָוִּד אֶּת פְנֵי ה׳ מַאי הִּיא ָאמַר ר"ל שֶּשַָאל בְאּורִּים וְתּומִּים...וַּיֹאמֶּר ה׳ אֶּל שָאּול וְאֶּל בֵית הַדָמִּים עַל אֲשֶּר הֵמִּית הַגִּבְעוֹנִּים 'אֶּל שָאּול שֶֹּּלא נִּסְפַד כַהֲלָכָה וכו
@@ -788,6 +824,15 @@ Publisher reference: **קידושין מ**
 [Zichru](https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf) — item 47
 
 Occurrences: 1
+
+## ZICHRU-review-quiz-shabbos-chm-sukkos-5786-50
+
+)וְּאִזֵן וְּחִקֵר תִקֵן מְּׁשָלִים הַרְּבֵה (יב,ט - רֶמֶז לִׁשְּנִיוֹת מה"ת...רַב יְּהּודָה ָאמַר מֵהָכָא וְּאִזֵן וְּחִקֵר תִקֵן מְּׁשָלִים הַרְּבֵה
+
+Publisher reference: **יבמות כא**
+[Zichru](https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf) — item 50
+
+Occurrences: 2
 
 ## ZICHRU-review-quiz-shavuos-5786-21
 

@@ -43,8 +43,15 @@ def zichru_items(path):
     prompts, answers = records[:split],records[split:]
     if [n for n,_ in prompts]!=list(map(str,range(1,split+1))) or [n for n,_ in answers]!=[n for n,_ in prompts]:
         raise ValueError('PDF reading order ambiguous')
-    return [{'locator':n,'question':whitespace(prompt), 'publisher_reference':whitespace(answer)}
-            for (n,prompt),(_,answer) in zip(prompts,answers)]
+    rows=[]
+    for (n,prompt),(_,answer) in zip(prompts,answers):
+        raw=whitespace(answer)
+        reference=re.sub(r'\s+(?:פיסק!א טבא|מועדים לשמחה!|חג שמח!)$', '',raw)
+        row={'locator':n,'question':whitespace(prompt),'publisher_reference':reference}
+        if reference!=raw:
+            row.update(extraction_note='Detached trailing holiday greeting from final answer-key cell',raw_answer_extraction=raw)
+        rows.append(row)
+    return rows
 
 
 COMMENTARY = re.compile(r'רש["״\u05f4]י|תוס[\'׳’]|תוספות|רמב["״]ם|רמב["״]ן|רשב["״]א|ריטב["״]א|מהרש["״]א')
@@ -65,6 +72,4 @@ def classify_zichru(row):
         tractate=next(t for t,(h,_) in TRACTATES.items() if h==match[1])
         try: locations.append(parse_location(tractate,match[2]))
         except ValueError: return [],'ambiguous_reference'
-    if len({x['tractate'] for x in locations})>1:
-        return [], 'mixed_tractate_reference_requires_review'
     return locations,None
