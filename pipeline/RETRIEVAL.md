@@ -32,6 +32,12 @@ See the [comparison report](evaluation/runs/parent-child-local/report.md),
 [description review packet](retrieval-data/descriptions.md). Build timings,
 memory measurements, environment, and API smoke evidence accompany the report.
 
+The [BGE-M3 failure review](evaluation/runs/parent-child-local/bge-m3/failures/report.md)
+details all 22 combined Hit@8 misses, with proposed Hebrew answers, labelled
+supporting excerpts, published-answer links, and the actual top-eight passages.
+These answers and labels await human review; valid unlabelled alternatives may
+exist. The report compares direct/hierarchy ranks without changing benchmark scores.
+
 ## Setup
 
 Run from `pipeline/`, with Python 3.10+ and a working NVIDIA driver:
