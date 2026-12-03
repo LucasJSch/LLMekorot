@@ -35,7 +35,7 @@ def main():
     lines=['# Separate retrieval benchmarks','',
            'These are different tasks and gold-label types. Scores are not pooled or directly interchangeable. The legacy benchmark remains unchanged.','',
            '## Legacy 72-question development benchmark','',
-           '[Expanded historical report](../parent-child-local/report.md). Gold: manually authored expected source IDs and exact excerpts, awaiting user review.','',
+           '[Expanded historical report](../parent-child-local/report.md). Gold: assistant-authored expected source IDs and exact excerpts, awaiting user review.','',
            '| Model | Direct Hit@8 | Hierarchy Hit@8 | Combined Hit@8 |','|---|---:|---:|---:|']
     legacy=json.loads((ROOT/'runs/parent-child-local/results.json').read_text())
     for model in builds:

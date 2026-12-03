@@ -27,7 +27,7 @@ Schema v3 uses inclusive normalized Bavli amud intervals, with `2*daf` for amud 
 - The lexical baseline applies the same rule to returned matched source segments.
 - Exact answer and supporting-excerpt metrics are **N/A**, because publisher page labels do not establish exact supporting passages.
 
-All queries use their extracted wording without filters, routing, rewriting, or answer-key text. Existing active embeddings, sugya descriptions, fusion settings, and parent/child limits remain fixed. Hierarchy searches Bavli sugyot; direct and combined retain the existing all-corpus scope. Scores must not be pooled with legacy exact-evidence metrics or between these two task types.
+All queries use their extracted wording without filters, routing, rewriting, or answer-key text. Existing active embeddings, sugya descriptions, fusion settings, and parent/child limits remain fixed. Hierarchy searches Bavli sugyot; direct and combined retain the existing all-corpus scope. Scores must not be pooled with legacy exact-evidence metrics or between these two task types. An equivalent standalone Mishnah or Tosefta passage does not satisfy a publisher's Bavli page label; inspect such misses before treating them as failures to find useful sources. Every question has equal weight, so the larger Yevamot portion contributes more to Chidon's overall score; per-tractate scores are retained in the run JSON.
 
 ## Reproduce
 

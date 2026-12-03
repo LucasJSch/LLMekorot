@@ -109,8 +109,10 @@ rulings. No `/api/ask` implementation is available yet.
   Each build contains 5,615 source-passage and description records.
 - Evaluated all nine model/strategy combinations against 72 Hebrew questions.
 - Expanded the comparison report to show actual retrieved source text.
+- Added 764 Chidon and 159 Zichru publisher-location questions, and completed
+  18 model/strategy runs plus two lexical baselines with separate reports.
 
-Current development results:
+Original 72-question development results:
 
 | Model | Direct Hit@8 | Hierarchy Hit@8 | Combined Hit@8 |
 |---|---:|---:|---:|
@@ -133,10 +135,19 @@ corpus-wide quality claims. Description source-reference checks passed, but
 spot checks found inaccurate interpretations. These annotations remain
 **unreviewed** and should not be treated as study explanations.
 
+Two additional [publisher-location benchmarks](pipeline/evaluation/benchmarks/README.md)
+now cover 764 Chidon Part A questions and 159 Zichru quotation prompts across
+Kiddushin and Yevamot. Original source files, extraction scripts, inclusion and
+exclusion audits, and generated review files are committed. Their scores check
+whether an actual returned child passage reaches a publisher-cited page or amud;
+they do not establish answer correctness and are kept separate from the older
+expected-source metrics. See the [separate benchmark comparisons](pipeline/evaluation/runs/publisher-local-2026-12-03/report.md).
+
 ### Next steps, in order
 
-1. **Review evaluation labels and retrieved results.** Check expected sources,
-   exact answering excerpts, and plausible results missing from the labels.
+1. **Review evaluation labels and retrieved results.** Inspect the new publisher-location
+   benchmarks and their extracted questions alongside original PDFs/HTML. For the
+   older benchmark, check exact answering excerpts and plausible missing sources.
    Keep this separate from corpus boundary/text QA.
 2. **Review and improve sugya descriptions.** Correct inaccurate summaries and
    topic labels, then rebuild versioned indexes and compare the effect.
@@ -163,6 +174,7 @@ spot checks found inaccurate interpretations. These annotations remain
 - [Retrieval setup, API usage, and benchmark commands](pipeline/RETRIEVAL.md)
 - [Expanded comparison report](pipeline/evaluation/runs/parent-child-local/report.md)
 - [Evaluation questions and review process](pipeline/evaluation/README.md)
+- [Chidon and Zichru benchmark data, audits, and scoring](pipeline/evaluation/benchmarks/README.md)
 - [Provisional sugya descriptions for review](pipeline/retrieval-data/descriptions.md)
 - [Corpus QA review packet](source-to-ingestion/data/corpus/qa/personal-reviewed-v2-2026-11-27/review.md)
 - [Longer-term application plan](pipeline/PLAN.md)
