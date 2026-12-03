@@ -1,0 +1,5082 @@
+{
+  "snapshot": "personal-reviewed-v2-2026-11-27",
+  "package_sha256": "f6b43d63a4126d80d876b15c281a5125f5036ef14a3fe1d9e59cc5f38c7d1661",
+  "language": "he",
+  "schema_version": 3,
+  "benchmark_id": "zichru",
+  "benchmark_version": 1,
+  "task_type": "quotation_location",
+  "package_path": "../../../../source-to-ingestion/data/corpus/ingestion/personal-reviewed-v2-2026-11-27/package.json",
+  "questions": [
+    {
+      "id": "ZICHRU-review-quiz-acharei-mos-kedoshim-5786-12",
+      "question": ")וְּרָּחַץ אֶּת בְּשָּרוֹ בַמַיִׁם (שם,כד - ֵהַכֹל מוֹדִׁים בְּלָּשוֹן לְּעִׁנְּיַן טּומְָּאה דְּגָּלּוי הּוא אֵצֶּל הַשֶּרֶּץ מ\"ט אֲשֶּר יִׁגַע בוֹ ָאמַר רַחֲמָּנָּא וְּהַאי נָּמ י בַר נְּגִׁיעָּה הּוא לְּעִׁנְּיַן טְּבִׁילָּה– ִׁכְּטָּמּון דָּמֵי מ\"ט וְּרָּחַץ בְּשָּרוֹ בְּמַי ם ָאמַר רַחֲמָּנָּא מָּה בְּשָּרוֹ מֵאַבָּרַאי– ַאף כֹל מֵאַבָּרַאי",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 50,
+          "end": 51,
+          "precision": "daf",
+          "publisher_ref": "כה"
+        }
+      ],
+      "publisher_reference": "קידושין כה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf",
+        "source_id": "review-quiz-acharei-mos-kedoshim-5786",
+        "locator": "12",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-acharei-mos-kedoshim-5786",
+          "locator": "12",
+          "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-acharei-mos-kedoshim-5786-28",
+      "question": ")לְּגַלוֹת עֶּרְּוָּתָּּה עָּלֶּיהָּ (שם,יח - ֵלְּפִׁי שֶּנֶּאֱמַר יְּבָּמָּּה יָּבֹא עָּלֶּיהָּ שוֹמֵעַ אֲנִׁי אֲפִׁי' בְּא' מִׁכׇל עֲרָּיוֹת הָּאֲמּורוֹת בַּתוֹרָּה הַכָּתּוב מְּדַב ר נֶּאֱמַר כָּאן עָּלֶּיהָּ וְּנֶּאֱמַר לְּהַלָּן עָּלֶּיהָּ מָּה לְּהַלָּן בִׁמְּקוֹם מִׁצְּוָּה ַאף כָּאן בִׁמְּקוֹם מִׁצְּוָּה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 6,
+          "end": 7,
+          "precision": "daf",
+          "publisher_ref": "ג"
+        }
+      ],
+      "publisher_reference": "יבמות ג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf",
+        "source_id": "review-quiz-acharei-mos-kedoshim-5786",
+        "locator": "28",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-acharei-mos-kedoshim-5786",
+          "locator": "28",
+          "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-acharei-mos-kedoshim-5786-29",
+      "question": ")לִׁצְּרֹר (שם - עֶּרְּוָּה ל\"צ קְּרָּא דְּאֵין עֲשֵה דוֹחֶּה ל\"ת שֶּּיֵש בוֹ כָּרֵת כִׁי אִׁיצְּטְּרִׁיְך קְּרָּא לְּמֵיסַר צָּרָּה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 16,
+          "end": 17,
+          "precision": "daf",
+          "publisher_ref": "ח"
+        }
+      ],
+      "publisher_reference": "יבמות ח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf",
+        "source_id": "review-quiz-acharei-mos-kedoshim-5786",
+        "locator": "29",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-acharei-mos-kedoshim-5786",
+          "locator": "29",
+          "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-acharei-mos-kedoshim-5786-34",
+      "question": "שם - ֹוְּגָּלּוי וְּיָּדּועַ לִׁפְּנֵי מִׁי שֶָּאמַר וְּהָּיָּה הָּעוֹלָּם שֶּהַבֵן מִׁתְּיָּירֵא מֵָאבִׁיו יוֹתֵר מֵאִׁמוֹ מִׁפְּנֵי שֶּמְּלַמְּדו ּתוֹרָּה לְּפִׁיכְָּך הִׁקְּדִׁים הקב\"ה מוֹרָּא הָּאֵם לְּמוֹרָּא הָָּאב",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 62,
+          "end": 63,
+          "precision": "daf",
+          "publisher_ref": "לא"
+        }
+      ],
+      "publisher_reference": "קידושין לא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf",
+        "source_id": "review-quiz-acharei-mos-kedoshim-5786",
+        "locator": "34",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-acharei-mos-kedoshim-5786",
+          "locator": "34",
+          "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-acharei-mos-kedoshim-5786-57",
+      "question": ")אֶּת מְּקֹרָּּה הֶּעֱרָּה (שם,יח - מִׁנַיִׁן לְּהַעֲרָָּאה מה\"ת",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 108,
+          "end": 109,
+          "precision": "daf",
+          "publisher_ref": "נד"
+        }
+      ],
+      "publisher_reference": "יבמות נד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf",
+        "source_id": "review-quiz-acharei-mos-kedoshim-5786",
+        "locator": "57",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-acharei-mos-kedoshim-5786",
+          "locator": "57",
+          "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bamidbar-5786-3",
+      "question": "שם - בָאּוּמוֹת הַלְֵך ַאחַר הַזָכָר נִתְׂגַיְׂירּו הַלְֵך ַאחַר הַפָגּום ׁשֶבִׁשְׂנֵיהֶם",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 134,
+          "end": 135,
+          "precision": "daf",
+          "publisher_ref": "סז"
+        }
+      ],
+      "publisher_reference": "קידושין סז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bamidbar-5786.pdf",
+        "source_id": "review-quiz-bamidbar-5786",
+        "locator": "3",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bamidbar-5786",
+          "locator": "3",
+          "url": "https://files.zichru.com/files/review-quiz-bamidbar-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bamidbar-5786-6",
+      "question": ")מִבֶן עֶשְֹׂרִים ׁשָנָה וָמַעְׂלָה (שם,ג - ְׂאֵיזֶהּו סְׂרִיס חַּמָה כׇּל ׁשֶהּוא בֶן כ' וְֹׂלא הֵבִיא ב' שְׂעָרוֹת וַאֲפִי' הֵבִיא לְַׂאחַר מִכָאן הֲרֵי הּוא כְׂסָרִיס ל כׇּל דְׂבָרָיו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 160,
+          "end": 161,
+          "precision": "daf",
+          "publisher_ref": "פ"
+        }
+      ],
+      "publisher_reference": "יבמות פ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bamidbar-5786.pdf",
+        "source_id": "review-quiz-bamidbar-5786",
+        "locator": "6",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bamidbar-5786",
+          "locator": "6",
+          "url": "https://files.zichru.com/files/review-quiz-bamidbar-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bamidbar-5786-18",
+      "question": ")וַיִתְׂיַלְׂדּו עַל מִׁשְׂפְׂחֹתָם לְׂבֵית אֲבֹתָם (שם,יח - בִנְָׂך מִיִשְׂרְׂאֵלִית קָרּוי בִנְָׂך וְׂאֵין בִנְָׂך הַבָא מִן הַגוֹיָה קָרּוי בִנְָׂך אֶלָא בְׂנָּה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 46,
+          "end": 47,
+          "precision": "daf",
+          "publisher_ref": "כג"
+        }
+      ],
+      "publisher_reference": "יבמות כג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bamidbar-5786.pdf",
+        "source_id": "review-quiz-bamidbar-5786",
+        "locator": "18",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bamidbar-5786",
+          "locator": "18",
+          "url": "https://files.zichru.com/files/review-quiz-bamidbar-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bamidbar-5786-25",
+      "question": ")ּובָנִים ֹלא הָיּו לָהֶם (ג,ד - 'כׇּל מִי ׁשֶאֵין עוֹסֵק בִפְׂרִיָה ּורְׂבִיָה כְׂאִילּו ׁשוֹפְֵך דָמִים וכו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 126,
+          "end": 127,
+          "precision": "daf",
+          "publisher_ref": "סג"
+        }
+      ],
+      "publisher_reference": "יבמות סג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bamidbar-5786.pdf",
+        "source_id": "review-quiz-bamidbar-5786",
+        "locator": "25",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bamidbar-5786",
+          "locator": "25",
+          "url": "https://files.zichru.com/files/review-quiz-bamidbar-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-behaalosecha-5786-38",
+      "question": "שם - ִמִפְּנֵי שֵיבָה תָקּום יָכוֹל אֲפִי' מִפְּנֵי זָקֵן אַשְּמַאי ת\"ל זָקֵן וְּאֵין זָקֵן אֶׁלָא חָכָם שֶּׁנֶׁאֱ' אֶׁסְּפָה לִי ש בְּעִים אִיש מִזִקְּנֵי יִשְּרָאֵל",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 64,
+          "end": 65,
+          "precision": "daf",
+          "publisher_ref": "לב"
+        }
+      ],
+      "publisher_reference": "קידושין לב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-behaalosecha-5786.pdf",
+        "source_id": "review-quiz-behaalosecha-5786",
+        "locator": "38",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-behaalosecha-5786",
+          "locator": "38",
+          "url": "https://files.zichru.com/files/review-quiz-behaalosecha-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-behar-bechukosai-5786-19",
+      "question": "שם - הַמוֹכֵר בַיִת בְּבָתֵי עָרֵי חוֹמָה נִגְָּאל לִקְּרוֹבִים אוֹ אֵין נִגְָּאל לִקְּרוֹבִים",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 42,
+          "end": 43,
+          "precision": "daf",
+          "publisher_ref": "כא"
+        }
+      ],
+      "publisher_reference": "קידושין כא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-behar-bechukosai-5786.pdf",
+        "source_id": "review-quiz-behar-bechukosai-5786",
+        "locator": "19",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-behar-bechukosai-5786",
+          "locator": "19",
+          "url": "https://files.zichru.com/files/review-quiz-behar-bechukosai-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-behar-bechukosai-5786-26",
+      "question": ")אֶת שַבְּתֹתַי תִשְּמֹרּו ּומִקְּדָשִי תִירָאּו (שם,ב - יָכוֹל יְּהֵא בִנְּיַן בֵית הַמִקְּדָש דוֹחֶה שַבָת",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 12,
+          "end": 13,
+          "precision": "daf",
+          "publisher_ref": "ו"
+        }
+      ],
+      "publisher_reference": "יבמות ו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-behar-bechukosai-5786.pdf",
+        "source_id": "review-quiz-behar-bechukosai-5786",
+        "locator": "26",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-behar-bechukosai-5786",
+          "locator": "26",
+          "url": "https://files.zichru.com/files/review-quiz-behar-bechukosai-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-behar-bechukosai-5786-34",
+      "question": ")וְּהִפְּרֵיתִי אֶתְּכֶם (שם,ט - 'ב\"ש אוֹמְּרִים זָכָר ּונְּקֵבָה וב\"ה אוֹמְּרִים אוֹ זָכָר אוֹ נְּקֵבָה וכו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 124,
+          "end": 125,
+          "precision": "daf",
+          "publisher_ref": "סב"
+        }
+      ],
+      "publisher_reference": "יבמות סב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-behar-bechukosai-5786.pdf",
+        "source_id": "review-quiz-behar-bechukosai-5786",
+        "locator": "34",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-behar-bechukosai-5786",
+          "locator": "34",
+          "url": "https://files.zichru.com/files/review-quiz-behar-bechukosai-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-behar-bechukosai-5786-37",
+      "question": ")וְּאִם בְּחֻׁקֹתַי תִמְָּאסּו (שם,טו - ֹר\"מ אוֹמֵר כׇל תְּנַאי שֶאֵינוֹ כִתְּנַאי בְּנֵי גָד ּובְּנֵי רְּאּובֵן אֵינוֹ תְּנַאי...רַבִי חֲנִינָא בֶן גַמְּלִיאֵל או מֵר צָרִיְך הַדָבָר לְּאוֹמְּרוֹ...אֶלָא לְּרַבִי חֲנִינָא בֶן גַמְּלִיאֵל ל\"ל אִצְּטְּרִיְך סד\"א אִם בְּחֻׁקֹתַי תֵלֵכּו בְּרָכָה אִם בְּחֻׁקֹתַי תִמְָּאסּו ֹלא בְּרָכָה וְֹּלא קְּלָלָה קמ\"ל",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 122,
+          "end": 123,
+          "precision": "daf",
+          "publisher_ref": "סא"
+        }
+      ],
+      "publisher_reference": "קידושין סא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-behar-bechukosai-5786.pdf",
+        "source_id": "review-quiz-behar-bechukosai-5786",
+        "locator": "37",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-behar-bechukosai-5786",
+          "locator": "37",
+          "url": "https://files.zichru.com/files/review-quiz-behar-bechukosai-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bereishis-5786-25",
+      "question": ")ּומִׁלְּאּו אֶׁת הָָּארֶׁץ וְּכִׁבְּשֻׁהָּ (שם - אִׁיש דַרְּכוֹ לְּכַבֵש וְּאֵין אִׁשָּה דַרְּכָּה לְּכַבֵש",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 130,
+          "end": 131,
+          "precision": "daf",
+          "publisher_ref": "סה"
+        }
+      ],
+      "publisher_reference": "יבמות סה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bereishis-5786.pdf",
+        "source_id": "review-quiz-bereishis-5786",
+        "locator": "25",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bereishis-5786",
+          "locator": "25",
+          "url": "https://files.zichru.com/files/review-quiz-bereishis-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-breishis-5787",
+          "locator": "22",
+          "url": "https://files.zichru.com/files/review-quiz-breishis-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bereishis-5786-35",
+      "question": ")אֶׁע שֶׁה לוֹ עֵזֶׁר כְּנֶׁגְּדוֹ (שם,יח - ְּבַמָּה אִׁשָּה עוֹזַרְּתוֹ לָָּאדָּם א\"ל [אליהו] ָאדָּם מֵבִׁיא חִׁיטִׁין חִׁיטִׁין כוֹסֵס פִׁשְּתָּן פִׁשְּתָּן לוֹבֵש ֹלא נִׁמ צֵאת מְּאִׁירָּה עֵינָּיו ּומַעֲמִׁידָּתוֹ עַל רַגְּלָּיו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 126,
+          "end": 127,
+          "precision": "daf",
+          "publisher_ref": "סג"
+        }
+      ],
+      "publisher_reference": "יבמות סג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bereishis-5786.pdf",
+        "source_id": "review-quiz-bereishis-5786",
+        "locator": "35",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bereishis-5786",
+          "locator": "35",
+          "url": "https://files.zichru.com/files/review-quiz-bereishis-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-breishis-5787",
+          "locator": "30",
+          "url": "https://files.zichru.com/files/review-quiz-breishis-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bereishis-5786-41",
+      "question": ")יָּדַע אֶׁת חַּוָּה אִׁשְּתוֹ (ד,א - ַּובְּבִׁיָאה מְּנָּא לַן ָאמַר רַבִׁי אֲבָּהּו ָאמַר רַבִׁי יוֹחָּנָּן דְָּאמַר קְּרָּא בְּעֻׁלַת בַעַל מְּלַמֵד שֶׁנַעֲשֶׁה לָּה ב עַל ע\"י בְּעִׁילָּה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 18,
+          "end": 19,
+          "precision": "daf",
+          "publisher_ref": "ט"
+        }
+      ],
+      "publisher_reference": "קידושין ט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bereishis-5786.pdf",
+        "source_id": "review-quiz-bereishis-5786",
+        "locator": "41",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bereishis-5786",
+          "locator": "41",
+          "url": "https://files.zichru.com/files/review-quiz-bereishis-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-breishis-5787",
+          "locator": "36",
+          "url": "https://files.zichru.com/files/review-quiz-breishis-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bereishis-5786-42",
+      "question": "שם - אִׁיבַעְּיָּא לְּהּו תְּחִׁילַת בִׁיָאה קוֹנָּה אוֹ סוֹף בִׁיָאה קוֹנָּה נ\"מ כְּגוֹן שֶׁהֶׁע רָּה בָּּה ּופָּשְּטָּה יָּדָּּה וְּקִׁבְּלָּה קִׁדּושִׁין מֵַאחֵר",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 20,
+          "end": 21,
+          "precision": "daf",
+          "publisher_ref": "י"
+        }
+      ],
+      "publisher_reference": "קידושין י",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bereishis-5786.pdf",
+        "source_id": "review-quiz-bereishis-5786",
+        "locator": "42",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bereishis-5786",
+          "locator": "42",
+          "url": "https://files.zichru.com/files/review-quiz-bereishis-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-beshalach-5786-2",
+      "question": ")וַה' הֹלְֵך לִּפְנֵיהֶׁם (שם,כא - ְא\"ר מַתְנָה א\"ר חִּסְּדָא הָָאב שֶׁמָחַל עַל כְבוֹדוֹ כְבוֹדוֹ מָחּול הָרַב שֶׁמָחַל עַל כְבוֹדוֹ אֵין כְבוֹדוֹ מָחּול ו רַ' יוֹסֵף ִָּאמַר אֲפִּי' הָרַב שֶׁמָחַל עַל כְבוֹדוֹ כְבוֹדוֹ מָחּול שֶׁנֶׁאֱמַר וַה׳ הֹלְֵך ל פְנֵיהֶׁם יוֹמָם",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 64,
+          "end": 65,
+          "precision": "daf",
+          "publisher_ref": "לב"
+        }
+      ],
+      "publisher_reference": "קידושין לב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-beshalach-5786.pdf",
+        "source_id": "review-quiz-beshalach-5786",
+        "locator": "2",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-beshalach-5786",
+          "locator": "2",
+          "url": "https://files.zichru.com/files/review-quiz-beshalach-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-beshalach-5786-9",
+      "question": ")בְתוְֹך הַיָם (שם,יד - נָפַל לַמַיִּם בֵין שֶׁיֵש לָהֶׁם סוֹף בֵין שֶׁאֵין לָהֶׁם סוֹף אִּשְתוֹ אֲסּורָה ּדִּבְרֵי ר\"מ וחכ\"א מַיִּם שֶׁיֵש לָהֶׁם סוֹף אִּשְתוֹ מּותֶׁרֶׁת וְשֶׁאֵין לָהֶׁם סוֹף אִּשְתוֹ אֲסּורָה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 242,
+          "end": 243,
+          "precision": "daf",
+          "publisher_ref": "קכא"
+        }
+      ],
+      "publisher_reference": "יבמות קכא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-beshalach-5786.pdf",
+        "source_id": "review-quiz-beshalach-5786",
+        "locator": "9",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-beshalach-5786",
+          "locator": "9",
+          "url": "https://files.zichru.com/files/review-quiz-beshalach-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-beshalach-5786-47",
+      "question": ")וַיָסַר אֵלֶׁיהָ הָאֹהֱלָה (שם,יח - ֹלא יִּתְיַיחֵד ָאדָם עִּם ב' נָשִּים אֲבָל אִּשָה א' מִּתְיַיחֶׁדֶׁת עִּם ב' אֲנָשִּים",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 160,
+          "end": 161,
+          "precision": "daf",
+          "publisher_ref": "פ"
+        }
+      ],
+      "publisher_reference": "קידושין פ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-beshalach-5786.pdf",
+        "source_id": "review-quiz-beshalach-5786",
+        "locator": "47",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-beshalach-5786",
+          "locator": "47",
+          "url": "https://files.zichru.com/files/review-quiz-beshalach-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bo-5786-1",
+      "question": ")תְּסַפֵּר בְּאׇזְּנֵּי בִנְָּך ּובֶן בִנְָּך (י,ב - ָוְּלִמַדְּתֶם אֹתָם אֶת בְּנֵּיכֶם אֵּין לִי אֶלָא בְּנֵּיכֶם בְּנֵּי בְּנֵּיכֶם מִנַיִן ת\"ל וְּהוֹדַעְּתָם לְּבָנֶיָך וְּלִבְּנֵּי ב נֶיָך...ָאמַר ריב\"ל כׇל הַמְּלַמֵּד אֶת בֶן בְּנוֹ תוֹרָה מַעֲלֶה עָלָיו הַכָת ּוב כְּאִילּו קִבְּלָּה מֵּהַר סִינַי",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 60,
+          "end": 61,
+          "precision": "daf",
+          "publisher_ref": "ל"
+        }
+      ],
+      "publisher_reference": "קידושין ל",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bo-5786.pdf",
+        "source_id": "review-quiz-bo-5786",
+        "locator": "1",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bo-5786",
+          "locator": "1",
+          "url": "https://files.zichru.com/files/review-quiz-bo-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bo-5786-2",
+      "question": ")וְּכִסָה אֶת עֵּין הָָארֶץ (שם,ה - מָכַר לוֹ י' שָדוֹת בְּי' מְּדִינוֹת כֵּיוָן שֶהֶחְּזִיק בְּא' מֵּהֶן קָנָה אֶת כּולָן...סַדָנָא דְַּארְּעָא חַד הּוא",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 54,
+          "end": 55,
+          "precision": "daf",
+          "publisher_ref": "כז"
+        }
+      ],
+      "publisher_reference": "קידושין כז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bo-5786.pdf",
+        "source_id": "review-quiz-bo-5786",
+        "locator": "2",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bo-5786",
+          "locator": "2",
+          "url": "https://files.zichru.com/files/review-quiz-bo-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bo-5786-9",
+      "question": "שם - וְּכּולָם (החכם והמביא גט והמעיד באשה להשיאה) שֶהָיּו לָהֶם נָשִים ּומֵּתּו מּותָרוֹת לִינָשֵּא לָהֶם",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 52,
+          "end": 53,
+          "precision": "daf",
+          "publisher_ref": "כו"
+        }
+      ],
+      "publisher_reference": "יבמות כו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bo-5786.pdf",
+        "source_id": "review-quiz-bo-5786",
+        "locator": "9",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bo-5786",
+          "locator": "9",
+          "url": "https://files.zichru.com/files/review-quiz-bo-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-bo-5786-40",
+      "question": ")כׇל בְּכוֹר בְּאֶרֶץ מִצְּרַיִם (שם,כט - יַכִיר יַכִירֶנּו לַאֲחֵּרִים מִכָאן ָאמַר ר\"י נֶאֱמָן ָאדָם לוֹמַר זֶה בְּנִי בְּכוֹר",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 156,
+          "end": 157,
+          "precision": "daf",
+          "publisher_ref": "עח"
+        }
+      ],
+      "publisher_reference": "קידושין עח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-bo-5786.pdf",
+        "source_id": "review-quiz-bo-5786",
+        "locator": "40",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-bo-5786",
+          "locator": "40",
+          "url": "https://files.zichru.com/files/review-quiz-bo-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-chaye-sara-5786-14",
+      "question": ")קַח מִּמֶּנִּי (שם,יג - ַוְכֶּסֶּף מנ\"ל ּגָּמַר קִּיחָּה קִּיחָּה מִּשְדֵה עֶּפְרוֹן כְתִּיב הָּכָּא כִּי יִּקַח אִּיש אִּשָּה ּוכְתִּיב הָּתָּם נָּתַתִּי כֶּסֶּף ה שָּדֶּה קַח מִּמֶּנִּי",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 4,
+          "end": 5,
+          "precision": "daf",
+          "publisher_ref": "ב"
+        }
+      ],
+      "publisher_reference": "קידושין ב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-chaye-sara-5786.pdf",
+        "source_id": "review-quiz-chaye-sara-5786",
+        "locator": "14",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-chaye-sara-5786",
+          "locator": "14",
+          "url": "https://files.zichru.com/files/review-quiz-chaye-sara-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-chayei-sara-5787",
+          "locator": "15",
+          "url": "https://files.zichru.com/files/review-quiz-chayei-sara-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-chaye-sara-5786-27",
+      "question": "שם - ר\"מ אוֹמֵר כׇל תְנַאי שֶּאֵינוֹ כִּתְנַאי בְנֵי ּגָּד ּובְנֵי רְאּובֵן אֵינוֹ תְנַאי",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 122,
+          "end": 123,
+          "precision": "daf",
+          "publisher_ref": "סא"
+        }
+      ],
+      "publisher_reference": "קידושין סא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-chaye-sara-5786.pdf",
+        "source_id": "review-quiz-chaye-sara-5786",
+        "locator": "27",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-chaye-sara-5786",
+          "locator": "27",
+          "url": "https://files.zichru.com/files/review-quiz-chaye-sara-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-chaye-sara-5786-43",
+      "question": ")בְשֵיבָּה טוֹבָּה זָּקֵן וְשָּבֵעַ (שם,ח - ִּאֶּת מִּסְּפַר יָּמֶּיָך אֲמַלֵא אֵלּו ב' דוֹרוֹת זָּכָּה מַשְלִּימִּין לוֹ ֹלא זָּכָּה ּפוֹחֲתִּין לוֹ דִּבְרֵי ר\"ע וחכ\"א זָּכָּה מוֹס יפִּים ֹלוֹ ֹלא זָּכָּה ּפוֹחֲתִּין לו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 100,
+          "end": 101,
+          "precision": "daf",
+          "publisher_ref": "נ"
+        }
+      ],
+      "publisher_reference": "יבמות נ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-chaye-sara-5786.pdf",
+        "source_id": "review-quiz-chaye-sara-5786",
+        "locator": "43",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-chaye-sara-5786",
+          "locator": "43",
+          "url": "https://files.zichru.com/files/review-quiz-chaye-sara-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-chayei-sara-5787",
+          "locator": "43",
+          "url": "https://files.zichru.com/files/review-quiz-chayei-sara-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-chukas-balak-5786-34",
+      "question": ")וַיִׁשְלַח מַלְָאכִים (שם,ה - ָהָאוֹמֵר לָאִשָה הֲרֵי אַתְ מְקּודֶׁשֶת לִי ע\"מ ׁשֶאֲדַבֵר עָלַיְִך לַשִלְטוֹן וְאֶעֱשֶה עִמִָך כְפוֹעֵל דִבֵר ע לֶיהָ לַשִלְטוֹן וְעָשָה עִמָּה כְפוֹעֵל מְקּודֶׁשֶת וְאִם לָאו אֵינָּה מְקּודֶׁשֶת",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 126,
+          "end": 127,
+          "precision": "daf",
+          "publisher_ref": "סג"
+        }
+      ],
+      "publisher_reference": "קידושין סג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-chukas-balak-5786.pdf",
+        "source_id": "review-quiz-chukas-balak-5786",
+        "locator": "34",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-chukas-balak-5786",
+          "locator": "34",
+          "url": "https://files.zichru.com/files/review-quiz-chukas-balak-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-chukas-balak-5786-54",
+      "question": "שם - רְׁשּות הַגָבוֹּהַ בְכֶסֶף ּורְׁשּות הַהֶדְיוֹט בַחֲזָקָה אֲמִירָתוֹ לְגָבוֹּהַ כִמְסִירָתוֹ לְהֶדְיוֹט",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 56,
+          "end": 57,
+          "precision": "daf",
+          "publisher_ref": "כח"
+        }
+      ],
+      "publisher_reference": "קידושין כח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-chukas-balak-5786.pdf",
+        "source_id": "review-quiz-chukas-balak-5786",
+        "locator": "54",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-chukas-balak-5786",
+          "locator": "54",
+          "url": "https://files.zichru.com/files/review-quiz-chukas-balak-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-chukas-balak-5786-56",
+      "question": ")וַיָחֶל הָעָם לִזְנוֹת (כה,א - 'זוֹנָה כִׁשְמָּה דִבְרֵי ר\"א ר\"ע אוֹמֵר זוֹנָה זוֹ מּופְקֶרֶת וכו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 122,
+          "end": 123,
+          "precision": "daf",
+          "publisher_ref": "סא"
+        }
+      ],
+      "publisher_reference": "יבמות סא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-chukas-balak-5786.pdf",
+        "source_id": "review-quiz-chukas-balak-5786",
+        "locator": "56",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-chukas-balak-5786",
+          "locator": "56",
+          "url": "https://files.zichru.com/files/review-quiz-chukas-balak-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-devarim-chazon-5786-14",
+      "question": "שם - הַּמַּשְכִלִים יַּזְהִרּו כְזֹהַּר הָרָקִיעַּ זֶּה דַּיָין שֶּדָן דִין אֱמֶּת לַּאֲמִתוֹ ּומַּצְדִיקֵי הָרַּבִים כַּכוֹכָבִי...ם לְעוֹלָם וָעֶּד אֵּלּו גַּבָאֵי צְדָקָה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 94,
+          "end": 95,
+          "precision": "daf",
+          "publisher_ref": "מז"
+        }
+      ],
+      "publisher_reference": "יבמות מז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-devarim-chazon-5786.pdf",
+        "source_id": "review-quiz-devarim-chazon-5786",
+        "locator": "14",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-devarim-chazon-5786",
+          "locator": "14",
+          "url": "https://files.zichru.com/files/review-quiz-devarim-chazon-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ekev-5786-3",
+      "question": "שם - ֶנָּׂשָּא אִשָּה וְשָּהָּה עִמָּּה י' שָּנִים וְֹלא יָּלְדָּה יוֹצִיא וְיִתֵן כְתּובָּה...לְלַמֶדְָך שֶאֵין יְשִיבַת חו\"ל עוֹל ה לוֹ מִן הַמִנְיָּן",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 128,
+          "end": 129,
+          "precision": "daf",
+          "publisher_ref": "סד"
+        }
+      ],
+      "publisher_reference": "יבמות סד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ekev-5786.pdf",
+        "source_id": "review-quiz-ekev-5786",
+        "locator": "3",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ekev-5786",
+          "locator": "3",
+          "url": "https://files.zichru.com/files/review-quiz-ekev-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ekev-5786-15",
+      "question": ")לָּדַעַת אֶת אֲשֶר בִלְבָּבְָך (שם - ָאמַר רָּבָּא הָּוֵי דְבָּרִים שֶבַלֵב ּודְבָּרִים שֶבַלֵב אֵינָּם דְבָּרִים מב\"ל...הָּאוֹמֵר לִשְלּוחוֹ הָּבֵא לִי מִן הַחַל וֹן אוֹ מִן הַדְלוֹסְקָּמָּא וְהֵבִיא לוֹ אע\"פ שֶָאמַר בעה\"ב ֹלא הָּיָּה לִי בְלִבִי אֶלָּא ע\"ז כֵיוָּן שֶהֵבִיא לוֹ מִזֶה בעה\"ב מָּעַל",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 100,
+          "end": 101,
+          "precision": "daf",
+          "publisher_ref": "נ"
+        }
+      ],
+      "publisher_reference": "קידושין נ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ekev-5786.pdf",
+        "source_id": "review-quiz-ekev-5786",
+        "locator": "15",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ekev-5786",
+          "locator": "15",
+          "url": "https://files.zichru.com/files/review-quiz-ekev-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ekev-5786-18",
+      "question": ")כַאֲשֶר יְיַסֵר אִיש אֶת בְנוֹ (שם,ה - בָּנִים אַתֶם לַה׳ א - ֹלקֵיכֶם בִזְמַן שֶאַתֶם נוֹהֲגִים מִנְהַג בָּנִים אַתֶם קְרּויִם בָּנִים אֵין אַתֶם נוֹהֲגִים מִנְהַג בָּנִים אֵין אַתֶם קְרּויִם בָּנִים דִבְרֵי ר\"י ר\"מ אוֹמֵר בֵין כְָּך ּובֵין כְָּך אַתֶם קְרּויִם בָּנִים",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 72,
+          "end": 73,
+          "precision": "daf",
+          "publisher_ref": "לו"
+        }
+      ],
+      "publisher_reference": "קידושין לו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ekev-5786.pdf",
+        "source_id": "review-quiz-ekev-5786",
+        "locator": "18",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ekev-5786",
+          "locator": "18",
+          "url": "https://files.zichru.com/files/review-quiz-ekev-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-haazinu-5786-12",
+      "question": "שם - כְשֵם שב\"ד מְנּוקִים בְצֶׁדֶׁק כְָּך ב\"ד מְנּוקִים מִכׇל מּום שֶׁנֶׁאֱמַר כֻּלְָּך יָּפָּה רַעְיָּתִי ּומּום אֵין בְָּך",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 202,
+          "end": 203,
+          "precision": "daf",
+          "publisher_ref": "קא"
+        }
+      ],
+      "publisher_reference": "יבמות קא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-haazinu-5786.pdf",
+        "source_id": "review-quiz-haazinu-5786",
+        "locator": "12",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-haazinu-5786",
+          "locator": "12",
+          "url": "https://files.zichru.com/files/review-quiz-haazinu-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-haazinu-shuva-5787",
+          "locator": "10",
+          "url": "https://files.zichru.com/files/review-quiz-haazinu-shuva-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-haazinu-5786-14",
+      "question": ")ָאבִיָך קָּנֶָׁך (שם - ִמָּה נִשְתַנָּה אֹזֶׁן מִכׇל אֵבָּרִים שֶׁבַגּוף ָאמַר הקב\"ה אֹזֶׁן שֶׁשָּמְעָּה קוֹלִי עַל הַר סִינַי בְשָּעָּה שֶָׁאמַרְת י כִי לִי בְנֵי יִשְרָּאֵל עֲבָּדִים ַוְֹלא עֲבָּדִים לַעֲבָּדִים וְהָּלְַך זֶׁה וְקָּנָּה ָאדוֹן לְעַצְמוֹ יֵרָּצ ע",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 44,
+          "end": 45,
+          "precision": "daf",
+          "publisher_ref": "כב"
+        }
+      ],
+      "publisher_reference": "קידושין כב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-haazinu-5786.pdf",
+        "source_id": "review-quiz-haazinu-5786",
+        "locator": "14",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-haazinu-5786",
+          "locator": "14",
+          "url": "https://files.zichru.com/files/review-quiz-haazinu-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-haazinu-shuva-5787",
+          "locator": "12",
+          "url": "https://files.zichru.com/files/review-quiz-haazinu-shuva-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-haazinu-5786-16",
+      "question": ")זְקֵנֶׁיָך וְיֹאמְרּו לְָּך (שם - מִפְנֵי שֵיבָּה תָּקּום יָּכוֹל אֲפִי' מִפְנֵי זָּקֵן אַשְמַאי ת\"ל זָּקֵן וְאֵין זָּקֵן אֶׁלָּא חָּכָּם",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 64,
+          "end": 65,
+          "precision": "daf",
+          "publisher_ref": "לב"
+        }
+      ],
+      "publisher_reference": "קידושין לב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-haazinu-5786.pdf",
+        "source_id": "review-quiz-haazinu-5786",
+        "locator": "16",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-haazinu-5786",
+          "locator": "16",
+          "url": "https://files.zichru.com/files/review-quiz-haazinu-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-haazinu-shuva-5787",
+          "locator": "14",
+          "url": "https://files.zichru.com/files/review-quiz-haazinu-shuva-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-savo-5786-3",
+      "question": "מֵׁרֵׁאשִּית כׇל פְרִּי הָאֲדָמָה (שם ,ב ) - יֵׁש בַּּמַּעֲשֵׁר ּובַּבִּכּורִּים משא\"כ בַּתְרּומָה שֶהַּּמַּעֲשֵׁר וְהַּבִּכּורִּים טְעּונִּין הֲבַָאת מָקוֹם ּוטְעּונִּין וִּידּוי וַּאֲסּורִּין לְאוֹנֵׁן ור \"ש מַּתִּיר",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 146,
+          "end": 147,
+          "precision": "daf",
+          "publisher_ref": "עג"
+        }
+      ],
+      "publisher_reference": "יבמות עג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-savo-5786.pdf",
+        "source_id": "review-quiz-ki-savo-5786",
+        "locator": "3",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-savo-5786",
+          "locator": "3",
+          "url": "https://files.zichru.com/files/review-quiz-ki-savo-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-savo-5786-14",
+      "question": ")ֹלא ָאכַּלְתִּי בְאֹנִּי מִּּמֶנּו (שם,יד - ָאִּי מָה פֶסַּח אוֹנֵׁן ָאסּור בוֹ ַאף תְרּומָה אוֹנֵׁן ָאסּור בָּה ָאמַּר רַּבִּי יוֹסֵׁי בַּר חֲנִּינָא ָאמַּר קְרָא וְכׇל זָר ז רּות ָאמַּרְתִּי לְָך וְֹלא אֲנִּינּות",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 140,
+          "end": 141,
+          "precision": "daf",
+          "publisher_ref": "ע"
+        }
+      ],
+      "publisher_reference": "יבמות ע",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-savo-5786.pdf",
+        "source_id": "review-quiz-ki-savo-5786",
+        "locator": "14",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-savo-5786",
+          "locator": "14",
+          "url": "https://files.zichru.com/files/review-quiz-ki-savo-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-savo-5786-29",
+      "question": ")גֵׁר יָתוֹם (שם,יט - ִּד\"ת נׇכְרִּי יוֹרֵׁש אֶת ָאבִּיו...גֵׁר אֶת הַּנׇכְר י אֵׁינוֹ מִּדִּבְרֵׁי תוֹרָה אֶלָא מִּדִּבְרֵׁי סוֹפְרִּים",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 34,
+          "end": 35,
+          "precision": "daf",
+          "publisher_ref": "יז"
+        }
+      ],
+      "publisher_reference": "קידושין יז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-savo-5786.pdf",
+        "source_id": "review-quiz-ki-savo-5786",
+        "locator": "29",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-savo-5786",
+          "locator": "29",
+          "url": "https://files.zichru.com/files/review-quiz-ki-savo-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-savo-5786-41",
+      "question": ")אִּשָה תְָארֵׁש (שם,ל - אִּיבַּעְיָא לְהּו בִּיָאה נִּשּואִּין עוֹשָה אוֹ אֵׁירּוסִּין עוֹשָה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 20,
+          "end": 21,
+          "precision": "daf",
+          "publisher_ref": "י"
+        }
+      ],
+      "publisher_reference": "קידושין י",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-savo-5786.pdf",
+        "source_id": "review-quiz-ki-savo-5786",
+        "locator": "41",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-savo-5786",
+          "locator": "41",
+          "url": "https://files.zichru.com/files/review-quiz-ki-savo-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-seitzei-5786-1-8",
+      "question": ")כִי אֶת הַּבְכֹר בֶן הַּשְנּוָאה יַּכִיר (שם,יז - ֶיַּכִיר יַּכִירֶנּו לַּאֲחֵרִים מִכָאן ָאמַּר ר\"י נֶאֱמָן ָאדָם לוֹמַּר זֶה בְנִי בְכוֹר ּוכְשֵם שֶנֶאֱמָן ָאדָם לוֹמַּר ז ה ֲבְנִי בְכוֹר כְָך נֶאֱמָן ָאדָם לוֹמַּר זֶה בֶן גְרּושָה וְזֶה בֶן ח לּוצָה וחכ\"א אֵינוֹ נֶאֱמָן",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 156,
+          "end": 157,
+          "precision": "daf",
+          "publisher_ref": "עח"
+        }
+      ],
+      "publisher_reference": "קידושין עח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-seitzei-5786-1.pdf",
+        "source_id": "review-quiz-ki-seitzei-5786-1",
+        "locator": "8",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-seitzei-5786-1",
+          "locator": "8",
+          "url": "https://files.zichru.com/files/review-quiz-ki-seitzei-5786-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-seitzei-5786-1-23",
+      "question": ")ֹלא תִלְבַּש שַּעַּטְנֵז (שם,יא - ל\"ת גְרֵידָא מְנָלַּן דְדָחֵי דִכְתִיב ֹלא תִלְבַּש שַּעַּטְנֵז גְדִלִים תַּעֲשֶה לְָך",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 8,
+          "end": 9,
+          "precision": "daf",
+          "publisher_ref": "ד"
+        }
+      ],
+      "publisher_reference": "יבמות ד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-seitzei-5786-1.pdf",
+        "source_id": "review-quiz-ki-seitzei-5786-1",
+        "locator": "23",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-seitzei-5786-1",
+          "locator": "23",
+          "url": "https://files.zichru.com/files/review-quiz-ki-seitzei-5786-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-seitzei-5786-1-28",
+      "question": ")אִשָה בְעֻלַּת בַּעַּל (שם,כב - ַּּובְבִיָאה מְנָא לַּן ָאמַּר רַּבִי אֲבָהּו ָאמַּר רַּבִי יוֹחָנָן דְָאמַּר קְרָא בְעֻלַּת בַּעַּל מְלַּמֵד שֶנַּעֲשֶה לָּה ב עַּל ע\"י בְעִילָה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 18,
+          "end": 19,
+          "precision": "daf",
+          "publisher_ref": "ט"
+        }
+      ],
+      "publisher_reference": "קידושין ט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-seitzei-5786-1.pdf",
+        "source_id": "review-quiz-ki-seitzei-5786-1",
+        "locator": "28",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-seitzei-5786-1",
+          "locator": "28",
+          "url": "https://files.zichru.com/files/review-quiz-ki-seitzei-5786-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-seitzei-5786-1-45",
+      "question": ")אֲשֶר תֵלֵד (שם,ו - צָרַּת ַאיְלוֹנִית אֲסּורָה שֶנֶאֱמַּר וְהָיָה הַּבְכוֹר אֲשֶר תֵלֵד פְרָט לַָאיְלוֹנִית שֶאֵינָּה יוֹלֶדֶת",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 24,
+          "end": 25,
+          "precision": "daf",
+          "publisher_ref": "יב"
+        }
+      ],
+      "publisher_reference": "יבמות יב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-seitzei-5786-1.pdf",
+        "source_id": "review-quiz-ki-seitzei-5786-1",
+        "locator": "45",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-seitzei-5786-1",
+          "locator": "45",
+          "url": "https://files.zichru.com/files/review-quiz-ki-seitzei-5786-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-tisa-para-5786-2c49-31",
+      "question": ")כֹל בְׁכוֹר בָּׂנֶיָך תִּפְׁדֶה (שם,כ - ְׁהּוא לִּפְׁדוֹת ּובְׁנוֹ לִּפְׁדוֹת הּוא קוֹדֵם לִּבְׁנוֹ ר\"י אוֹמֵר בְׁנוֹ קוֹדְׁמוֹ שֶזֶה מִּצְׁוָּׂתוֹ עַל ָאבִּיו וְׁזֶה מִּצְׁוַת ב נוֹ עָּׂלָּׂיו ָאמַר רַבִּי יִּרְׁמְׁיָּׂה הַכֹל מוֹדִּין כׇל הֵיכָּׂא דְׁלֵיכָּׂא אֶּלָּׂא ה' סְׁלָּׂעִּי ם הּוא קוֹדֵם לִּבְׁנוֹ מ\"ט מִּצְׁוָּׂה דְׁגּופֵיה עֲדִּיפָּׂא",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 58,
+          "end": 59,
+          "precision": "daf",
+          "publisher_ref": "כט"
+        }
+      ],
+      "publisher_reference": "קידושין כט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786-2c49.pdf",
+        "source_id": "review-quiz-ki-tisa-para-5786-2c49",
+        "locator": "31",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-tisa-para-5786-2c49",
+          "locator": "31",
+          "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786-2c49.pdf"
+        },
+        {
+          "source_id": "review-quiz-ki-tisa-para-5786",
+          "locator": "31",
+          "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-shabbos-chm-sukkos-5786",
+          "locator": "15",
+          "url": "https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-tisa-para-5786-2c49-38",
+      "question": ")ֹלא תְׁבַשֵל גְׁדִּי בַחֲלֵב אִּמוֹ (שם - ִּבָּׂשָּׂר בְׁחָּׂלָּׂב מְׁנָּׂלַן דְׁתָּׂנָּׂא דְׁבֵי רַבִּי יִּשְׁמָּׂעֵאל ֹלא תְׁבַשֵל גְׁדִּי בַחֲלֵב אִּמוֹ ג' פְׁעָּׂמִּים א' אִּיסּור אֲכ 'ילָּׂה וְׁא אִּיסּור הֲנָָּׂאה וְׁא' אִּיסּור בִּישּול",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 118,
+          "end": 119,
+          "precision": "daf",
+          "publisher_ref": "נט"
+        }
+      ],
+      "publisher_reference": "קידושין נט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786-2c49.pdf",
+        "source_id": "review-quiz-ki-tisa-para-5786-2c49",
+        "locator": "38",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-tisa-para-5786-2c49",
+          "locator": "38",
+          "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786-2c49.pdf"
+        },
+        {
+          "source_id": "review-quiz-ki-tisa-para-5786",
+          "locator": "38",
+          "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-ki-tisa-para-5786-2c49-41",
+      "question": ")זֹאת חֻקַת הַתוֹרָּׂה (במדבר יט,ב - ַכׇל הָּׂאוֹמֵר אֵין לוֹ אֶּלָּׂא תוֹרָּׂה אֵין לוֹ אֶּלָּׂא תוֹרָּׂה הָּׂא נָּׂמֵי פְׁשִּיטָּׂא אֶּלָּׂא דַאֲפִּי' תוֹרָּׂה אֵין לוֹ מ\"ט ָאמ ר ר\"פ ָָּׂאמַר קְׁרָּׂא וְׁלִּמַדְׁתֶם וַעֲשִּיתֶם כֹל שֶּיֶשְׁנוֹ בַעֲשִּּיָּׂה יֶשְׁנוֹ בִּלְׁמִּיד ה כֹל שֶאֵינוֹ בַעֲשִּּיָּׂה אֵינוֹ בִּלְׁמִּידָּׂה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 218,
+          "end": 219,
+          "precision": "daf",
+          "publisher_ref": "קט"
+        }
+      ],
+      "publisher_reference": "יבמות קט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786-2c49.pdf",
+        "source_id": "review-quiz-ki-tisa-para-5786-2c49",
+        "locator": "41",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-ki-tisa-para-5786-2c49",
+          "locator": "41",
+          "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786-2c49.pdf"
+        },
+        {
+          "source_id": "review-quiz-ki-tisa-para-5786",
+          "locator": "41",
+          "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-lech-lecha-5787-1",
+      "question": ")ּומִבֵּית ָאבִיָך (יב,א- ֵּי' יּוחֲסִים עָלּו מִבָבֶל כָהֲנֵּי לְוִיֵּי יִשְרְאֵּלִי חֲלָלֵּי גֵּירֵּי וַחֲרוֹרֵּי מַמְזֵּירֵּי נְתִינֵּי שְתּוקֵּי וַאֲסּופ י...וְאֵּּלּו הֵּם שְתּוקִי כֹל שֶהּוא מַכִיר אֶת אִּמוֹ וְאֵּינוֹ מַכִיר אֶת ָאבִיו",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 138,
+          "end": 139,
+          "precision": "daf",
+          "publisher_ref": "סט"
+        }
+      ],
+      "publisher_reference": "קידושין סט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf",
+        "source_id": "review-quiz-lech-lecha-5787",
+        "locator": "1",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-lech-lecha-5787",
+          "locator": "1",
+          "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-lech-lecha-5787-3",
+      "question": ")וְאֶת הַנֶפֶש אֲשֶר עָשּו בְחָרָן (שם - ַגֵּר שֶבָא לְהִתְגַיֵּיר בזה\"ז אוֹמְרִים לוֹ מָה רָאִיתָ שֶבָאתָ לְהִתְגַיֵּיר אִי אַתָה יוֹדֵּעַ שֶיִשְרָאֵּל בִזְמ ן הַזֶה דְוּויִים דְחּופִים סְחּופִים ּומְטוֹרָפִין וְיִסּורִין בָאִין עֲלֵּיהֶם",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 94,
+          "end": 95,
+          "precision": "daf",
+          "publisher_ref": "מז"
+        }
+      ],
+      "publisher_reference": "יבמות מז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf",
+        "source_id": "review-quiz-lech-lecha-5787",
+        "locator": "3",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-lech-lecha-5787",
+          "locator": "3",
+          "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-lech-lecha-5787-12",
+      "question": ")לָּמָה ֹלא הִגַדְתָ ּלִי כִי אִשְתְָך הִוא (שם,יח - הָאוֹמֵּר לְאִשָה קִדַשְתִיְך וְהִיא אוֹמֶרֶת ֹלא קִדַשְתַנִי הּוא ָאסּור בִקְרוֹבוֹתֶיהָ וְהִיא מּותֶרֶת בִקְרוֹבָיו הִיא אוֹמֶרֶת קִדַשְתַנִי וְהּוא אוֹמֵּר ֹלא קִדַשְתִיְך הּוא מּו תָר בִקְרוֹבוֹתֶיהָ וְהִיא אֲסּורָה בִקְרוֹבָיו",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 130,
+          "end": 131,
+          "precision": "daf",
+          "publisher_ref": "סה"
+        }
+      ],
+      "publisher_reference": "קידושין סה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf",
+        "source_id": "review-quiz-lech-lecha-5787",
+        "locator": "12",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-lech-lecha-5787",
+          "locator": "12",
+          "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-lech-lecha-5787-39",
+      "question": ")מִקֵּץ עֶשֶֹר שָנִים (טז,ג - נָשָא אִשָה וְשָהָה עִּמָה י' שָנִים וְֹלא יָלְדָה יוֹצִיא וְיִתֵּן כְתּובָה שֶּמָא ֹלא זָכָה לְהִבָנוֹת מִּמֶנָה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 128,
+          "end": 129,
+          "precision": "daf",
+          "publisher_ref": "סד"
+        }
+      ],
+      "publisher_reference": "יבמות סד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf",
+        "source_id": "review-quiz-lech-lecha-5787",
+        "locator": "39",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-lech-lecha-5787",
+          "locator": "39",
+          "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-lech-lecha-5787-43",
+      "question": ")הִּמוֹל לָכֶם כׇּל זָכָר (שם,י - ֹלא נִיתְנָה פְרִיעַת מִילָה לְא\"א",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 142,
+          "end": 143,
+          "precision": "daf",
+          "publisher_ref": "עא"
+        }
+      ],
+      "publisher_reference": "יבמות עא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf",
+        "source_id": "review-quiz-lech-lecha-5787",
+        "locator": "43",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-lech-lecha-5787",
+          "locator": "43",
+          "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-matos-masei-5786-7",
+      "question": ")וְאִם הָיוֹּ תִהְיֶה לְאִיׁש (שם,ז - ֶנַעֲרָה הַמְאוֹּרָסָה הִיא וְָאבִיהָ מְקַבְלִין אֶת גִיטָּה ָאמַר ר\"י אֵין ב' יָדַיִם זוֹּכוֹּת כא' אֶלָא ָאבִיהָ מְקַבֵל א ת גִיטָּה וְכֹּל ׁשֶאֵין יְכוֹּלָה לִׁשְמוֹּר אֶת גִיטָּה אֵין יְכוֹּלָה לְהִתְגָרֵׁש ָאמַר ר\"ל כְמח' לְגֵירּוׁשִין כְָך מח' לְקִידּוׁשִין ור' יוֹּחָנָן ָאמַר מח' לְגֵירּוׁשִין אֲבָל לְקִידּוׁשִין ד\"ה ָאבִיהָ וְֹלא הִיא",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 86,
+          "end": 87,
+          "precision": "daf",
+          "publisher_ref": "מג"
+        }
+      ],
+      "publisher_reference": "קידושין מג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf",
+        "source_id": "review-quiz-matos-masei-5786",
+        "locator": "7",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-matos-masei-5786",
+          "locator": "7",
+          "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-matos-masei-5786-19",
+      "question": ")שָרֵי הָאֲלָפִים וְשָרֵי הַמֵאוֹּת (שם - שוֹּם תָשִים עָלֶיָך מֶלְֶך מִקֶרֶב ַאחֶיָך כׇּל מְשִימוֹּת ׁשֶאַתָה מֵשִים ֹלא יִהְיֶה אֶלָא מִקֶרֶב ַאחֶיָך א\"ל רַב אַדָא ֶבַר ַאהֲבָה וַאֲפִי' אִמוֹּ מִיִשְרָאֵל א\"ל אִמוֹּ מִיִשְרָאֵל מִקֶרֶב ַאח יָך קָרֵינָא בֵיּה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 152,
+          "end": 153,
+          "precision": "daf",
+          "publisher_ref": "עו"
+        }
+      ],
+      "publisher_reference": "קידושין עו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf",
+        "source_id": "review-quiz-matos-masei-5786",
+        "locator": "19",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-matos-masei-5786",
+          "locator": "19",
+          "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-matos-masei-5786-20",
+      "question": ")הִרְגּו כׇּל זָכָר בַטָף (שם,יז - 'סד\"א הוֹּאִיל ּומִדְאוֹּרָיְיתָא קַנְיָא לֵיּה ּובִיָאתוֹּ בִיָאה אֵימָא לוֹּכֵיל קמ\"ל עָשּו בִיַאת בֶן ט' ׁשָנִים וְיוֹּם א כְמַאֲמָר בְגָדוֹּל",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 136,
+          "end": 137,
+          "precision": "daf",
+          "publisher_ref": "סח"
+        }
+      ],
+      "publisher_reference": "יבמות סח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf",
+        "source_id": "review-quiz-matos-masei-5786",
+        "locator": "20",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-matos-masei-5786",
+          "locator": "20",
+          "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-matos-masei-5786-21",
+      "question": ")וְכֹּל הַטַף בַנָׁשִים אֲׁשֶר ֹלא יָדְעּו מִׁשְכַב זָכָר (שם,יח - גִיוֹּרֶת ּפְחּותָה מִבַת ג' ׁשָנִים וְיוֹּם א' כְׁשֵירָה לַכְהּונָה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 120,
+          "end": 121,
+          "precision": "daf",
+          "publisher_ref": "ס"
+        }
+      ],
+      "publisher_reference": "יבמות ס",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf",
+        "source_id": "review-quiz-matos-masei-5786",
+        "locator": "21",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-matos-masei-5786",
+          "locator": "21",
+          "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-matos-masei-5786-36",
+      "question": ")מֵאִתָם כֹּל כְלִי מַעֲשֶה (שם,נא - עֲשֵה לִי ׁשִירִים נְזָמִים וְטַבָעוֹּת וְאֶקַדֵׁש אֲנִי לְָך כֵיוָן ׁשֶעֲשָָאן מְקּודֶׁשֶת דִבְרֵי ר\"מ וחכ\"א אֵינָּה מְקּודֶׁשֶת עַד ֶׁשֶיַגִיעַ מָמוֹּן לְיָדָּה...דכו\"ע מְקַדֵׁש בְמִלְוָה אֵינָּה מְקּוד ׁשֶת וְהָכָא בְיֶׁשְנָּה לִשְכִירּות מִתְחִלָה וְעַד סוֹּף קָמִיּפַלְגִי",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 96,
+          "end": 97,
+          "precision": "daf",
+          "publisher_ref": "מח"
+        }
+      ],
+      "publisher_reference": "קידושין מח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf",
+        "source_id": "review-quiz-matos-masei-5786",
+        "locator": "36",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-matos-masei-5786",
+          "locator": "36",
+          "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-mikeitz-5786-20",
+      "question": ")וַּיִתֶן לוֹ אֶת ָאסְּנַת בַת פוֹטִי פֶרַע כֹהֵן אֹן לְּאִשָּה (שם - נׇּכְּרִית מְּנָּלַן [דלא תפסי בה קידושין] ָאמַר קְּרָּא ֹלא תִתְּחַתֵן בָּם",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 136,
+          "end": 137,
+          "precision": "daf",
+          "publisher_ref": "סח"
+        }
+      ],
+      "publisher_reference": "קידושין סח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-mikeitz-5786.pdf",
+        "source_id": "review-quiz-mikeitz-5786",
+        "locator": "20",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-mikeitz-5786",
+          "locator": "20",
+          "url": "https://files.zichru.com/files/review-quiz-mikeitz-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-mikeitz-5786-25",
+      "question": ")שְּנֵים עָּׂשָּר עֲבָּדֶיָך ַאחִים אֲנַחְּנּו (שם,יג - מִי שֶּיֵש לוֹ ָאח מ\"מ זוֹקֵק אֶת אֵשֶת ָאחִיו לְּיִבּום...מַהּו דְּתֵימָּא לֵילַף ַאחְּוָּה ַאחְּוָּה מִבְּנֵי יַעֲקֹב מָּה לְּהַלָּן כְּשֵרִין וְֹּלא פְּסּולִין ַאף כָּאן כְּשֵרִין וְֹּלא פְּסּולִין קמ\"ל",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 44,
+          "end": 45,
+          "precision": "daf",
+          "publisher_ref": "כב"
+        }
+      ],
+      "publisher_reference": "יבמות כב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-mikeitz-5786.pdf",
+        "source_id": "review-quiz-mikeitz-5786",
+        "locator": "25",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-mikeitz-5786",
+          "locator": "25",
+          "url": "https://files.zichru.com/files/review-quiz-mikeitz-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-mikeitz-5786-31",
+      "question": ")ָאנֹכִי אֶעֶרְּבֶנּו (מג,ט - ֲלְּעוֹלָּם יִדְּבַק ָאדָּם בג' דְּבָּרִים וְּיִתְּרַחֵק מג' דְּבָּרִים יִדְּבַק בג' דְּבָּרִים בַחֲלִיצָּה ּובַהֲבַָּאת שָּלוֹם ּובַה פָּרַת נְּדָּרִים וְּיִתְּרַחֵק מג' דְּבָּרִים מִן הַמֵיאּון ּומִן הַפִקְּדוֹנוֹת ּומִן הָּעֵרְּבוֹנוֹת",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 218,
+          "end": 219,
+          "precision": "daf",
+          "publisher_ref": "קט"
+        }
+      ],
+      "publisher_reference": "יבמות קט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-mikeitz-5786.pdf",
+        "source_id": "review-quiz-mikeitz-5786",
+        "locator": "31",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-mikeitz-5786",
+          "locator": "31",
+          "url": "https://files.zichru.com/files/review-quiz-mikeitz-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-mikeitz-5786-32",
+      "question": "שם - ֵתֵן מָּנֶה לִפְּלוֹנִי וְּאֶּקַדֵש לְָּך מְּקּודֶשֶת מִדִין עָּרֵב עָּרֵב לָּאו אע\"ג דְּלָּא מָּטֵי הֲנָָּאה לִידֵיּה קָּא מְּשַעְּב יד נַפְּשֵיּה הַאי אִיתְּתָּא נָּמֵי אע\"ג דְּלָּא מָּטֵי הֲנָָּאה לִידַּה קָּא מְּשַעְּבְּדָּא ּומַקְּנְּיָּא נַפְּשַּה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 14,
+          "end": 15,
+          "precision": "daf",
+          "publisher_ref": "ז"
+        }
+      ],
+      "publisher_reference": "קידושין ז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-mikeitz-5786.pdf",
+        "source_id": "review-quiz-mikeitz-5786",
+        "locator": "32",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-mikeitz-5786",
+          "locator": "32",
+          "url": "https://files.zichru.com/files/review-quiz-mikeitz-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-mishpatim-5786-1",
+      "question": ")כִּי תִּקְנֶה עֶבֶד עִּבְרִּי (כא,ב - עֶבֶד עִּבְרִּי נִּקְנֶה בְכֶסֶף ּובִּשְטָר וְקוֹנֶה עַצְמוֹ בְשָנִּים ּובַּיוֹבֵל ּובְגִּרְעוֹן כֶסֶף",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 28,
+          "end": 29,
+          "precision": "daf",
+          "publisher_ref": "יד"
+        }
+      ],
+      "publisher_reference": "קידושין יד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-mishpatim-5786.pdf",
+        "source_id": "review-quiz-mishpatim-5786",
+        "locator": "1",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-mishpatim-5786",
+          "locator": "1",
+          "url": "https://files.zichru.com/files/review-quiz-mishpatim-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-mishpatim-5786-34",
+      "question": ")ַאל תָשֶת יָדְָך עִּם רָשָע (כג,א - ְפְלוֹנִּי רְבָעַנִּי לְאוֹנְסִּי הּוא וְַאחֵר מִּצְטָרְפִּין לְהׇרְגוֹ לִּרְצוֹנִּי רָשָע הּוא וְהַתוֹרָה ָאמְרָה ַאל תָשֶת יָד ָך עִּם רָשָע לִּהְיוֹת עֵד חָמָס",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 50,
+          "end": 51,
+          "precision": "daf",
+          "publisher_ref": "כה"
+        }
+      ],
+      "publisher_reference": "יבמות כה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-mishpatim-5786.pdf",
+        "source_id": "review-quiz-mishpatim-5786",
+        "locator": "34",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-mishpatim-5786",
+          "locator": "34",
+          "url": "https://files.zichru.com/files/review-quiz-mishpatim-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-naso-5786-7",
+      "question": ")וְהִתְוַדּו אֶּת חַטָאתָם (שם,ז - הַסְמִיכוֹת וְהַתְנּופוֹת וְהַהַגָשוֹת וְהַקְמִיצוֹת וְהַ[הַ]קְטָרוֹת וְהַּמְלִיקוֹת וְהַקַבָלוֹת וְהַזָאוֹת נוֹהֲגִי ם בַאֲנָשִים וְֹלא בְנָשִים",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 72,
+          "end": 73,
+          "precision": "daf",
+          "publisher_ref": "לו"
+        }
+      ],
+      "publisher_reference": "קידושין לו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-naso-5786.pdf",
+        "source_id": "review-quiz-naso-5786",
+        "locator": "7",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-naso-5786",
+          "locator": "7",
+          "url": "https://files.zichru.com/files/review-quiz-naso-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-naso-5786-33",
+      "question": ")ּולְַאחֹתוֹ (שם,ז - ְקְבּורַת מֵת מִצְוָה תִדְחֶּה שַבָת מק\"ו ּומָה עֲבוֹדָה שֶּהִיא דוֹחָה שַבָת קְבּורַת מֵת מִצְוָה דוֹחָה אוֹתָּה מִּול ַאחוֹתוֹ שַבָת שֶּנִדְחֵת מִפְנֵי עֲבוֹדָה אֵינוֹ דִין שֶּתְהֵא קְבּורַת מֵת מִצְוָה דוֹחָה אוֹתָּה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 14,
+          "end": 15,
+          "precision": "daf",
+          "publisher_ref": "ז"
+        }
+      ],
+      "publisher_reference": "יבמות ז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-naso-5786.pdf",
+        "source_id": "review-quiz-naso-5786",
+        "locator": "33",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-naso-5786",
+          "locator": "33",
+          "url": "https://files.zichru.com/files/review-quiz-naso-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-naso-5786-46",
+      "question": ")עֲקָרָה וְֹלא יָלָדָה (שם - ֶָּאמַר רַב אַסִי צָרַת ַאיְלוֹנִית אֲסּורָה שֶּנֶּאֱמַר וְהָיָה הַבְכוֹר אֲשֶּר תֵלֵד פְרָט לַָאיְלוֹנִית שֶּאֵינָּה יוֹל דֶּת",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 24,
+          "end": 25,
+          "precision": "daf",
+          "publisher_ref": "יב"
+        }
+      ],
+      "publisher_reference": "יבמות יב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-naso-5786.pdf",
+        "source_id": "review-quiz-naso-5786",
+        "locator": "46",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-naso-5786",
+          "locator": "46",
+          "url": "https://files.zichru.com/files/review-quiz-naso-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-nitzavim-vayelech-5786-29",
+      "question": ")בִפְּרִי בִטְּנְָּך (שם,ט - ֵהָּאִיש מְּצֻּוֶוה עַל פְּרִיָּה ּורְּבִיָּה אֲבָּל ֹלא הָּאִשָּה רַבִי יוֹחָּנָּן בֶן בְּרוֹקָּה אוֹמֵר עַל שְּנֵיהֶם הּוא אוֹמ ר וַיְּבָּרְֶך אוֹתָּם א - ֹלקִים וַיֹאמֶר לָּהֶם [א - ֹלקִים] פְּרּו ּורְּבּו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 130,
+          "end": 131,
+          "precision": "daf",
+          "publisher_ref": "סה"
+        }
+      ],
+      "publisher_reference": "יבמות סה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-nitzavim-vayelech-5786.pdf",
+        "source_id": "review-quiz-nitzavim-vayelech-5786",
+        "locator": "29",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-nitzavim-vayelech-5786",
+          "locator": "29",
+          "url": "https://files.zichru.com/files/review-quiz-nitzavim-vayelech-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-nitzavim-vayelech-5786-45",
+      "question": ")בְּאׇּזְּנֵיהֶם (שם - ִמָּה נִשְּתַנָּה אֹזֶן מִכׇּל אֵבָּרִים שֶבַגּוף ָאמַר הקב\"ה אֹזֶן שֶשָּמְּעָּה קוֹלִי עַל הַר סִינַי בְּשָּעָּה שֶָאמַרְּת י כִי לִי בְּנֵי יִשְּרָּאֵל עֲבָּדִים וְֹּלא עֲבָּדִים לַעֲבָּדִים וְּהָּלְַך זֶה וְּקָּנָּה ָאדוֹן לְּעַצְּמוֹ יֵרָּצַע",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 44,
+          "end": 45,
+          "precision": "daf",
+          "publisher_ref": "כב"
+        }
+      ],
+      "publisher_reference": "קידושין כב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-nitzavim-vayelech-5786.pdf",
+        "source_id": "review-quiz-nitzavim-vayelech-5786",
+        "locator": "45",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-nitzavim-vayelech-5786",
+          "locator": "45",
+          "url": "https://files.zichru.com/files/review-quiz-nitzavim-vayelech-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-vayeilech-5786",
+          "locator": "18",
+          "url": "https://files.zichru.com/files/review-quiz-vayeilech-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-nitzavim-vayelech-5786-55",
+      "question": ")לְּפָּנָּיו לְּעֵד (שם,כא - אֵין מְּעִידִין אֶלָּא עַל פַרְּצּוף פָּנִים עִם הַחוֹטֶם ַאף עַל פִי שֶיֵש סִימָּנִין בְּגּופוֹ ּובְּכֵלָּיו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 240,
+          "end": 241,
+          "precision": "daf",
+          "publisher_ref": "קכ"
+        }
+      ],
+      "publisher_reference": "יבמות קכ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-nitzavim-vayelech-5786.pdf",
+        "source_id": "review-quiz-nitzavim-vayelech-5786",
+        "locator": "55",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-nitzavim-vayelech-5786",
+          "locator": "55",
+          "url": "https://files.zichru.com/files/review-quiz-nitzavim-vayelech-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-noach-5786-23",
+      "question": ")מִכֹל אֲׁשֶׁר בֶׁחָּרָּבָּה מֵתּו (שם - כֹל ׁשֶׁאֵינוֹ יוֹדֵעַ בְּטִיב גִיטִין וְּקִדּוׁשִין ֹלא יְּהֵא לוֹ עֵסֶׁק עִמָּהֶׁן ָאמַר רַבִי אַּסִי ָאמַר רַבִי יוֹחָּנָּן וְּקָּׁשִין לְּעוֹלָּם יוֹתֵר מִדוֹר הַמַבּול",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 26,
+          "end": 27,
+          "precision": "daf",
+          "publisher_ref": "יג"
+        }
+      ],
+      "publisher_reference": "קידושין יג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-noach-5786.pdf",
+        "source_id": "review-quiz-noach-5786",
+        "locator": "23",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-noach-5786",
+          "locator": "23",
+          "url": "https://files.zichru.com/files/review-quiz-noach-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-noach-5787",
+          "locator": "24",
+          "url": "https://files.zichru.com/files/review-quiz-noach-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-noach-5786-25",
+      "question": ")וְֹּלא מָּצְָּאה הַיוֹנָּה מָּנוֹחַ לְּכַף רַגְּלָּה (שם,ט - ָּר\"ע אוֹמֵר קַרְּקַע כׇּל ׁשֶׁהּוא חַיֶׁיבֶׁת בַפֵָאה ּובַבִכּורִים וְּלִכְּתוֹב עָּלֶׁיהָּ פְּרוֹסְּבּול וְּלִקְּנוֹת עִמָּּה נְּכ סִים ׁשֶׁאֵין לָּהֶׁם ַאחְּרָּיּות וא\"א בָּעֵינַן צְּבּורִים כׇּל ׁשֶׁהּוא לְּמַאי חֲזֵי...כְּגוֹן ׁשֶׁנָּעַץ בָּּה מַחַט",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 52,
+          "end": 53,
+          "precision": "daf",
+          "publisher_ref": "כו"
+        }
+      ],
+      "publisher_reference": "קידושין כו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-noach-5786.pdf",
+        "source_id": "review-quiz-noach-5786",
+        "locator": "25",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-noach-5786",
+          "locator": "25",
+          "url": "https://files.zichru.com/files/review-quiz-noach-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-noach-5786-29",
+      "question": ")וְּאַתֶׁם פְּרּו ּורְּבּו (שם,ז - כׇּל מִי ׁשֶׁאֵין עוֹסֵק בִפְּרִיָּה ּורְּבִיָּה כְּאִיּלּו ׁשוֹפְֵך דָּמִים",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 126,
+          "end": 127,
+          "precision": "daf",
+          "publisher_ref": "סג"
+        }
+      ],
+      "publisher_reference": "יבמות סג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-noach-5786.pdf",
+        "source_id": "review-quiz-noach-5786",
+        "locator": "29",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-noach-5786",
+          "locator": "29",
+          "url": "https://files.zichru.com/files/review-quiz-noach-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-noach-5787",
+          "locator": "34",
+          "url": "https://files.zichru.com/files/review-quiz-noach-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-noach-5786-46",
+      "question": ")הֵן גוֹר יָּגּור אֶׁפֶׁס מֵאוֹתִי (שם,טו - אֵין מְּקַבְּלִין גֵרִים לִימוֹת הַמָּׁשִיחַ כַיוֹצֵא בוֹ ֹלא קִבְּלּו גֵרִים ֹלא בִימֵי דָּוִד וְֹּלא בִימֵי ׁשְֹּלמֹה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 48,
+          "end": 49,
+          "precision": "daf",
+          "publisher_ref": "כד"
+        }
+      ],
+      "publisher_reference": "יבמות כד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-noach-5786.pdf",
+        "source_id": "review-quiz-noach-5786",
+        "locator": "46",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-noach-5786",
+          "locator": "46",
+          "url": "https://files.zichru.com/files/review-quiz-noach-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-noach-5787",
+          "locator": "47",
+          "url": "https://files.zichru.com/files/review-quiz-noach-5787.pdf"
+        },
+        {
+          "source_id": "review-quiz-reeh-5786",
+          "locator": "45",
+          "url": "https://files.zichru.com/files/review-quiz-reeh-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-noach-5787-27",
+      "question": ")וְֹּלא מָּצְָּאה הַּיוֹנָּה מָּנוֹחַ לְּכַף רַגְּלָּה (שם,ט - ר\"ע אוֹמֵר קַרְּקַע כׇּל ׁשֶׁהּוא חַּיֶׁיבֶׁת בַפֵָאה ּובַבִכּורִים וְּלִכְּתוֹב עָּלֶׁיהָּ פְּרוֹסְּבּול וְּלִקְּנוֹת עִמָּּה נְּכָּסִים ׁשֶׁאֵין לָּהֶׁם ַאחְּרָּיּות וא\"א בָּעֵינַן צְּבּורִים כׇּל ׁשֶׁהּוא לְּמַאי חֲזֵי...כְּגוֹן ׁשֶׁנָּעַץ בָּּה מַחַט",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 52,
+          "end": 53,
+          "precision": "daf",
+          "publisher_ref": "כו"
+        }
+      ],
+      "publisher_reference": "קידושין כו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-noach-5787.pdf",
+        "source_id": "review-quiz-noach-5787",
+        "locator": "27",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-noach-5787",
+          "locator": "27",
+          "url": "https://files.zichru.com/files/review-quiz-noach-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-pinchas-5786-5",
+      "question": ")וְהָיְתָה לוֹ ּולְזַרְעוֹ ַאחֲרָיו (שם,יג - א\"ל רַב פָפָא לְאַבָיֵי יִּׂשְרָאֵל הַבָא עַל אֲחוֹתוֹ זוֹנָה מְשַּוֵי לַּה חֲלָלָה מְשַּוֵי לַּה אוֹ לָא מְשַּוֵי לַּה מִּי ָאמְרִּינַן ק\"ו מֵחַּיָיבֵי לָאוִּין הָוְיָא חֲלָלָה מֵחַּיָיבֵי כָרֵיתוֹת ֹלא כ\"ש אוֹ דִּילְמָא אֵין חֲלָלָה אֶּלָא מֵאִּיסּור כְהּונָה א\"ל אֵין חֲלָלָה אֶּלָא מֵאִּיסּור כְהּונָה בִּלְבַד",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 154,
+          "end": 155,
+          "precision": "daf",
+          "publisher_ref": "עז"
+        }
+      ],
+      "publisher_reference": "קידושין עז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-pinchas-5786.pdf",
+        "source_id": "review-quiz-pinchas-5786",
+        "locator": "5",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-pinchas-5786",
+          "locator": "5",
+          "url": "https://files.zichru.com/files/review-quiz-pinchas-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-pinchas-5786-23",
+      "question": "שם - וַיְבַקֵש דָוִּד אֶּת פְנֵי ה׳ מַאי הִּיא ָאמַר ר\"ל שֶּשַָאל בְאּורִּים וְתּומִּים...וַּיֹאמֶּר ה׳ אֶּל שָאּול וְאֶּל בֵית הַדָמִּים עַל אֲשֶּר הֵמִּית הַגִּבְעוֹנִּים 'אֶּל שָאּול שֶֹּּלא נִּסְפַד כַהֲלָכָה וכו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 156,
+          "end": 157,
+          "precision": "daf",
+          "publisher_ref": "עח"
+        }
+      ],
+      "publisher_reference": "יבמות עח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-pinchas-5786.pdf",
+        "source_id": "review-quiz-pinchas-5786",
+        "locator": "23",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-pinchas-5786",
+          "locator": "23",
+          "url": "https://files.zichru.com/files/review-quiz-pinchas-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-reeh-5786-7",
+      "question": ")ּפֶן תַעֲזֹב אֶת הַלֵוִי (שם,יט - תְּרּומָה לְּכֹהֵן ּומַעֲשֵר רִאׁשוֹן לְּלֵוִי דִבְּרֵי ר\"ע ראב\"ע אוֹמֵר לְּכֹהֵן לְּכֹהֵן וְֹּלא לְּלֵוִי",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 172,
+          "end": 173,
+          "precision": "daf",
+          "publisher_ref": "פו"
+        }
+      ],
+      "publisher_reference": "יבמות פו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-reeh-5786.pdf",
+        "source_id": "review-quiz-reeh-5786",
+        "locator": "7",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-reeh-5786",
+          "locator": "7",
+          "url": "https://files.zichru.com/files/review-quiz-reeh-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-reeh-5786-28",
+      "question": ")הַעֲנֵיק תַעֲנִיק לוֹ (שם,יד - ֵכַמָה מַעֲנִיקִים לוֹ ה' סְּלָעִים מִכׇּל מִין וָמִין ׁשֶהֵן ט\"ו סְּלָעִים דִבְּרֵי ר\"מ ר\"י אוֹמֵר ל' כל' ׁשֶל עֶבֶד ר\"ש אוֹמ 'ר נ כנ' ׁשֶבָעֲרָכִין",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 34,
+          "end": 35,
+          "precision": "daf",
+          "publisher_ref": "יז"
+        }
+      ],
+      "publisher_reference": "קידושין יז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-reeh-5786.pdf",
+        "source_id": "review-quiz-reeh-5786",
+        "locator": "28",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-reeh-5786",
+          "locator": "28",
+          "url": "https://files.zichru.com/files/review-quiz-reeh-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "39",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-shmini-atzeres-5787",
+          "locator": "12",
+          "url": "https://files.zichru.com/files/review-quiz-shmini-atzeres-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-rosh-hashana-5787-3",
+      "question": ")וַיָּמׇּל ַאבְּרָּהָּם אֶת יִצְּחָּק בְּנוֹ (שם,ד - ִכׇּל מִצְּוֹת הַבֵן עַל הָָּאב אֲנָּׁשִים חַיָּיבִין וְּנָּׁשִים פְּטּורוֹת...תְּנֵינָּא לְּהָּא דְּתָּנּו רַבָּנַן הָָּאב חַיָּיב ב ֹבְּנוֹ לְּמּולו ֹוְּלִפְּדוֹתוֹ ּולְּלַמְּדוֹ תוֹרָּה ּולְּהַשִיאוֹ אִשָּה ּולְּלַמְּדו אּומָּנּות וְּיֵׁש אוֹמְּרִים ַאף לַהֲׁשִיטוֹ בַמַיִם",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 58,
+          "end": 59,
+          "precision": "daf",
+          "publisher_ref": "כט"
+        }
+      ],
+      "publisher_reference": "קידושין כט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-rosh-hashana-5787.pdf",
+        "source_id": "review-quiz-rosh-hashana-5787",
+        "locator": "3",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-rosh-hashana-5787",
+          "locator": "3",
+          "url": "https://files.zichru.com/files/review-quiz-rosh-hashana-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-rosh-hashana-5787-9",
+      "question": ")עַל אֹדוֹת בְּאֵר הַמַיִם (שם,כה - ָּהָּיְּתָּה א' כְּׁשֵרָּה וְּא' פְּסּולָּה אִם הָּיָּה חוֹלֵץ חוֹלֵץ לַפְּסּולָּה וְּאִם הָּיָּה מְּיַיבֵם מְּיַיבֵם לַכְּׁשֵרָּה...מַאי נ פְּקָּא לֵיּה מִינַּה מִשּום דְּרַב יוֹסֵף דְָּאמַר רַב יוֹסֵף כָּאן ׁשָּנָּה רַבִי ֹלא יִׁשְּפ וְֹך ָאדָּם מֵי בוֹרוֹ וַאֲחֵרִים צְּרִיכִים לָּהֶם",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 22,
+          "end": 23,
+          "precision": "daf",
+          "publisher_ref": "יא"
+        }
+      ],
+      "publisher_reference": "יבמות יא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-rosh-hashana-5787.pdf",
+        "source_id": "review-quiz-rosh-hashana-5787",
+        "locator": "9",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-rosh-hashana-5787",
+          "locator": "9",
+          "url": "https://files.zichru.com/files/review-quiz-rosh-hashana-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-rosh-hashana-5787-26",
+      "question": ")ּובְּתּואֵל יָּלַד אֶת רִבְּקָּה (שם,כג - אֵין צַדִיק נִפְּטָּר מִן הָּעוֹלָּם עַד ׁשֶנִבְּרָּא צַדִיק כְּמוֹתוֹ ׁשֶנֶא מַר וְּזָּרַח הַשֶמֶׁש ּובָּא הַשָּמֶׁש",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 144,
+          "end": 145,
+          "precision": "daf",
+          "publisher_ref": "עב"
+        }
+      ],
+      "publisher_reference": "קידושין עב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-rosh-hashana-5787.pdf",
+        "source_id": "review-quiz-rosh-hashana-5787",
+        "locator": "26",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-rosh-hashana-5787",
+          "locator": "26",
+          "url": "https://files.zichru.com/files/review-quiz-rosh-hashana-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shabbos-chm-sukkos-5786-10",
+      "question": ")וְּלָקַחְּתָ מִבְּנֹתָיו לְּבָנֶיָך (שם,טז - גוֹיָה מְּעּובֶרֶת ׁשֶנִתְּגַיְּירָה בְּנָּה אֵין צָרִיְך טְּבִילָה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 156,
+          "end": 157,
+          "precision": "daf",
+          "publisher_ref": "עח"
+        }
+      ],
+      "publisher_reference": "יבמות עח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf",
+        "source_id": "review-quiz-shabbos-chm-sukkos-5786",
+        "locator": "10",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shabbos-chm-sukkos-5786",
+          "locator": "10",
+          "url": "https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shabbos-chm-sukkos-5786-22",
+      "question": ")ֹלא תְּבַּׁשֵל גְּדִי בַחֲלֵב אִמוֹ (שם - ִבָשָר בְּחָלָב מְּנָלַן דְּתָנָא דְּבֵי רַבִי יִׁשְּמָעֵאל ֹלא תְּבַּׁשֵל גְּדִי בַחֲלֵב אִמוֹ ג' פְּעָמִים א' אִיּסּור אֲכ ילָה וְּא' אִיּסּור הֲנָאה וְּא' אִיּסּור בִיּׁשּול",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 118,
+          "end": 119,
+          "precision": "daf",
+          "publisher_ref": "נט"
+        }
+      ],
+      "publisher_reference": "קידושין נט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf",
+        "source_id": "review-quiz-shabbos-chm-sukkos-5786",
+        "locator": "22",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shabbos-chm-sukkos-5786",
+          "locator": "22",
+          "url": "https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shabbos-chm-sukkos-5786-46",
+      "question": "ֱוְּטוֹב ֹלא יִהְּיֶה לָרָׁשָע...אֲׁשֶר אֵינֶנּו יָרֵא מִלִפְּנֵי א - )ֹלקִים (ח,יג - ַכׇל ת\"ח ׁשֶאֵין עוֹמֵד מִפְּנֵי רַבוֹ נִקְּרָא רָׁשָע וְּאֵינוֹ מַאֲרִיְך יָמִים וְּתַלְּמּודוֹ מִׁשְּתַכֵח",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 66,
+          "end": 67,
+          "precision": "daf",
+          "publisher_ref": "לג"
+        }
+      ],
+      "publisher_reference": "קידושין לג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf",
+        "source_id": "review-quiz-shabbos-chm-sukkos-5786",
+        "locator": "46",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shabbos-chm-sukkos-5786",
+          "locator": "46",
+          "url": "https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-shmini-atzeres-5787",
+          "locator": "45",
+          "url": "https://files.zichru.com/files/review-quiz-shmini-atzeres-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shabbos-chm-sukkos-5786-47",
+      "question": "וְּחוֹטֶא אֶחָד יְּאַבֵד טוֹבָה הַרְּבֵה (ט,י ח ) - ֹלְּעוֹלָם יִרְּאֶה ָאדָם עַצְּמוֹ כְּאִילּו חֶצְּיוֹ חַיָיב וְּחֶצְּיוֹ זַכַאי עָשָה מִצְּוָה א' אַׁשְּרָיו ׁשֶהִכְּרִיעַ עַצְּמו לְּכַף זְּכּות עָבַר עֲבֵירָה א' אוֹי לוֹ ׁשֶהִכְּרִיעַ אֶת עַצְּמוֹ לְּכַף חוֹבָה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 80,
+          "end": 81,
+          "precision": "daf",
+          "publisher_ref": "מ"
+        }
+      ],
+      "publisher_reference": "קידושין מ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf",
+        "source_id": "review-quiz-shabbos-chm-sukkos-5786",
+        "locator": "47",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shabbos-chm-sukkos-5786",
+          "locator": "47",
+          "url": "https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shavuos-5786-21",
+      "question": ")כַבֵד אֶת ָאבִּיָך וְׂאֶת אִּמֶָך (שם,יב - אֵיזֶהּו מוֹרָׁא וְׂאֵיזֶהּו כִּיבּוד מוֹרָׁא ֹלא עוֹמֵד בִּמְׂקוֹמוֹ וְֹׂלא יוֹשֵב בִּמְׂקוֹמוֹ וְֹׂלא סוֹתֵר אֶת דְׂבָׁרָׁיו וְֹׂלא מַכְׂרִּיעוֹ כִּיבּוד מַאֲכִּיל ּומַשְׂקֶה מַלְׂבִּיש ּומְׂכַּסֶה מַכְׂנִּיס ּומוֹצִּיא",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 62,
+          "end": 63,
+          "precision": "daf",
+          "publisher_ref": "לא"
+        }
+      ],
+      "publisher_reference": "קידושין לא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+        "source_id": "review-quiz-shavuos-5786",
+        "locator": "21",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "21",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-yisro-5786",
+          "locator": "39",
+          "url": "https://files.zichru.com/files/review-quiz-yisro-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shavuos-5786-22",
+      "question": ")לְׂמַעַן יַאֲרִּכּון יָׁמֶיָך עַל הָׁאֲדָׁמָׁה (שם - ָׁשְׂכַר מִּצְׂוָׁה בְׂהַאי עָׁלְׂמָׁא לֵיכָׁא...אֵין לְָׁך כׇּל מִּצְׂוָׁה ּומִּצְׂוָׁה שֶכְׂתּובָׁה בַתוֹרָׁה שֶמַתַן שְׂכָׁרָּׁה בְׂצִּד ּה שֶאֵין ַתְׂחִּיַית הַמֵתִּים תְׂלּויָׁה בָּׁה בְׂכִּיבּוד ָאב וָׁאֵם כְׂתִּיב לְׂמ עַן יַאֲרִּיכֻן יָׁמֶיָך ּולְׂמַעַן יִּיטַב לְָׁך ...לְׂמַעַן יִּיטַב לְָׁך לְׂעוֹלָׁם שֶכּולוֹ טוֹב ּולְׂמַעַן יַאֲרִּיכֻן יָׁמֶיָך לְׂעוֹלָׁם שֶכּולוֹ ָארוְֹך",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 78,
+          "end": 79,
+          "precision": "daf",
+          "publisher_ref": "לט"
+        }
+      ],
+      "publisher_reference": "קידושין לט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+        "source_id": "review-quiz-shavuos-5786",
+        "locator": "22",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "22",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        },
+        {
+          "source_id": "review-quiz-yisro-5786",
+          "locator": "40",
+          "url": "https://files.zichru.com/files/review-quiz-yisro-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shavuos-5786-26",
+      "question": "שם - תְׂרּומַת יָׁדֶָך אֵלּו בִּכּורִּים וְׂאִּיתַקַש בִּכּורִּים לְׂמַעֲשֵר מָׁה מַעֲשֵר ָאסּור לְׂאוֹנֵן ַאף בִּכּורִּים ָאסּור לְׂאוֹנֵן ור\"ש תְׂרּומָׁה קְׂרִּינְׂהּו רַחֲמָׁנָׁא מָׁה תְׂרּומָׁה מּותֶרֶת לְׂאוֹנֵן ַאף בִּכּורִּים מּותָׁרִּים לְׂאוֹנֵן",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 146,
+          "end": 147,
+          "precision": "daf",
+          "publisher_ref": "עג"
+        }
+      ],
+      "publisher_reference": "יבמות עג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+        "source_id": "review-quiz-shavuos-5786",
+        "locator": "26",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "26",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shavuos-5786-64",
+      "question": ")הֲלָׁהֵן תֵעָׁגֵנָׁה לְׂבִּלְׂתִּי הֱיוֹת לְׂאִּיש (שם,יג - מִּפְׂנֵי מָׁה ָאמְׂרָׁה תוֹרָׁה כִּי יִּקַח אִּיש אִּשָׁה וְֹׂלא כָׁתַב כִּי תִּלָׁקַח אִּשָׁה לְׂאִּיש מִּפְׂנֵי שֶדַרְׂכוֹ שֶל אִּיש לְׂחַזֵר עַל אִּשָׁה וְׂאֵין דַרְׂכָּׁה שֶל אִּשָׁה לְׂחַזֵר עַל אִּיש ֹ מָׁשָׁל לְָׂאדָׁם שֶָאבְׂדָׁה לוֹ אֲבֵידָׁה מִּי חוֹזֵר עַל מִּי בַעַל אֲבֵידָׁה מְׂחַזֵר עַל אֲבֵידָׁתו",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 4,
+          "end": 5,
+          "precision": "daf",
+          "publisher_ref": "ב"
+        }
+      ],
+      "publisher_reference": "קידושין ב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+        "source_id": "review-quiz-shavuos-5786",
+        "locator": "64",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "64",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shavuos-5786-65",
+      "question": ")וְׂרּות דָׁבְׂקָׁה בָׁה (שם,יד - עוֹבָׁדָׁא הֲוָׁה בֵי רַבִּי חִּיָׁיא בַר רַבִּי...ש\"מ ג' ש\"מ גֵר צָׁרִּיְך ג' וש\"מ אֵינוֹ גֵר עַד שֶיִּמוֹל וְׂיִּטְׂבוֹל וש\"מ אֵין מַטְׂבִּילִּין גֵר בַלַיְׂלָׁה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 92,
+          "end": 93,
+          "precision": "daf",
+          "publisher_ref": "מו"
+        }
+      ],
+      "publisher_reference": "יבמות מו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+        "source_id": "review-quiz-shavuos-5786",
+        "locator": "65",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "65",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shavuos-5786-67",
+      "question": ")אֶל אֲשֶר תֵלְׂכִּי אֵלְֵך ּובַאֲשֶר תָׁלִּינִּי ָאלִּין (שם,טז - ּומוֹדִּיעִּין אוֹתוֹ מִּקְׂצָׁת מִּצְׂוֹת קַלוֹת ּומִּקְׂצָׁת מִּצְׂוֹת חֲמּורוֹת ּומוֹדִּיעִּין אוֹתוֹ עֲוֹן לֶקֶט שִּכְׂחָׁה ּופֵָאה ּומַעְׂשַר עָׁנִּי ּומוֹדִּיעִּין אוֹתוֹ עׇּנְׂשָׁן שֶל מִּצְׂוֹת",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 94,
+          "end": 95,
+          "precision": "daf",
+          "publisher_ref": "מז"
+        }
+      ],
+      "publisher_reference": "יבמות מז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+        "source_id": "review-quiz-shavuos-5786",
+        "locator": "67",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "67",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shavuos-5786-75",
+      "question": ")קָׁרוֹב לָׁנּו הָׁאִּיש מִּגֹאֲלֵנּו הּוא (שם,כ - הַמוֹכֵר בַיִּת בְׂבָׁתֵי עָׁרֵי חוֹמָׁה נִּגְָׂאל לִּקְׂרוֹבִּים אוֹ אֵין נִּגְָׂאל לִּקְׂרוֹבִּים",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 42,
+          "end": 43,
+          "precision": "daf",
+          "publisher_ref": "כא"
+        }
+      ],
+      "publisher_reference": "קידושין כא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+        "source_id": "review-quiz-shavuos-5786",
+        "locator": "75",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "75",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shavuos-5786-82",
+      "question": ")ֹלא אּוכַל לִּגְׂאׇּל לִּי פֶן אַשְׂחִּית אֶת נַחֲלָׁתִּי (שם,ו - מַאי דִּכְׂתִּיב פִּתַחְׂתָׁ לְׂמוֹסֵרָׁי ָאמַר דָׁוִּד לִּפְׂנֵי הקב\"ה רבש\"ע ב' מוֹסֵרוֹת שֶהָׁיּו עָׁלַי פִּתַחְׂתָׁם רּות הַמוֹאֲבִּיָׁה וְׂנַעֲמָׁה הָׁעַמוֹנִּית",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 154,
+          "end": 155,
+          "precision": "daf",
+          "publisher_ref": "עז"
+        }
+      ],
+      "publisher_reference": "יבמות עז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+        "source_id": "review-quiz-shavuos-5786",
+        "locator": "82",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "82",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shavuos-5786-83",
+      "question": ")שָׁלַף אִּיש נַעֲלוֹ וְׂנָׁתַן לְׂרֵעֵהּו (שם,ז - מִּנְׂיָׁינָׁא דְׂרֵישָׁא לְׂמַעוֹטֵי חּופָׁה ּולְׂרַב הּונָׁא דְָׂאמַר חּופָׁה קוֹנָׁה מק\"ו לְׂמַעוֹטֵי מַאי לְׂמַעוֹטֵי חֲלִּיפִּין סד\"א הוֹאִּיל וְׂגָׁמַר קִּיחָׁה קִּיחָׁה מִּשְׂדֵה עֶפְׂרוֹן מָׁה שָׁדֶה מִּקַנְׂיָׁא בַחֲלִּיפִּי ן ַאף אִּשָׁה נָׁמֵי מִּקַנְׂיָׁא בַחֲלִּיפִּין קמ\"ל",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 6,
+          "end": 7,
+          "precision": "daf",
+          "publisher_ref": "ג"
+        }
+      ],
+      "publisher_reference": "קידושין ג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+        "source_id": "review-quiz-shavuos-5786",
+        "locator": "83",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "83",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shavuos-5786-85",
+      "question": ")לְׂהָׁקִּים שֵם הַמֵת עַל נַחֲלָׁתוֹ (שם,י - 'יָׁקּום ע\"ש ָאחִּיו לְׂנַחֲלָׁה ואַתָׁה אוֹמֵר לְׂנַחֲלָׁה אוֹ אֵינוֹ אֶלָׁא לְׂשֵם וכו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 48,
+          "end": 49,
+          "precision": "daf",
+          "publisher_ref": "כד"
+        }
+      ],
+      "publisher_reference": "יבמות כד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+        "source_id": "review-quiz-shavuos-5786",
+        "locator": "85",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shavuos-5786",
+          "locator": "85",
+          "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shelach-5786-1",
+      "question": ")שְׁלַח לְָׁך אֲנָשִׁים (יג,ב - ִׁשְׁלִׁיחּות מְׁנָלַן דְׁתַנְׁיָא וְׁשִׁלַח מְׁלַמֵּד שֶׁהּוא עוֹשֶׁה שָלִׁיחַ וְׁשִׁלְׁחָּה מְׁלַמֵּד שֶׁהִׁיא עוֹשָה שָלִׁיחַ וְׁש לַח וְׁשִׁלְׁחָּה מְׁלַמֵּד ַשֶׁהַשָלִׁיחַ עוֹשֶׁה שָלִׁיח",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 82,
+          "end": 83,
+          "precision": "daf",
+          "publisher_ref": "מא"
+        }
+      ],
+      "publisher_reference": "קידושין מא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shelach-5786.pdf",
+        "source_id": "review-quiz-shelach-5786",
+        "locator": "1",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shelach-5786",
+          "locator": "1",
+          "url": "https://files.zichru.com/files/review-quiz-shelach-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shelach-5786-29",
+      "question": ")מִׁנְׁחָה סֹלֶׁת עִׁשָרוֹן (שם - ִׁ[כֹהֶׁנֶׁת שֶׁנִׁתְׁעָרֵּב וְׁלָדָּה בִׁוְׁלַד שִׁפְׁחָתָּה] נוֹתְׁנִׁין עֲלֵּיהֶׁם חּומְׁרֵּי כֹהֲנִׁים וְׁחּומְׁרֵּי יִׁשְׁרְׁאֵּלִׁים לְׁמַאי ה לְׁכְׁתָא ָאמַר ר\"פ ֲלְׁמִׁנְׁחָתָם נִׁקְׁמֶׁצֶׁת כְׁמִׁנְׁחַת יִׁשְׁרָאֵּל וְׁאֵּינָּה נֶׁאֱכֶׁלֶׁת כְׁמִׁנְׁחַת כֹה נִׁים",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 200,
+          "end": 201,
+          "precision": "daf",
+          "publisher_ref": "ק"
+        }
+      ],
+      "publisher_reference": "יבמות ק",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shelach-5786.pdf",
+        "source_id": "review-quiz-shelach-5786",
+        "locator": "29",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shelach-5786",
+          "locator": "29",
+          "url": "https://files.zichru.com/files/review-quiz-shelach-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shelach-5786-34",
+      "question": ")הַקָהָל חֻׁקָה ַאחַת לָכֶׁם (שם,טו - גֵּר נוֹשֵּא מַמְׁזֶׁרֶׁת דִׁבְׁרֵּי ר' יוֹסֵּי ר' יְׁהּודָה אוֹמֵּר גֵּר ֹלא יִׁשָא מַמְׁזֶׁרֶׁת א' גֵּר א' עֶׁבֶׁד מְׁשּוחְׁרָר וְׁחָלָל מּותָרִׁים בְׁכֹהֶׁנֶׁת מ\"ט דְׁרַבִׁי יוֹסֵּי ה' קְׁהָלֵּי כְׁתִׁיבִׁי א' לְׁכֹהֲנִׁים וא' לַלְׁוִׁיִׁם וא' לְׁיִׁשְׁרְׁאֵּלִׁים וא' לְׁמִׁישְׁרֵּי מַמְׁזֵּר בִׁשְׁתּוקִׁי וא' לְׁמִׁישְׁרֵּי שְׁתּוקִׁי בְׁיִׁשְׁרָאֵּל קְׁהַל גֵּרִׁים לָא אִׁיקְׁרִׁי קָהָל",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 146,
+          "end": 147,
+          "precision": "daf",
+          "publisher_ref": "עג"
+        }
+      ],
+      "publisher_reference": "קידושין עג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shelach-5786.pdf",
+        "source_id": "review-quiz-shelach-5786",
+        "locator": "34",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shelach-5786",
+          "locator": "34",
+          "url": "https://files.zichru.com/files/review-quiz-shelach-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shemini-5786-25",
+      "question": "שם - הִתְקַדְׁשִי לִי בְכוֹס זֶה ׁשֶל יַיִן וְנִמְצָא ׁשֶל דְבַׁש ׁשֶל דְבַׁש וְנִמְצָא ׁשֶל יַיִן...אֵׂינָּה מְקודֶׁשֶת ר\"ש אוֹמֵׂר אִם הִטְעָּה לְׁשֶבַח מְקודֶׁשֶת",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 96,
+          "end": 97,
+          "precision": "daf",
+          "publisher_ref": "מח"
+        }
+      ],
+      "publisher_reference": "קידושין מח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shemini-5786.pdf",
+        "source_id": "review-quiz-shemini-5786",
+        "locator": "25",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shemini-5786",
+          "locator": "25",
+          "url": "https://files.zichru.com/files/review-quiz-shemini-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shemini-5786-33",
+      "question": "שם - הַמְקַדֵׁׂש בְחֶלְקוֹ בֵׂין קׇדְׁשֵׂי קֳדָׁשִים בֵׂין קֳדָׁשִים קַלִים אֵׂינָּה מְקודֶׁשֶת",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 104,
+          "end": 105,
+          "precision": "daf",
+          "publisher_ref": "נב"
+        }
+      ],
+      "publisher_reference": "קידושין נב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shemini-5786.pdf",
+        "source_id": "review-quiz-shemini-5786",
+        "locator": "33",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shemini-5786",
+          "locator": "33",
+          "url": "https://files.zichru.com/files/review-quiz-shemini-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shemini-5786-46",
+      "question": ")וְהָאֹכֵׂל מִנִבְלָתָּה (שם,מ - רַב יִצְחָק בַר בִיסְנָא אִירְכַסו לֵׂיּה מַפְתְחֵׂי דְבֵׂי מִדְרְׁשָא ברה\"ר בְׁשַבְתָא אֲתָא לְקַמֵׂיּה דְרַבִי פְדָת א\"ל זִיל דְבַר טְלֵׂי ְוְטַלְיָא וְלִיטַּיְילו הָתָם דְאִי מַׁשְכְחִי לְהו מַיְיתֵׂי לְהו ַאל ֹמָא קָסָבַר קָטָן אוֹכֵׂל נְבֵׂלוֹת אֵׂין ב\"ד מְצֻוִוין לְהַפְרִיׁשו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 228,
+          "end": 229,
+          "precision": "daf",
+          "publisher_ref": "קיד"
+        }
+      ],
+      "publisher_reference": "יבמות קיד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shemini-5786.pdf",
+        "source_id": "review-quiz-shemini-5786",
+        "locator": "46",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shemini-5786",
+          "locator": "46",
+          "url": "https://files.zichru.com/files/review-quiz-shemini-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shemos-5786-29",
+      "question": ")וְׁהִּנֵה ׁשְׁנֵי אֲנָּׁשִּים עִּבְׁרִּים נִּצִּים (שם,יג - זִּיל בָּתַר ׁשְׁתִּיקּותָּא כִּי הַאי דְׁבָּדְׁקִּי בְׁנֵי מַעְׁרְׁבָּא כִּי מִּינְׁצּו בֵי תְׁרֵי בַהֲדֵי הֲדָּדֵי חָּזּו הֵי מִּנַיְׁיה ּו דְׁקָּדֵים וְׁׁשָּתֵיק ָאמְׁרִּי הַאי מְׁיּוחָּס טְׁפֵי",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 142,
+          "end": 143,
+          "precision": "daf",
+          "publisher_ref": "עא"
+        }
+      ],
+      "publisher_reference": "קידושין עא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shemos-5786.pdf",
+        "source_id": "review-quiz-shemos-5786",
+        "locator": "29",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shemos-5786",
+          "locator": "29",
+          "url": "https://files.zichru.com/files/review-quiz-shemos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shemos-5786-30",
+      "question": ")וַיֹאמֶר לָּרָּׁשָּע (שם - ִּע\"מ ׁשֶאֲנִּי צַדִּיק אֲפִּי' רָּׁשָּע גָּמּור מְׁקּודֶׁשֶת ׁשֶמָּא הִּרְׁהֵר ּתְׁׁשּובָּה בְׁדַעְּׁתוֹ ע\"מ ׁשֶאֲנִּי רָּׁשָּע אֲפִּי' צַד יק גָּמּור מְׁקּודֶׁשֶת ֹׁשֶמָּא הִּרְׁהֵר דְׁבַר ע\"ז בְׁדַעְּׁתו",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 98,
+          "end": 99,
+          "precision": "daf",
+          "publisher_ref": "מט"
+        }
+      ],
+      "publisher_reference": "קידושין מט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shemos-5786.pdf",
+        "source_id": "review-quiz-shemos-5786",
+        "locator": "30",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shemos-5786",
+          "locator": "30",
+          "url": "https://files.zichru.com/files/review-quiz-shemos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shemos-5786-31",
+      "question": ")וַיֵׁשֶב עַל הַבְׁאֵר (שם,טו - ֵמַעֲשֶה בְׁבִּּתוֹ ׁשֶל נְׁחּונְׁיָּא חוֹפֵר ׁשִּיחִּין ׁשֶנָּפְׁלָּה לְׁבוֹר הַגָּדוֹל...דָּבָּר ׁשֶהַצַדִּיק מִּתְׁעַסֵק בוֹ יִּכָּׁש ֹל בוֹ זַרְׁעו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 242,
+          "end": 243,
+          "precision": "daf",
+          "publisher_ref": "קכא"
+        }
+      ],
+      "publisher_reference": "יבמות קכא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shemos-5786.pdf",
+        "source_id": "review-quiz-shemos-5786",
+        "locator": "31",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shemos-5786",
+          "locator": "31",
+          "url": "https://files.zichru.com/files/review-quiz-shemos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shmini-atzeres-5787-47",
+      "question": ")וְּחוֹטֶא אֶחָד יְּאַבֵּׂד טוֹבָה הַרְּבֵּׂה (ט,יח - ֹלְּעוֹלָם יִרְּאֶה ָאדָם עַצְּמוֹ כְּאִיּלּו חֶצְּיוֹ חַיָיב וְּחֶצְּיוֹ זַכַאי עָשָה מִצְּוָה א' אַשְּרָיו שֶהִכְּרִיעַ עַצְּמו לְּכַף זְּכּות עָבַר עֲבֵּׂירָה א' אוֹי לוֹ שֶהִכְּרִיעַ אֶת עַצְּמוֹ לְּכַף חוֹבָה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 80,
+          "end": 81,
+          "precision": "daf",
+          "publisher_ref": "מ"
+        }
+      ],
+      "publisher_reference": "קידושין מ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shmini-atzeres-5787.pdf",
+        "source_id": "review-quiz-shmini-atzeres-5787",
+        "locator": "47",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shmini-atzeres-5787",
+          "locator": "47",
+          "url": "https://files.zichru.com/files/review-quiz-shmini-atzeres-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shoftim-5786-22",
+      "question": "שם - אֲפִי' למ\"ד נָשִיא שֶּמָחַל עַל כְבוֹׁדוֹׁ כְבוֹׁדוֹׁ מָחּול מֶּלְֶּך שֶּמָחַל עַל כְבוֹׁדוֹׁ אֵין כְבוֹׁדוֹׁ מָחּול שֶּנֶּאֱ' ש ֹׁוֹׁם תָשִים עָלֶּיָך מֶּלְֶּך שֶּתְהֵא אֵימָתו עָלֶּיָך",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 64,
+          "end": 65,
+          "precision": "daf",
+          "publisher_ref": "לב"
+        }
+      ],
+      "publisher_reference": "קידושין לב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shoftim-5786.pdf",
+        "source_id": "review-quiz-shoftim-5786",
+        "locator": "22",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shoftim-5786",
+          "locator": "22",
+          "url": "https://files.zichru.com/files/review-quiz-shoftim-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shoftim-5786-30",
+      "question": ")אֲשֶּר אֵרַש אִּׁשָה וְֹלא לְקָחָּה (שם,ז - ִכָתַב לָּה פֵירוֹׁת כְסּות וְכֵלִים שֶּיָבוֹׁאּו עִמָּה מִּבֵית ָאבִיהָ לְבֵית ּבַעְלָּה מֵתָה ֹלא זָכָה הַּבַעַל ּבִדְבָר ים הַלָלּו מִּׁשּום רַּבִי נָתָן ָאמְרּו זָכָה הַּבַעַל ּבִדְבָרִים הַלָלּו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 94,
+          "end": 95,
+          "precision": "daf",
+          "publisher_ref": "מז"
+        }
+      ],
+      "publisher_reference": "יבמות מז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shoftim-5786.pdf",
+        "source_id": "review-quiz-shoftim-5786",
+        "locator": "30",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shoftim-5786",
+          "locator": "30",
+          "url": "https://files.zichru.com/files/review-quiz-shoftim-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-shoftim-5786-31",
+      "question": ")אֵלָיו תִשְמָעּון (שם,טו - אֲפִי' אוֹׁמֵר לְָך עֲבוֹׁר עַל א' מִכׇל מִצְוֹׁת שֶּּבַתוֹׁרָה כְגוֹׁן אֵלִיָהּו ּבְהַר הַכַרְמֶּל הַכֹׁל לְפִי שָעָה שְמַע ֹׁלו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 180,
+          "end": 181,
+          "precision": "daf",
+          "publisher_ref": "צ"
+        }
+      ],
+      "publisher_reference": "יבמות צ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-shoftim-5786.pdf",
+        "source_id": "review-quiz-shoftim-5786",
+        "locator": "31",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-shoftim-5786",
+          "locator": "31",
+          "url": "https://files.zichru.com/files/review-quiz-shoftim-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-sukkos-5787-12",
+      "question": ")בְּכֹל מוֹׁשְּבֹתֵיכֶם (שם - לְּלַּמֶדְָּך ׁשֶכ\"מ ׁשֶנֶאֱמַר בוֹ מוֹׁשָּב אֵינוֹ אֶלָּא לְַּאחַר יְּרושָּה וִּיׁשִּיבָּה דִּבְּרֵי ר' יִּׁשְּמָּעֵאל א\"ל ר\"ע הֲרֵי ֹׁשַבָּת ׁשֶנֶאֱמַר בו מוֹׁשָּבוֹת וְּנוֹהֶגֶת בֵין בָָּארֶץ בֵין בחו\"ל",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 74,
+          "end": 75,
+          "precision": "daf",
+          "publisher_ref": "לז"
+        }
+      ],
+      "publisher_reference": "קידושין לז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-sukkos-5787.pdf",
+        "source_id": "review-quiz-sukkos-5787",
+        "locator": "12",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-sukkos-5787",
+          "locator": "12",
+          "url": "https://files.zichru.com/files/review-quiz-sukkos-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-sukkos-5787-20",
+      "question": "שם - ֵכׇל מִּצְּוָּה ׁשֶהִּיא תְּלויָּה בָָּארֶץ אֵינָּה נוֹהֶגֶת אֶלָּא בָָּארֶץ...ה\"ק כׇל מִּצְּוָּה ׁשֶהִּיא חוֹבַת הַגוף נוֹהֶגֶת ב ין בָָּארֶץ בֵין בחו\"ל חוֹבַת קַרְּקַע אֵינָּה נוֹהֶגֶת אֶלָּא בָָּארֶץ",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 74,
+          "end": 75,
+          "precision": "daf",
+          "publisher_ref": "לז"
+        }
+      ],
+      "publisher_reference": "קידושין לז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-sukkos-5787.pdf",
+        "source_id": "review-quiz-sukkos-5787",
+        "locator": "20",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-sukkos-5787",
+          "locator": "20",
+          "url": "https://files.zichru.com/files/review-quiz-sukkos-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-sukkos-5787-25",
+      "question": "שם - בז' בַאֲדָּר מֵת מֹׁשֶה ופָּסַק מָּן מִּלֵירֵד וְּהָּיו מִּסְּתַפְּקִּין מִּּמָּן ׁשֶבִּכְּלֵיהֶם עַד ט\"ז בְּנִּיסָּן",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 76,
+          "end": 77,
+          "precision": "daf",
+          "publisher_ref": "לח"
+        }
+      ],
+      "publisher_reference": "קידושין לח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-sukkos-5787.pdf",
+        "source_id": "review-quiz-sukkos-5787",
+        "locator": "25",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-sukkos-5787",
+          "locator": "25",
+          "url": "https://files.zichru.com/files/review-quiz-sukkos-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-sukkos-5787-39",
+      "question": ")וְּהַנָּׁשִּים [תִּשָּכַבְּנָּה] (זכריה יד,ב - בֶן ט' ׁשָּנִּים וְּיוֹם א' גֵר עַּמוֹנִּי ומוָֹאבִּי מִּצְּרִּי וַאֲדוֹמִּי כותִּי נָּתִּין חָּלָּל ומַמְּזֵר ׁשֶבָּאו עַל כֹהֶנֶת לְּוִּיָּה 'וְּיִּשְּרְּאֵלִּית פְּסָּלוהָּ...מְּנָּא הָּנֵי מִּילֵי וכו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 136,
+          "end": 137,
+          "precision": "daf",
+          "publisher_ref": "סח"
+        }
+      ],
+      "publisher_reference": "יבמות סח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-sukkos-5787.pdf",
+        "source_id": "review-quiz-sukkos-5787",
+        "locator": "39",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-sukkos-5787",
+          "locator": "39",
+          "url": "https://files.zichru.com/files/review-quiz-sukkos-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-tazria-metzora-5786-3",
+      "question": "שם - גְבּול יֵש לָּּׁה קוֹדֶם הַזְמַן הַזֶה אֵינָּּׁה מִתְעַבֶרֶת כׇּל עִיקָּׁר תוְֹך הַזְמַן הַזֶה הִיא מֵתָּׁה וְעּובָּׁרָּּׁה מֵת לְַאחַר זְמַן הַזֶה הִיא חַיָּׁה וְעּובָּׁרָּּׁה חַי",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 24,
+          "end": 25,
+          "precision": "daf",
+          "publisher_ref": "יב"
+        }
+      ],
+      "publisher_reference": "יבמות יב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-tazria-metzora-5786.pdf",
+        "source_id": "review-quiz-tazria-metzora-5786",
+        "locator": "3",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-tazria-metzora-5786",
+          "locator": "3",
+          "url": "https://files.zichru.com/files/review-quiz-tazria-metzora-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-tazria-metzora-5786-38",
+      "question": ")יְגַּלַח אֶת כׇּל שְעָּׁרוֹ אֶת רֹאשוֹ וְאֶת זְקָּׁנוֹ (שם,ט - ֹלְפִי שֶנֶאֱמַר ֹלא תַקִיפּו פְַאת רֹאשְכֶם שוֹמֵעַ אֲנִי ַאף מְצוֹרָּׁע כֵן ת\"ל רֹאשו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 10,
+          "end": 11,
+          "precision": "daf",
+          "publisher_ref": "ה"
+        }
+      ],
+      "publisher_reference": "יבמות ה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-tazria-metzora-5786.pdf",
+        "source_id": "review-quiz-tazria-metzora-5786",
+        "locator": "38",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-tazria-metzora-5786",
+          "locator": "38",
+          "url": "https://files.zichru.com/files/review-quiz-tazria-metzora-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-tazria-metzora-5786-45",
+      "question": "שם - ּומְנָּׁא תֵימְרָּׁא דְָאמְרִינַן הוֹאִיל וְאִישְתְרִי אִישְתְרִי דְתַנְיָּׁא מְצוֹרָּׁע שֶחָּׁל ח' שֶּלוֹ בע\"פ וְרָָּׁאה קֶרִי בוֹ בַיוֹם וְטָּׁבַל ָאמְרּו חֲכָּׁמִים אע\"פ שֶאֵין טְבּול יוֹם ַאחֵר נִכְנָּׁס זֶה נִכְנָּׁס",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 14,
+          "end": 15,
+          "precision": "daf",
+          "publisher_ref": "ז"
+        }
+      ],
+      "publisher_reference": "יבמות ז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-tazria-metzora-5786.pdf",
+        "source_id": "review-quiz-tazria-metzora-5786",
+        "locator": "45",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-tazria-metzora-5786",
+          "locator": "45",
+          "url": "https://files.zichru.com/files/review-quiz-tazria-metzora-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-tazria-metzora-5786-51",
+      "question": "שם - [הִתְקַדְשִי לִי...ע\"מ שֶאֲנִי עָּׁשִיר וְנִמְצָּׁא עָּׁנִי עָּׁנִי וְנִמְצָּׁא עָּׁשִיר אֵינָּּׁה מְקּודֶשֶת] ע\"מ שֶאֲנִי עָּׁשִיר אֵין אוֹמְרִים כר\"א בֶן חַרְסוֹם וכראב\"ע ֹאֶּלָּׁא כֹל שֶבְנֵי עִירוֹ מְכַבְדִים אוֹתוֹ מִפְנֵי עוֹשְרו",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 98,
+          "end": 99,
+          "precision": "daf",
+          "publisher_ref": "מט"
+        }
+      ],
+      "publisher_reference": "קידושין מט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-tazria-metzora-5786.pdf",
+        "source_id": "review-quiz-tazria-metzora-5786",
+        "locator": "51",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-tazria-metzora-5786",
+          "locator": "51",
+          "url": "https://files.zichru.com/files/review-quiz-tazria-metzora-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-teruma-5786-26",
+      "question": "שם - ֶּׁחֲתִיכָה שֶּׁל חַטָאת טְק' שֶּּׁנִתְעָרְבָה בק' חֲתִיכוֹת שֶּׁל חַטָאוֹת טְהוֹרוֹת וְכֵן פְרּוסָה שֶּׁל לֶּׁחֶּׁם הַפָנִים טְק' ש ּנִתְעָרְבָה בק' פְרּוסוֹת שֶּׁל לֶּׁחֶּׁם הַפָנִים טְהוֹרוֹת תַעֲלֶּׁה ר\"י אוֹמֵר ֹלא תַעֲלֶּׁה...ָאמַר רַּבִי חִיָיא ּבְרֵיּה דְרַב הּונָא ּבְנִימוֹחָה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 162,
+          "end": 163,
+          "precision": "daf",
+          "publisher_ref": "פא"
+        }
+      ],
+      "publisher_reference": "יבמות פא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-teruma-5786.pdf",
+        "source_id": "review-quiz-teruma-5786",
+        "locator": "26",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-teruma-5786",
+          "locator": "26",
+          "url": "https://files.zichru.com/files/review-quiz-teruma-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-tetave-zachor-5786-5",
+      "question": ")בְנֵי ַאהֲרֹן (כח,א - הַסְמִיכוֹת וְהַתְנּופוֹת וְהַהַגָּשוֹת וְהַקְמִיצוֹת וְהַ[הַ]קְטָּרוֹת וְהַמְלִיקוֹת וְהַקַבָּלוֹת וְהַּזָּאוֹת– נוֹהֲגִים בַאֲנָּשִים וְֹלא בְנָּשִים",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 72,
+          "end": 73,
+          "precision": "daf",
+          "publisher_ref": "לו"
+        }
+      ],
+      "publisher_reference": "קידושין לו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-tetave-zachor-5786.pdf",
+        "source_id": "review-quiz-tetave-zachor-5786",
+        "locator": "5",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-tetave-zachor-5786",
+          "locator": "5",
+          "url": "https://files.zichru.com/files/review-quiz-tetave-zachor-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-toldos-5786-1",
+      "question": ")וַיְהִי יִצְחָק בֶּן ַארְבָעִים שָנָה (כה,כ - ּוכְתִיב וְיִצְחָק בֶּן שִשִים שָנָה בְלֶּדֶּת אוֹתָם א\"ל יִצְחָק עָקּור הָיָה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 128,
+          "end": 129,
+          "precision": "daf",
+          "publisher_ref": "סד"
+        }
+      ],
+      "publisher_reference": "יבמות סד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-toldos-5786.pdf",
+        "source_id": "review-quiz-toldos-5786",
+        "locator": "1",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-toldos-5786",
+          "locator": "1",
+          "url": "https://files.zichru.com/files/review-quiz-toldos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-toldos-5786-8",
+      "question": "שם - וְיָצְָאה חִנָם אֵלּו יְמֵי בַגְרּות אֵין כֶּסֶּף...ֹלא נִצְרְכָה אֶּלָא לְבֶּגֶּר דְַאיְלוֹנִית סד\"א בְנַעֲרּות תִיפוֹק בְבַגְרּות לָא תִיפוֹק קמ\"ל",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 8,
+          "end": 9,
+          "precision": "daf",
+          "publisher_ref": "ד"
+        }
+      ],
+      "publisher_reference": "קידושין ד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-toldos-5786.pdf",
+        "source_id": "review-quiz-toldos-5786",
+        "locator": "8",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-toldos-5786",
+          "locator": "8",
+          "url": "https://files.zichru.com/files/review-quiz-toldos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-toldos-5786-12",
+      "question": ")וַיִמְלְאּו יָמֶּיהָ לָלֶּדֶּת (שם,כד - אֵיזֶּהּו בֶּן ח' כֹל שֶֹּּלא כָלּו לוֹ חֳדָשָיו רַבִי אוֹמֵר סִימָנִין מוֹכִיחִין עָלָיו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 160,
+          "end": 161,
+          "precision": "daf",
+          "publisher_ref": "פ"
+        }
+      ],
+      "publisher_reference": "יבמות פ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-toldos-5786.pdf",
+        "source_id": "review-quiz-toldos-5786",
+        "locator": "12",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-toldos-5786",
+          "locator": "12",
+          "url": "https://files.zichru.com/files/review-quiz-toldos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-toldos-5786-23",
+      "question": "שם - הַָאחִין שֶּחָלְקּו הֲרֵי הֵן כְלָקוֹחוֹת פָחוֹת מִשְתּות נִקְנֶּה מִקָח יָתֵר עַל שְתּות בָטֵל מִקָח שְתּות קָנָה ּו מַחְזִיר אוֹנָאה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 84,
+          "end": 85,
+          "precision": "daf",
+          "publisher_ref": "מב"
+        }
+      ],
+      "publisher_reference": "קידושין מב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-toldos-5786.pdf",
+        "source_id": "review-quiz-toldos-5786",
+        "locator": "23",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-toldos-5786",
+          "locator": "23",
+          "url": "https://files.zichru.com/files/review-quiz-toldos-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-tzav-hagadol-5786-30",
+      "question": ")כִּי כׇּל אֹכֵּל חֵּלֶב (שם,כה - א\"ל ע\"א ָאכַלְּתָ חֵּלֶב וְהַלָה ׁשוֹתֵּק נֶאֱמָן וְתַנָא ּתּונָא א\"ל ע\"א ָאכַלְּתָ חֵּלֶב וְהַלָה אוֹמֵּר ֹלא ָאכַלְּתִּי פָט ּור טַעְמָא דְָאמַר ֹלא הָא אִּיׁשְּתִּיק מְהֵּימַן",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 130,
+          "end": 131,
+          "precision": "daf",
+          "publisher_ref": "סה"
+        }
+      ],
+      "publisher_reference": "קידושין סה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-tzav-hagadol-5786.pdf",
+        "source_id": "review-quiz-tzav-hagadol-5786",
+        "locator": "30",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-tzav-hagadol-5786",
+          "locator": "30",
+          "url": "https://files.zichru.com/files/review-quiz-tzav-hagadol-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-tzav-hagadol-5786-40",
+      "question": ")ַאלְמָנָה וְיָתוֹם (שם - ְסָפֵּק בֶן ט' וְכּו׳ א\"ל רָבָא לְר\"נ לֵּימָא הַלְֵּך ַאחַר רוֹב נָׁשִּים וְרוֹב נָׁשִּים לְט' יָלְדָן א\"ל נְׁשֵּי דִּידַן לז' יָל דָן א\"ל נְׁשֵּי דִּידְכּו ָהָוּו רּובָא דְעָלְמָא...אֶלָא אֵּימָא רוֹב הַּיוֹלֶדֶת לְט' עּובָרָּה נִּיכ ר לִּׁשְלִּיׁש יָמֶיהָ וְהַאי מִּדְֹלא הּוכַר לִּׁשְלִּיׁש יָמֶיהָ אִּיּתְרַע לֵּיּה רּובָא",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 74,
+          "end": 75,
+          "precision": "daf",
+          "publisher_ref": "לז"
+        }
+      ],
+      "publisher_reference": "יבמות לז",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-tzav-hagadol-5786.pdf",
+        "source_id": "review-quiz-tzav-hagadol-5786",
+        "locator": "40",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-tzav-hagadol-5786",
+          "locator": "40",
+          "url": "https://files.zichru.com/files/review-quiz-tzav-hagadol-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vaera-5786-2",
+      "question": ")ּושְמִי ה' ֹלא נוֹדַעְתִי לָהֶׁם (שם,ג - ַשֵם בֶׁן ד' אוֹתִּיוֹת חֲכָמִים מוֹסְרִין אוֹתוֹ לְתַלְמִידֵיהֶׁן פַעַם א' בְשָבּועַ וְָאמְרִי לַּה פַעֲמַיִם בְשָבּוע",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 142,
+          "end": 143,
+          "precision": "daf",
+          "publisher_ref": "עא"
+        }
+      ],
+      "publisher_reference": "קידושין עא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vaera-5786.pdf",
+        "source_id": "review-quiz-vaera-5786",
+        "locator": "2",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vaera-5786",
+          "locator": "2",
+          "url": "https://files.zichru.com/files/review-quiz-vaera-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vaera-5786-8",
+      "question": ")וַאֲנִי עֲרַל שְפָתָיִם (שם - הַשְתָא דְָאמְרַתְ קְרִּיָיה מְעַכְבָא לְפִיכְָך אִלֵם וְאִלֶׁמֶׁת שֶׁחָלְצּו חֲלִיצָתָן פְסּולָה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 208,
+          "end": 209,
+          "precision": "daf",
+          "publisher_ref": "קד"
+        }
+      ],
+      "publisher_reference": "יבמות קד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vaera-5786.pdf",
+        "source_id": "review-quiz-vaera-5786",
+        "locator": "8",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vaera-5786",
+          "locator": "8",
+          "url": "https://files.zichru.com/files/review-quiz-vaera-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vaeschanan-nachamu-5786-16",
+      "question": "שם - ֹלא יִבָטֵל ָאדָם מפ\"ו אא\"כ יֵש לוֹ בָנִים ב\"ש אוֹמְרִים ב' זְכָרִים וב\"ה אוֹמְרִים זָכָר ּונְקֵבָה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 122,
+          "end": 123,
+          "precision": "daf",
+          "publisher_ref": "סא"
+        }
+      ],
+      "publisher_reference": "יבמות סא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vaeschanan-nachamu-5786.pdf",
+        "source_id": "review-quiz-vaeschanan-nachamu-5786",
+        "locator": "16",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vaeschanan-nachamu-5786",
+          "locator": "16",
+          "url": "https://files.zichru.com/files/review-quiz-vaeschanan-nachamu-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vaeschanan-nachamu-5786-24",
+      "question": ")ּולְמַדְתֶם אֹתָם ּושְמַרְתֶם לַעֲשֹתָם (ה,א - ּכׇל הָאוֹמֵר אֵין לוֹ אֶלָא תוֹרָה...אֲפִי' תוֹרָה אֵין לוֹ מ\"ט ָאמַר רַב פָפָא ָאמַר קְרָא וְלִמַדְתֶם וַעֲשִיתֶם ּכֹל שֶיֶשְנוֹ בַעֲשִיָה יֶשְנוֹ בִלְמִידָה ּכֹל שֶאֵינוֹ בַעֲשִיָה אֵינוֹ בִלְמִידָה",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 218,
+          "end": 219,
+          "precision": "daf",
+          "publisher_ref": "קט"
+        }
+      ],
+      "publisher_reference": "יבמות קט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vaeschanan-nachamu-5786.pdf",
+        "source_id": "review-quiz-vaeschanan-nachamu-5786",
+        "locator": "24",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vaeschanan-nachamu-5786",
+          "locator": "24",
+          "url": "https://files.zichru.com/files/review-quiz-vaeschanan-nachamu-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vaeschanan-nachamu-5786-29",
+      "question": "שם - ָאֵין לְָך ּכׇל מִצְוָה ּומִצְוָה שֶּכְתּובָה בַתוֹרָה שֶמַתַן שְכָרָּה בְצִּדָּה שֶאֵין תְחִיַית הַמֵתִים תְלּוי ֹה בָּה ...אֶלָא לְמַעַן יִיטַב לְָך לְעוֹלָם שֶּכּולו טוֹב ּולְמַעַן יַאֲרִיכֻׁן יָמֶיָך לְעוֹלָם שֶּכּולוֹ ָארוְֹך",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 78,
+          "end": 79,
+          "precision": "daf",
+          "publisher_ref": "לט"
+        }
+      ],
+      "publisher_reference": "קידושין לט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vaeschanan-nachamu-5786.pdf",
+        "source_id": "review-quiz-vaeschanan-nachamu-5786",
+        "locator": "29",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vaeschanan-nachamu-5786",
+          "locator": "29",
+          "url": "https://files.zichru.com/files/review-quiz-vaeschanan-nachamu-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vaeschanan-nachamu-5786-45",
+      "question": ")וְֹלא תִתְחַתֵן בָם (ז,ג - נׇכְרִית מְנָלַן ָאמַר קְרָא ֹלא תִתְחַתֵן בָם אַשְּכַחְנָא ּדְלָא תָפְסִי בַּה קִיּדּושֵי וְלָדָּה ּכְמוֹתָּה מְנָלַן ָאמַר רַ' יוֹחָנָן מִשּום ִרשב\"י ּדְָאמַר קְרָא ּכִי יָסִיר אֶת בִנְָך מֵַאחֲרַי בִנְָך הַבָא מ יִשְרְאֵלִית קָרּוי בִנְָך וְאֵין בִנְָך הַבָא מִן הַּנׇכְרִית קָרּוי בִנְָך אֶלָא בְנָּה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 136,
+          "end": 137,
+          "precision": "daf",
+          "publisher_ref": "סח"
+        }
+      ],
+      "publisher_reference": "קידושין סח",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vaeschanan-nachamu-5786.pdf",
+        "source_id": "review-quiz-vaeschanan-nachamu-5786",
+        "locator": "45",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vaeschanan-nachamu-5786",
+          "locator": "45",
+          "url": "https://files.zichru.com/files/review-quiz-vaeschanan-nachamu-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayakhel-pekudei-hachodesh-5786-3",
+      "question": "בְכֹל מֹשְבֹתֵּיכֶׂם (שם ),ג - ְת\"ל ֹלא תְבַעֲרּו אֵּש בְכֹל מוֹשְבוֹתֵּיכֶׂם ּולְהַלָן הּוא אוֹמֵּר וְהָיּו אֵּלֶׂה לָכֶׂם לְחֻקַת מִשְפָט לְדוֹרוֹתֵּיכֶׂם ב כֹל ְמוֹשְבוֹתֵּיכֶׂם מָה מוֹשָבוֹת הָאֲמּורִים לְהַלָן בב\"ג ַאף מוֹשָבוֹת הָאֲמּורִים כָאן בב\"ד וְָאמַר רַחֲמָנָא ֹלא ת בַעֲרּו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 12,
+          "end": 13,
+          "precision": "daf",
+          "publisher_ref": "ו"
+        }
+      ],
+      "publisher_reference": "יבמות ו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayakhel-pekudei-hachodesh-5786.pdf",
+        "source_id": "review-quiz-vayakhel-pekudei-hachodesh-5786",
+        "locator": "3",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayakhel-pekudei-hachodesh-5786",
+          "locator": "3",
+          "url": "https://files.zichru.com/files/review-quiz-vayakhel-pekudei-hachodesh-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayakhel-pekudei-hachodesh-5786-8",
+      "question": ")וְעִזִים (שם,ו - ָבְהֵּמָה גַסָה נִקְנֵּית בִמְסִירָה וְהַדַקָה בְהַגְבָהָה דִבְרֵּי ר\"מ ור\"א וחכ\"א בְהֵּמָה דַקָה נִקְנֵּית בִמְשִיכ ה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 50,
+          "end": 51,
+          "precision": "daf",
+          "publisher_ref": "כה"
+        }
+      ],
+      "publisher_reference": "קידושין כה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayakhel-pekudei-hachodesh-5786.pdf",
+        "source_id": "review-quiz-vayakhel-pekudei-hachodesh-5786",
+        "locator": "8",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayakhel-pekudei-hachodesh-5786",
+          "locator": "8",
+          "url": "https://files.zichru.com/files/review-quiz-vayakhel-pekudei-hachodesh-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayakhel-pekudei-hachodesh-5786-13",
+      "question": "שם - הַסְמִיכוֹת וְהַתְנּופוֹת וְהַהַגָשוֹת וְהַקְמִיצוֹת וְהַ[הַ]קְטָרוֹת וְהַמְלִיקוֹת וְהַקַבָלוֹת וְהַזָאוֹת נוֹהֲגִי ם בַאֲנָשִים וְֹלא בְנָשִים חּוץ מִמִנְחַת סוֹטָה ּונְזִירָה שֶׂהֵּן מְנִיפוֹת",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 72,
+          "end": 73,
+          "precision": "daf",
+          "publisher_ref": "לו"
+        }
+      ],
+      "publisher_reference": "קידושין לו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayakhel-pekudei-hachodesh-5786.pdf",
+        "source_id": "review-quiz-vayakhel-pekudei-hachodesh-5786",
+        "locator": "13",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayakhel-pekudei-hachodesh-5786",
+          "locator": "13",
+          "url": "https://files.zichru.com/files/review-quiz-vayakhel-pekudei-hachodesh-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayakhel-pekudei-hachodesh-5786-43",
+      "question": ")וְקִדַשְתָ אֹתוֹ וְכִהֵּן לִי (שם,יג - זָר שֶׂשִימֵּש בְשַבָת רַבִי חִיָיא אוֹמֵּר חַיָיב ב' בַר קַפָרָא אוֹמֵּר אֵּין חַיָיב אֶׂלָא א' קָפַץ רַבִי חִיָי א וְנִשְבַע ָהָעֲבוֹדָה כְָך שָמַעְתִי מֵּרַבִי ב' קָפַץ בַר קַפָרָא וְנִשְבַע ה'עֲבוֹדָה כְָך שָמַעְתִי מֵּרַבִי א",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 64,
+          "end": 65,
+          "precision": "daf",
+          "publisher_ref": "לב"
+        }
+      ],
+      "publisher_reference": "יבמות לב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayakhel-pekudei-hachodesh-5786.pdf",
+        "source_id": "review-quiz-vayakhel-pekudei-hachodesh-5786",
+        "locator": "43",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayakhel-pekudei-hachodesh-5786",
+          "locator": "43",
+          "url": "https://files.zichru.com/files/review-quiz-vayakhel-pekudei-hachodesh-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayechi-5786-22",
+      "question": ")בְכֹרִּי אַתָה (שם,ג - וְאֶּּלָא בְכוֹר דְקַרְיֵיּה רַחֲמָנָא לְמַאי הִּלְכְתָא לִּגְרִּיעּותָא מָה בְכוֹר אֵינוֹ נוֹטֵל בָרָאּוי כִּבְמּוחְזָק ַאף הַאי אֵינוֹ נוֹטֵל בָרָאּוי כִּבְמּוחְזָק",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 48,
+          "end": 49,
+          "precision": "daf",
+          "publisher_ref": "כד"
+        }
+      ],
+      "publisher_reference": "יבמות כד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayechi-5786.pdf",
+        "source_id": "review-quiz-vayechi-5786",
+        "locator": "22",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayechi-5786",
+          "locator": "22",
+          "url": "https://files.zichru.com/files/review-quiz-vayechi-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayechi-5786-28",
+      "question": ")ּובִּרְצֹנָם עִּקְרּו שוֹר (שם - ֵבְהֵמָה גַסָה נִּקְנֵית בִּמְסִּירָה וְהַדַקָה בְהַגְבָהָה דִּבְרֵי ר\"מ...וחכ\"א זוֹ וְזוֹ נִּקְנֵית בִּמְשִּיכָה ר\"ש אוֹמ ר זוֹ וְזוֹ בְהַגְבָהָה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 50,
+          "end": 51,
+          "precision": "daf",
+          "publisher_ref": "כה"
+        }
+      ],
+      "publisher_reference": "קידושין כה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayechi-5786.pdf",
+        "source_id": "review-quiz-vayechi-5786",
+        "locator": "28",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayechi-5786",
+          "locator": "28",
+          "url": "https://files.zichru.com/files/review-quiz-vayechi-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayeilech-5786-33",
+      "question": ")וְלַמְדָּה אֶּת בְנֵי יִשְרָאֵל שִימָּה בְפִיהֶּם (שם - ִמִנַיִן שֶּחַּיָיב ָאדָם לִשְנוֹת לְתַלְמִידוֹ עַד שֶּּיִלְמָדֶּנּו שֶּנֶּאֱמַר וְלַמְדָּה אֶּת בְנֵי יִשְרָאֵל ּומִנַי ן עַד שֶּּתְהֵא סְדּורָה בְפִיהֶּם שֶּנֶּאֱמַר שִימָּה בְפִיהֶּם",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 240,
+          "end": 241,
+          "precision": "daf",
+          "publisher_ref": "קכ"
+        }
+      ],
+      "publisher_reference": "יבמות קכ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayeilech-5786.pdf",
+        "source_id": "review-quiz-vayeilech-5786",
+        "locator": "33",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayeilech-5786",
+          "locator": "33",
+          "url": "https://files.zichru.com/files/review-quiz-vayeilech-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayeira-5787-19",
+      "question": "שם - ג' סִימָנִים יֵּש בְּאּוּמָה זוֹ הָרַחְּמָנִים וְּהַבַיְּישָנִין וְּגוֹמְּלֵּי חֲסָדִים רַחְּמָנִים",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 158,
+          "end": 159,
+          "precision": "daf",
+          "publisher_ref": "עט"
+        }
+      ],
+      "publisher_reference": "יבמות עט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf",
+        "source_id": "review-quiz-vayeira-5787",
+        "locator": "19",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayeira-5787",
+          "locator": "19",
+          "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf"
+        },
+        {
+          "source_id": "review-quiz-vayera-5786",
+          "locator": "16",
+          "url": "https://files.zichru.com/files/review-quiz-vayera-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayeira-5787-31",
+      "question": ")וַתָבֹא הַבְּכִירָה וַתִשְּכַב אֶׁת ָאבִיהָ (שם - ָאמַר ר\"י ָאמַר ר' אַסִי מִתְּיַיחֵּד ָאדָם עִם אֲחוֹתוֹ וְּדָר עִם אִּמוֹ וְּעִם בִתוֹ כִי ַאמְּרִיתַּה קַּמֵּיּה דִשְּמּואֵּל ָָאמַר ָאסּור לְּהִתְּיַיחֵּד עִם כׇּל עֲרָיוֹת שֶׁבַתוֹרָה וַאֲפִי' עִם בְּהֵּמ ה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 162,
+          "end": 163,
+          "precision": "daf",
+          "publisher_ref": "פא"
+        }
+      ],
+      "publisher_reference": "קידושין פא",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf",
+        "source_id": "review-quiz-vayeira-5787",
+        "locator": "31",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayeira-5787",
+          "locator": "31",
+          "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf"
+        },
+        {
+          "source_id": "review-quiz-vayera-5786",
+          "locator": "31",
+          "url": "https://files.zichru.com/files/review-quiz-vayera-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayeira-5787-32",
+      "question": ")אֲבִי מוָֹאב עַד הַיוֹם (שם,לז - ַא\"ל דוֹאֵּג הָאֲדוֹמִי עַד שֶׁאַתָה מְּשַאֵּיל עָלָיו אִם הָגּון הּוא לַּמַלְּכּות אִם לָאו שְַּאל עָלָיו אִם רָאּוי לָבֹא ב קָהָל אִם לָאו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 152,
+          "end": 153,
+          "precision": "daf",
+          "publisher_ref": "עו"
+        }
+      ],
+      "publisher_reference": "יבמות עו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf",
+        "source_id": "review-quiz-vayeira-5787",
+        "locator": "32",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayeira-5787",
+          "locator": "32",
+          "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf"
+        },
+        {
+          "source_id": "review-quiz-vayera-5786",
+          "locator": "32",
+          "url": "https://files.zichru.com/files/review-quiz-vayera-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayeira-5787-33",
+      "question": "שם - גֵּר עַּמוֹנִי ּומוָֹאבִי אִיכָא בֵּינַיְּיהּו וה\"ק כׇּל הָאֲסּורִים לָבֹא בַקָהָל ּומַאי נִיהּו גֵּר עַּמוֹנִי ּומוָֹאבִי מּותָרִין לָבֹא זֶׁה בָזֶׁה אִי הָכִי מַאי ר\"י ָאוֹסֵּר ה\"ק אע\"פ שר\"י אוֹסֵּר גֵּר בְּמַמְּזֶׁרֶׁת ה\"מ גֵּר דְּרָאּוי לָבֹא בַקָה ל אֲבָל גֵּר עַּמוֹנִי ּומוָֹאבִי דְּאֵּין רְּאּויִין לָבֹא בַקָהָל לָא",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 148,
+          "end": 149,
+          "precision": "daf",
+          "publisher_ref": "עד"
+        }
+      ],
+      "publisher_reference": "קידושין עד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf",
+        "source_id": "review-quiz-vayeira-5787",
+        "locator": "33",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayeira-5787",
+          "locator": "33",
+          "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf"
+        },
+        {
+          "source_id": "review-quiz-vayera-5786",
+          "locator": "33",
+          "url": "https://files.zichru.com/files/review-quiz-vayera-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayeira-5787-43",
+      "question": ")ּובְּתּואֵּל יָלַד אֶׁת רִבְּקָה (שם,כג - אֵּין צַדִיק נִפְּטָר מִן הָעוֹלָם עַד שֶׁנִבְּרָא צַדִיק כְּמוֹתוֹ שֶׁנֶׁאֱמַר וְּזָרַח הַשֶׁמֶׁש ּובָא הַשָמֶׁש",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 144,
+          "end": 145,
+          "precision": "daf",
+          "publisher_ref": "עב"
+        }
+      ],
+      "publisher_reference": "קידושין עב",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf",
+        "source_id": "review-quiz-vayeira-5787",
+        "locator": "43",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayeira-5787",
+          "locator": "43",
+          "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf"
+        },
+        {
+          "source_id": "review-quiz-vayera-5786",
+          "locator": "43",
+          "url": "https://files.zichru.com/files/review-quiz-vayera-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayetze-5786-1-29",
+      "question": ")הָׁבָׁה אֶׁת אִשְּתִי...וְָּאבוָֹאה אֵּלֶׁיהָׁ (שם,כא - כׇל מִי שֶׁאֵּין עוֹסֵּק בִפְּרִיָׁה ּורְּבִיָׁה כְּאִילּו שוֹפְֵּך דָׁמִים",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 126,
+          "end": 127,
+          "precision": "daf",
+          "publisher_ref": "סג"
+        }
+      ],
+      "publisher_reference": "יבמות סג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayetze-5786-1.pdf",
+        "source_id": "review-quiz-vayetze-5786-1",
+        "locator": "29",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayetze-5786-1",
+          "locator": "29",
+          "url": "https://files.zichru.com/files/review-quiz-vayetze-5786-1.pdf"
+        },
+        {
+          "source_id": "review-quiz-vayetze-5787",
+          "locator": "32",
+          "url": "https://files.zichru.com/files/review-quiz-vayetze-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayetze-5786-1-35",
+      "question": ")כִי בְּכׇל כֹחִי עָׁבַדְּתִי אֶׁת אֲבִיכֶׁן (לא,ו - ֹאֶׁלָׁא בִסְּבָׁרָׁא קָׁמִיפַלְּגִי ריה\"ג סָׁבַר מִסְּתַבְּרָׁא גְּאּולַת אֲחֵּרִים לְּשִיעְּבּוד דְּאִי ָאמְּרַתְּ לְּשִחְּרּור הֲוו מִימַנְּעִי וְּלָׁא פָׁרְּקִי לֵּיּה ור\"ע סָׁבַר מִסְּתַבְּרָׁא גְּאּולַת קְּרוֹבִי ם לְּשִיעְּבּוד דְּאִי ָאמְּרַתְּ לְּשִחְּרּור כׇל יוֹמָׁא וְּיוֹמָׁא אֲזַל ּומְּזַבֵּין נַפְּשֵּיּה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 30,
+          "end": 31,
+          "precision": "daf",
+          "publisher_ref": "טו"
+        }
+      ],
+      "publisher_reference": "קידושין טו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayetze-5786-1.pdf",
+        "source_id": "review-quiz-vayetze-5786-1",
+        "locator": "35",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayetze-5786-1",
+          "locator": "35",
+          "url": "https://files.zichru.com/files/review-quiz-vayetze-5786-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayetze-5786-1-37",
+      "question": "שם - מִנַיִן שֶׁמַעֲשֵּה הַבַת לָָׁאב שֶׁנֶׁאֱמַר וְּכִי יִמְּכֹר אִיש אֶׁת בִתוֹ לְָּאמָׁה מָׁה ָאמָׁה מַעֲשֵּה יָׁדֶׁיהָׁ לְּרַבָּׁה ַָׁאף בַת נָׁמֵּי מַעֲשֵּה יָׁדֶׁיהָׁ לְָּאבִיה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 6,
+          "end": 7,
+          "precision": "daf",
+          "publisher_ref": "ג"
+        }
+      ],
+      "publisher_reference": "קידושין ג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayetze-5786-1.pdf",
+        "source_id": "review-quiz-vayetze-5786-1",
+        "locator": "37",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayetze-5786-1",
+          "locator": "37",
+          "url": "https://files.zichru.com/files/review-quiz-vayetze-5786-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayetze-5787-39",
+      "question": ")כִּי בְּכׇל כֹּחִי עָבַדְתִּי אֶת אֲבִיכֶן (לא,ו - ֹ אֶלָּא בִּסְבָרָא קָמִיפַּלְגִי ריה\"ג סָבַר מִסְתַּבְּרָא גְּאּולַּת אֲחֵרִים לְשִׁיעְּבּוד דְּאִי ָאמְרַתְּ לְשִׁחְרּור הֲוו מִימַּנְעִי וְלָא פָּרְקִי לֵיּה ור\"ע סָבַר מִסְתַּבְּרָא גְּאּולַּת קְרוֹבִיּם לְשִׁיעְּבּוד דְּאִי ָאמְרַתְּ לְשִׁחְרּור כׇּל יוֹמָא וְיוֹמָא אֲזַל ּומְזַבֵּין נַפְשֵׁיה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 30,
+          "end": 31,
+          "precision": "daf",
+          "publisher_ref": "טו"
+        }
+      ],
+      "publisher_reference": "קידושין טו",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayetze-5787.pdf",
+        "source_id": "review-quiz-vayetze-5787",
+        "locator": "39",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayetze-5787",
+          "locator": "39",
+          "url": "https://files.zichru.com/files/review-quiz-vayetze-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayigash-5786-1",
+      "question": ")בְּאׇזְּנֵי אֲדֹנִי (מד,יח - ׇהִכָּהּו עַל עֵינוֹ וְּסִמְּאָּּה עַל אׇזְּנוֹ וְּחֵרְּשָּּה עֶבֶד יוֹצֵא בָּהֶן לְּחֵירּות נֶגֶד עֵינוֹ וְּאֵינוֹ רוֹאֶה כְּנֶגֶד א זְּנוֹ וְּאֵינוֹ שוֹמֵעַ אֵין עֶבֶד יוֹצֵא בָּהֶן לְּחֵירּות...שָּאנֵי ָאדָּם דְּכֵיוָּן דְּבַר דַעַת הּו א אִיהּו מְּיבַעֵית נַפְּשֵיּה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 48,
+          "end": 49,
+          "precision": "daf",
+          "publisher_ref": "כד"
+        }
+      ],
+      "publisher_reference": "קידושין כד",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayigash-5786.pdf",
+        "source_id": "review-quiz-vayigash-5786",
+        "locator": "1",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayigash-5786",
+          "locator": "1",
+          "url": "https://files.zichru.com/files/review-quiz-vayigash-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayigash-5786-8",
+      "question": "כִי ְּש ַנ ִםי )יָּלְּדָּה ּלִי אִשְּתִי (שם,כז - כׇל זְּמַן שֶבַשּוק ָאבִיו וְּאִמוֹ נֶאֱמָּנִים עָּלָּיו נֶאֱסַף מִן הַשּוק אֵין נֶאֱמָּנִים עָּלָּיו מ\"ט ָאמַר רָּבָּא הוֹאִיל וְּיָּצָּא ִעָּלָּיו שֵם אֲסּופִי וְָּאמַר רָּבָּא ּובִשְּנֵי רְּעָּבוֹן אע\"פ שֶנֶאֱסַף מִן הַשּוק ָאב יו וְּאִמוֹ נֶאֱמָּנִים עָּלָּיו",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 146,
+          "end": 147,
+          "precision": "daf",
+          "publisher_ref": "עג"
+        }
+      ],
+      "publisher_reference": "קידושין עג",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayigash-5786.pdf",
+        "source_id": "review-quiz-vayigash-5786",
+        "locator": "8",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayigash-5786",
+          "locator": "8",
+          "url": "https://files.zichru.com/files/review-quiz-vayigash-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayigash-5786-36",
+      "question": ")יְּמֵי שְּנֵי מְּגּורַי (מז,ט - אֶת מִסְּפַר יָּמֶיָך אֲמַּלֵא אֵּלּו שְּנֵי דוֹרוֹת זָּכָּה מַשְּלִימִין לוֹ ֹלא זָּכָּה פוֹחֲתִין לוֹ דִבְּרֵי ר\"ע וחכ\"א זָּכָּה מוֹסִיפִים לוֹ ֹלא ֹזָּכָּה פוֹחֲתִין לו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 100,
+          "end": 101,
+          "precision": "daf",
+          "publisher_ref": "נ"
+        }
+      ],
+      "publisher_reference": "יבמות נ",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayigash-5786.pdf",
+        "source_id": "review-quiz-vayigash-5786",
+        "locator": "36",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayigash-5786",
+          "locator": "36",
+          "url": "https://files.zichru.com/files/review-quiz-vayigash-5786.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayishlach-5787-4",
+      "question": "שם - ָ בְּהֵמָה גַּסָּה נִקְנֵית בִּמְסִירָה וְהַדַּקָּה בְּהַגְבָּהָה דִּבְרֵי ר\"מ ור\"א וחכ\"א בְּהֵמָה דַּקָּה נִקְנֵית בִּמְשִׁיכ ה",
+      "tractate": "Kiddushin",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Kiddushin",
+          "start": 50,
+          "end": 51,
+          "precision": "daf",
+          "publisher_ref": "כה"
+        }
+      ],
+      "publisher_reference": "קידושין כה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayishlach-5787.pdf",
+        "source_id": "review-quiz-vayishlach-5787",
+        "locator": "4",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayishlach-5787",
+          "locator": "4",
+          "url": "https://files.zichru.com/files/review-quiz-vayishlach-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-vayishlach-5787-39",
+      "question": "ֵ אֲנִי א - ַׁ ל ש - )דַּי פְּרֵה ּורְבֵה (שם,יא - הָאִיׁש מְצֻוֶּוה עַל פְּרִיָּה ּורְבִיָּה אֲבָל ֹלא הָאִשָּׁה...מנה\"מ...פְּרֵה ּורְבֵה וְלָא קָָאמַר פְּרּו ּורְבּו",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 130,
+          "end": 131,
+          "precision": "daf",
+          "publisher_ref": "סה"
+        }
+      ],
+      "publisher_reference": "יבמות סה",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-vayishlach-5787.pdf",
+        "source_id": "review-quiz-vayishlach-5787",
+        "locator": "39",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-vayishlach-5787",
+          "locator": "39",
+          "url": "https://files.zichru.com/files/review-quiz-vayishlach-5787.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ZICHRU-review-quiz-yisro-5786-44",
+      "question": "שם - מְׁנַשֶה הָרַג אֶת יְׁשַעְׁיָה ָאמַר רָבָא מֵּידָן ּדַיְׁינֵּיּה וְׁקַטְׁלֵּיּה א\"ל מֹשֶה רַבְָׁך ָאמַר כִּי ֹלא יִּרְַׁאנִּי הָָאדָם וָחָי וְׁאַתְׁ ָאמְׁרַתְׁ וָאֶרְׁאֶה אֶת ה׳ יוֹשֵּב עַל כִּּסֵּא רָם וְׁנִּּׂשָא",
+      "tractate": "Yevamot",
+      "primary_corpus": "bavli",
+      "locations": [
+        {
+          "tractate": "Yevamot",
+          "start": 98,
+          "end": 99,
+          "precision": "daf",
+          "publisher_ref": "מט"
+        }
+      ],
+      "publisher_reference": "יבמות מט",
+      "review_status": "awaiting_user_review",
+      "provenance": {
+        "url": "https://files.zichru.com/files/review-quiz-yisro-5786.pdf",
+        "source_id": "review-quiz-yisro-5786",
+        "locator": "44",
+        "accessed": "2026-12-03",
+        "publisher": "Zichru",
+        "adaptation": "PDF extraction with inferred spaces inhibited; whitespace collapsed"
+      },
+      "occurrences": [
+        {
+          "source_id": "review-quiz-yisro-5786",
+          "locator": "44",
+          "url": "https://files.zichru.com/files/review-quiz-yisro-5786.pdf"
+        }
+      ]
+    }
+  ],
+  "label_basis": "publisher location only; no generated gold answers or supporting excerpts",
+  "scope": "Publicly indexed 5786–5787 quiz files observed by 2026-12-03; not a claim of complete publisher archive"
+}

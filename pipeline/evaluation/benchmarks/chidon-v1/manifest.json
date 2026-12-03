@@ -1,0 +1,65 @@
+{
+  "benchmark_id": "chidon",
+  "version": 1,
+  "accessed": "2026-12-03",
+  "sources": [
+    {
+      "id": "kiddushin",
+      "url": "https://www.dafyomi.co.il/kidushin/chidon/kd-cd-alla.htm",
+      "file": "sources/kiddushin.html",
+      "sha256": "8c3e29ba9996b55fbf135eb319d7b1ad93c91db703202c78072781eefc77918c",
+      "accessed": "2026-12-03",
+      "item_count": 164
+    },
+    {
+      "id": "yevamot",
+      "url": "https://www.dafyomi.co.il/yevamos/chidon/ye-cd-alla.htm",
+      "file": "sources/yevamot.html",
+      "sha256": "eb043ee02ef5a10a6315d5264820beab0ef48690c04807f56bac3be102b34821",
+      "accessed": "2026-12-03",
+      "item_count": 621
+    }
+  ],
+  "question_counts": {
+    "Kiddushin": 158,
+    "Yevamot": 606
+  },
+  "audited_items": 785,
+  "retained_questions": 764,
+  "audit_status_counts": {
+    "included": 764,
+    "excluded": 21
+  },
+  "exclusion_reasons": {
+    "context_dependency_requires_review": 10,
+    "commentary_dependency": 6,
+    "ambiguous_or_out_of_corpus_reference": 4,
+    "missing_reference": 1
+  },
+  "precision_counts": {
+    "daf": 26,
+    "amud": 738
+  },
+  "exact_normalized_overlap_with_legacy": [],
+  "source_counts": {
+    "kiddushin": {
+      "included": 158,
+      "excluded": 6
+    },
+    "yevamot": {
+      "included": 606,
+      "excluded": 15
+    }
+  },
+  "inaccessible_files": [],
+  "parser_versions": {
+    "pymupdf": "1.26.7",
+    "normalization": "Whitespace collapse; dedupe also removes Hebrew marks; original extracted wording retained"
+  },
+  "limitations": [
+    "Location overlap is not answer completeness or correctness.",
+    "Labels have not been individually reviewed by the user.",
+    "Mixed out-of-corpus citations excluded unless independently usable alternatives are explicit; none inferred.",
+    "PDF visual spacing and parentheses may differ in extracted text."
+  ]
+}

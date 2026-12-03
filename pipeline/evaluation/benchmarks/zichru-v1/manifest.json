@@ -1,0 +1,940 @@
+{
+  "benchmark_id": "zichru",
+  "version": 1,
+  "accessed": "2026-12-03",
+  "sources": [
+    {
+      "id": "review-quiz-acharei-mos-kedoshim-5786",
+      "url": "https://files.zichru.com/files/review-quiz-acharei-mos-kedoshim-5786.pdf",
+      "file": "sources/review-quiz-acharei-mos-kedoshim-5786.pdf",
+      "sha256": "1fde658b68d6091bfbb55c9c6b875f62065f0b6777595cb3f1f97bd64c72faa4",
+      "accessed": "2026-12-03",
+      "item_count": 60,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – פ רשת אחרי\nמות-\n ק\nדשים \n\"תשפ\nו \n \nto zichruparshaquiz@gmail.com",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - April 19 -   April 25   Acharei Mos - Kedoshim",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-bamidbar-5786",
+      "url": "https://files.zichru.com/files/review-quiz-bamidbar-5786.pdf",
+      "file": "sources/review-quiz-bamidbar-5786.pdf",
+      "sha256": "163414a00d8c5d672c4cbc78286276f387a58689a8819e4f66da44ae527956ba",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – פ\nרשת במד\nבר \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - May 10 -  May 16   Bamidbar",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-behaalosecha-5786",
+      "url": "https://files.zichru.com/files/review-quiz-behaalosecha-5786.pdf",
+      "file": "sources/review-quiz-behaalosecha-5786.pdf",
+      "sha256": "0b3f0dfa2f60a38280caab6ba974cdce5d27f86a63228b8cc5244d3a7d0106ff",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nבהעלתך \n\"תשפ ו \n \nto zichruparshaquiz@gmail.com",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - May 31 -  June 6   Beha'alosecha, Shelach",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-behar-bechukosai-5786",
+      "url": "https://files.zichru.com/files/review-quiz-behar-bechukosai-5786.pdf",
+      "file": "sources/review-quiz-behar-bechukosai-5786.pdf",
+      "sha256": "5d845c73ead24d38e4fd91f91fc5c674096d00eb451875fbd6b137b14ac42551",
+      "accessed": "2026-12-03",
+      "item_count": 60,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – פ\nרשת בה ר -בחקתי \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - May 17 -  May 23   Naso (Shavous)",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-bereishis-5786",
+      "url": "https://files.zichru.com/files/review-quiz-bereishis-5786.pdf",
+      "file": "sources/review-quiz-bereishis-5786.pdf",
+      "sha256": "654eb63bd84a8a76c61eed71e6977796dd15c5fcb57a46e7f2e4bbd8ea082407",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת בראשית\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - October 12 -  October 18 Parsha Bereishes",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-beshalach-5786",
+      "url": "https://files.zichru.com/files/review-quiz-beshalach-5786.pdf",
+      "file": "sources/review-quiz-beshalach-5786.pdf",
+      "sha256": "2b55765a2d68fbc33121acbdcc2037579fbf64a4ec1a7f47062e63edcd0d1201",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת ב\nשלח \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - January 25 -   January 31  Beshalach",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-bo-5786",
+      "url": "https://files.zichru.com/files/review-quiz-bo-5786.pdf",
+      "file": "sources/review-quiz-bo-5786.pdf",
+      "sha256": "d909c7efe0f24e184d3af3253986e02948b8104e471a8591b6602e4fbab2b6df",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת בא \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - January 18 -   January 24  Bo",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-breishis-5787",
+      "url": "https://files.zichru.com/files/review-quiz-breishis-5787.pdf",
+      "file": "sources/review-quiz-breishis-5787.pdf",
+      "sha256": "2f8dd63920934f408d67561d0d342f75492a77586ad1eba85dc212e6d9fa5d3a",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz –\n פרשת בר אשית\"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  October 4 -  October 10   Bereishis",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-chaye-sara-5786",
+      "url": "https://files.zichru.com/files/review-quiz-chaye-sara-5786.pdf",
+      "file": "sources/review-quiz-chaye-sara-5786.pdf",
+      "sha256": "2f84c317fb1865d7b03d44fb8ed7655e68d432d4b6d776f41f5c8f0da40be5cc",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nחיי שרה \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - November 9 -  November 15  Chaye Sara",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-chayei-sara-5787",
+      "url": "https://files.zichru.com/files/review-quiz-chayei-sara-5787.pdf",
+      "file": "sources/review-quiz-chayei-sara-5787.pdf",
+      "sha256": "ca8fd2a701f9734701e6a8ed4dc40e67a9dee68cdf361076f17e8b81ed7a1963",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz –\n פרשת\nחיי שרה \n\"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  November 1 -  November 7  Chayei Sara",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-chukas-balak-5786",
+      "url": "https://files.zichru.com/files/review-quiz-chukas-balak-5786.pdf",
+      "file": "sources/review-quiz-chukas-balak-5786.pdf",
+      "sha256": "debb219a57cbd5c65198b1e66153c7336d740f0d769765d0f428a3451e2e35a4",
+      "accessed": "2026-12-03",
+      "item_count": 60,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nקת ח -\n בלק \n\"תשפ ו \n \nto zichruparshaquiz@gmail.com",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - June 21 -  June 27  Chukas - Balak",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-devarim-chazon-5786",
+      "url": "https://files.zichru.com/files/review-quiz-devarim-chazon-5786.pdf",
+      "file": "sources/review-quiz-devarim-chazon-5786.pdf",
+      "sha256": "45a3af019e816891472c81397e7c98fa72dd66d6a8e03f508d3badb636963920",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nדברים-\n שבת חזון\"תשפ ו \n \nto zichruparshaquiz@gmail.com",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - July 12 -  July 18  Devarim - Chazon",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-ekev-5786",
+      "url": "https://files.zichru.com/files/review-quiz-ekev-5786.pdf",
+      "file": "sources/review-quiz-ekev-5786.pdf",
+      "sha256": "dd95f52e7f45e19fbab2f47c338460f200665f05b8f8bf677c6b17508a4aae77",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת עקב\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - July 26 -  August 1   Ekev",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-haazinu-5786",
+      "url": "https://files.zichru.com/files/review-quiz-haazinu-5786.pdf",
+      "file": "sources/review-quiz-haazinu-5786.pdf",
+      "sha256": "33700cd37b673830d3a34ecbcbda5fa564713d692eea3970dc7249b95656c647",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת האזינו\"תשפ ו \n \nto zichruparshaquiz@gmail.com",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - September 28 -  October 2 Parsha Haazinu",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-haazinu-shuva-5787",
+      "url": "https://files.zichru.com/files/review-quiz-haazinu-shuva-5787.pdf",
+      "file": "sources/review-quiz-haazinu-shuva-5787.pdf",
+      "sha256": "3b6d98c6e5920f24aefd9c5072236b45e2f1c61b491efac121cf711d348738b6",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – פרשת האזינו-\n שבת שובה \n\"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  September 13 -  September 19   Haazinu - Shuva",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-ki-savo-5786",
+      "url": "https://files.zichru.com/files/review-quiz-ki-savo-5786.pdf",
+      "file": "sources/review-quiz-ki-savo-5786.pdf",
+      "sha256": "ef45e0bd9ae9d365e5792d52407b6ad3b9d391758f63afc7c2f91392fe157ad0",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nכי ת\nא בו \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  August 23 -  August 29   Ki Savo",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-ki-seitzei-5786-1",
+      "url": "https://files.zichru.com/files/review-quiz-ki-seitzei-5786-1.pdf",
+      "file": "sources/review-quiz-ki-seitzei-5786-1.pdf",
+      "sha256": "8350952f3c643e32602273f19e77a17bff92f758620ff4182cbb74ce55fbf419",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nכי תצא \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  August 16 -  August 22   Ki Seitzei",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-ki-tisa-para-5786-2c49",
+      "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786-2c49.pdf",
+      "file": "sources/review-quiz-ki-tisa-para-5786-2c49.pdf",
+      "sha256": "678079988fc169d055bc6c0b636215d0c8730490d96e5df3fe72bb7b4b02f99e",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת כי ת שא-פרה \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - March 1  -   March 7  Ki Tsisa",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-ki-tisa-para-5786",
+      "url": "https://files.zichru.com/files/review-quiz-ki-tisa-para-5786.pdf",
+      "file": "sources/review-quiz-ki-tisa-para-5786.pdf",
+      "sha256": "678079988fc169d055bc6c0b636215d0c8730490d96e5df3fe72bb7b4b02f99e",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת כי ת שא-פרה \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - March 8  -   March 14  Vayakhel - Pekudei",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-lech-lecha-5787",
+      "url": "https://files.zichru.com/files/review-quiz-lech-lecha-5787.pdf",
+      "file": "sources/review-quiz-lech-lecha-5787.pdf",
+      "sha256": "2cba7d2f2e434a19faf29af4d3b69db19dcbc515634d4e622df0b80eba3353c4",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz –\n פרשת לך לך \n\"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  October 18 -  October 24   Lech Lecha",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-matos-masei-5786",
+      "url": "https://files.zichru.com/files/review-quiz-matos-masei-5786.pdf",
+      "file": "sources/review-quiz-matos-masei-5786.pdf",
+      "sha256": "43318c6eeeb5c9444daa162881e01f632a3ba8e32bfa021e8325489cada15b8f",
+      "accessed": "2026-12-03",
+      "item_count": 60,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nמטות מסעי \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  October 4 -  October 10   Bereishis",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-mikeitz-5786",
+      "url": "https://files.zichru.com/files/review-quiz-mikeitz-5786.pdf",
+      "file": "sources/review-quiz-mikeitz-5786.pdf",
+      "sha256": "2bf270b9c057675f8b190f27fa80f90e77a86a8e2b5d5137f8f2c45ed3ad37f7",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nמק ץ -שב ת חנוכה \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - December 14 -  December 20   Mikeitz (Shabbos Chanukah)",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-mishpatim-5786",
+      "url": "https://files.zichru.com/files/review-quiz-mishpatim-5786.pdf",
+      "file": "sources/review-quiz-mishpatim-5786.pdf",
+      "sha256": "53b3d83bed6e67ce54a68ac2edef549b5082529a9e314f60c4c04060bab6f240",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nמשפטים-שקלים \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - February 8  -   February 14  Mishpatim",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-naso-5786",
+      "url": "https://files.zichru.com/files/review-quiz-naso-5786.pdf",
+      "file": "sources/review-quiz-naso-5786.pdf",
+      "sha256": "1e61478c37064126243e256a438852d11339d823e0742c1f151f278749b9ed9b",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת נשא\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - June 7 -  June 13   Shelach, Korach",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-nitzavim-vayelech-5786",
+      "url": "https://files.zichru.com/files/review-quiz-nitzavim-vayelech-5786.pdf",
+      "file": "sources/review-quiz-nitzavim-vayelech-5786.pdf",
+      "sha256": "3ecf3b779755bb7d578b6413fa13179675774fa0346a3056b9320ef2fb27ba81",
+      "accessed": "2026-12-03",
+      "item_count": 60,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nנצ ם בי-\n וילך \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  August 30 -  September 5   Nitzavim-Vayelech",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-noach-5786",
+      "url": "https://files.zichru.com/files/review-quiz-noach-5786.pdf",
+      "file": "sources/review-quiz-noach-5786.pdf",
+      "sha256": "f21f46d3dfeb229b736f8d826865052cd9e11e9da7ac0efb86a187c0c97cbdd7",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת נ ח \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - October 19 -  October 25 Parsha Noach",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-noach-5787",
+      "url": "https://files.zichru.com/files/review-quiz-noach-5787.pdf",
+      "file": "sources/review-quiz-noach-5787.pdf",
+      "sha256": "c52539ea75f6ce2296368c108cbaf2994b7a560d6939718cd681e726130de749",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz –\n פרשת נח \n\"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  November 22 -  November 28  Vayishlach",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-pinchas-5786",
+      "url": "https://files.zichru.com/files/review-quiz-pinchas-5786.pdf",
+      "file": "sources/review-quiz-pinchas-5786.pdf",
+      "sha256": "e3caa194e4d3586c66af27bf1295ae9b89280ebac36a9aaacf3623d748f139ee",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת פינחס\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - June 28 -  July 3  Pinchas",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-reeh-5786",
+      "url": "https://files.zichru.com/files/review-quiz-reeh-5786.pdf",
+      "file": "sources/review-quiz-reeh-5786.pdf",
+      "sha256": "89af894c06ae3ebca4d6688fcb1fea86a9d8f2469e1dcf461ce9a4ad4fa9733f",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nראה \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  August 2 -  August 8   Re'eh",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-rosh-hashana-5787",
+      "url": "https://files.zichru.com/files/review-quiz-rosh-hashana-5787.pdf",
+      "file": "sources/review-quiz-rosh-hashana-5787.pdf",
+      "sha256": "67b750c4091e826376cf309e314924d2359ec07ac74ea28ceda9e8c70c80b27b",
+      "accessed": "2026-12-03",
+      "item_count": 40,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n ראש השנה \"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  September 6 -  September 13   Rosh Hashana",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-shabbos-chm-sukkos-5786",
+      "url": "https://files.zichru.com/files/review-quiz-shabbos-chm-sukkos-5786.pdf",
+      "file": "sources/review-quiz-shabbos-chm-sukkos-5786.pdf",
+      "sha256": "683fc0d5d9ad0e458dd54485e9cb3390f5a6bb1e6383afee952afeeccfd7eed7",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – שבת ח\nול המוע ד סוכות\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - October 3 -  October 10 Shabbos Chol Hamoed Succos",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-shavuos-5786",
+      "url": "https://files.zichru.com/files/review-quiz-shavuos-5786.pdf",
+      "file": "sources/review-quiz-shavuos-5786.pdf",
+      "sha256": "731d28a521125ab6a96b8265b02321e32b6d1903d83f61acfeec92dabb1e71a7",
+      "accessed": "2026-12-03",
+      "item_count": 85,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n ח\nג השבועות \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - May 17 -  May 23   Naso (Shavous)",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-shelach-5786",
+      "url": "https://files.zichru.com/files/review-quiz-shelach-5786.pdf",
+      "file": "sources/review-quiz-shelach-5786.pdf",
+      "sha256": "17d26892497cb67c03be1bca996caa939c081f10faa1f84a72fed663c1e68fad",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת ח של \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - June 7 -  June 13   Shelach, Korach",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-shemini-5786",
+      "url": "https://files.zichru.com/files/review-quiz-shemini-5786.pdf",
+      "file": "sources/review-quiz-shemini-5786.pdf",
+      "sha256": "8e4878a5c06c9e2ccea7e389cf22e11abe4c1eae1688f11939e6c647210191b4",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – פ רשת שמיני \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - March 22 -   March 28  Tzav - Hagadol",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-shemos-5786",
+      "url": "https://files.zichru.com/files/review-quiz-shemos-5786.pdf",
+      "file": "sources/review-quiz-shemos-5786.pdf",
+      "sha256": "79fa2b31ebd3bb0bcec4a9d285351540d3dd6e568eb9f394b543051a1034a290",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת שמות \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - January 4 -  January 10   Shemos",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-shmini-atzeres-5787",
+      "url": "https://files.zichru.com/files/review-quiz-shmini-atzeres-5787.pdf",
+      "file": "sources/review-quiz-shmini-atzeres-5787.pdf",
+      "sha256": "205040dfccee23c1970b6206d5c6f20059310b813f58d388931b907ef42850ce",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz –שמיני ע\nצרת \n \"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  September 27 -  October 4   Shmini Atzeres 5787",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-shoftim-5786",
+      "url": "https://files.zichru.com/files/review-quiz-shoftim-5786.pdf",
+      "file": "sources/review-quiz-shoftim-5786.pdf",
+      "sha256": "18f513c3d2d0810ee03c79811efd525cc197db31fcaaedd51b4471d71a3bfe50",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nשופטים \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  August 9 -  August 15   Shoftim",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-sukkos-5787",
+      "url": "https://files.zichru.com/files/review-quiz-sukkos-5787.pdf",
+      "file": "sources/review-quiz-sukkos-5787.pdf",
+      "sha256": "61bc29f2eca18fe8d80a5e6390596bf9da3771e3535be1bb61ca3128e4cce2af",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz –\n חג הסוכות-\n זמן שמ\nחתנו \n\"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  September 20 -  September 30   Succos 5787",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-tazria-metzora-5786",
+      "url": "https://files.zichru.com/files/review-quiz-tazria-metzora-5786.pdf",
+      "file": "sources/review-quiz-tazria-metzora-5786.pdf",
+      "sha256": "c0e7a34dde0aebad38b9fcdac3d9f93ac5b0d0632195d10713c3057ad3b74298",
+      "accessed": "2026-12-03",
+      "item_count": 60,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – פ רשת שמיני \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - April 12 -   April 18   Tazria-Metzora",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-teruma-5786",
+      "url": "https://files.zichru.com/files/review-quiz-teruma-5786.pdf",
+      "file": "sources/review-quiz-teruma-5786.pdf",
+      "sha256": "688b80a827a6b5dd5b050e80e77144a1256a599df4b01e1c4c06bc8ac761fc13",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת ת רומה\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - February 15  -   February 21  Teruma",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-tetave-zachor-5786",
+      "url": "https://files.zichru.com/files/review-quiz-tetave-zachor-5786.pdf",
+      "file": "sources/review-quiz-tetave-zachor-5786.pdf",
+      "sha256": "56148f09082e318d2564f45450259ad1ad823546c99da451936e139204af1ca8",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת ת צוה-זכור \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - February 22  -   February 28  Tetzaveh",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-toldos-5786",
+      "url": "https://files.zichru.com/files/review-quiz-toldos-5786.pdf",
+      "file": "sources/review-quiz-toldos-5786.pdf",
+      "sha256": "3b3ce9dda110fddac0902199b82e6c99ac5bbef11d471c76ad7f0cdddeca450b",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת תולדות\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - November 16 -  November 22  Toldos",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-tzav-hagadol-5786",
+      "url": "https://files.zichru.com/files/review-quiz-tzav-hagadol-5786.pdf",
+      "file": "sources/review-quiz-tzav-hagadol-5786.pdf",
+      "sha256": "2a9aa51b456d802f7f1b8a7a6484dda17475ad700ee1e57003b53c4665f8608b",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת צו-שבת הגדול \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - March 22 -   March 28  Tzav - Hagadol",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vaera-5786",
+      "url": "https://files.zichru.com/files/review-quiz-vaera-5786.pdf",
+      "file": "sources/review-quiz-vaera-5786.pdf",
+      "sha256": "e203b41e528f2b057b679a64760b7f76bc800abf18931133c84156b870fb8c23",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nוא\nרא \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - January 25 -   January 31  Beshalach",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vaeschanan-nachamu-5786",
+      "url": "https://files.zichru.com/files/review-quiz-vaeschanan-nachamu-5786.pdf",
+      "file": "sources/review-quiz-vaeschanan-nachamu-5786.pdf",
+      "sha256": "0441befd44476395229b622a59dd869c7a53d02b848fbccbf795691aa36986f9",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nואתחנן-\n שבת נחמו\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - July 19 -  July 25  Vaeschanan-Nachamu",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vayakhel-pekudei-hachodesh-5786",
+      "url": "https://files.zichru.com/files/review-quiz-vayakhel-pekudei-hachodesh-5786.pdf",
+      "file": "sources/review-quiz-vayakhel-pekudei-hachodesh-5786.pdf",
+      "sha256": "19f5e5ed766a61580dfba5bb1d5986f1a7ce7cbd4f1c501a5806dd2929d61fe4",
+      "accessed": "2026-12-03",
+      "item_count": 60,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nויק הל-פקודי -\n הח דש\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - March 8  -   March 14  Vayakhel - Pekudei",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vayechi-5786",
+      "url": "https://files.zichru.com/files/review-quiz-vayechi-5786.pdf",
+      "file": "sources/review-quiz-vayechi-5786.pdf",
+      "sha256": "45e3c14763d2fa61907ab5ac60dc437101ad42ac0ddb72064d522de7c8c1c1fc",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nויחי \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - December 28 -  January 3   Vayechi",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vayeilech-5786",
+      "url": "https://files.zichru.com/files/review-quiz-vayeilech-5786.pdf",
+      "file": "sources/review-quiz-vayeilech-5786.pdf",
+      "sha256": "883b25a3610b030e3bef0cf227237f2fe80b881e84e7c3d49050fc9cb03d1247",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת ךל וי -שבת שובה \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - September 28 -  October 2 Parsha Haazinu",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vayeira-5787",
+      "url": "https://files.zichru.com/files/review-quiz-vayeira-5787.pdf",
+      "file": "sources/review-quiz-vayeira-5787.pdf",
+      "sha256": "cc3ecf05eaac5ce64dee2cf12cb09ab2bcffc545911d02c21f4d9a96c57de837",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz –\n פרשת\nוי רא \"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  October 25 -  October 31   Vayeirah",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vayera-5786",
+      "url": "https://files.zichru.com/files/review-quiz-vayera-5786.pdf",
+      "file": "sources/review-quiz-vayera-5786.pdf",
+      "sha256": "2b2de64d0c112b2010fd61a7f1f23d0ea3199c3e7c6659095478a2e8add67046",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת וירא\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - November 2 -  November 8  Vayerah",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vayetze-5786-1",
+      "url": "https://files.zichru.com/files/review-quiz-vayetze-5786-1.pdf",
+      "file": "sources/review-quiz-vayetze-5786-1.pdf",
+      "sha256": "dc5263e87eaf285178c1940b34d5650b283a49ff91a0e69b7a77835aa8a91344",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nו א יצ \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - December 7 -  December 13   Vayeshev",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vayetze-5787",
+      "url": "https://files.zichru.com/files/review-quiz-vayetze-5787.pdf",
+      "file": "sources/review-quiz-vayetze-5787.pdf",
+      "sha256": "eead0418c788efd60e4383c6753f6e7eaab8673b01367536ed9f625a37e50449",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz –\n פרשת א ויצ \n \"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  November 15 -  November 21  Vayetze",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vayigash-5786",
+      "url": "https://files.zichru.com/files/review-quiz-vayigash-5786.pdf",
+      "file": "sources/review-quiz-vayigash-5786.pdf",
+      "sha256": "ee42c5177fa5cbb58b1cf6585ecc43e2fb2d928b921edbd912c6460763b523cb",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת ויגש\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - December 21 -  December 27   Vayigash",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-vayishlach-5787",
+      "url": "https://files.zichru.com/files/review-quiz-vayishlach-5787.pdf",
+      "file": "sources/review-quiz-vayishlach-5787.pdf",
+      "sha256": "4ea1680358bc301bd9495759b37007626087d75343fd58a5c637394241e3cb5e",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5787",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz –\n פרשת\nוי לש ח \n\"תשפ ז",
+      "index_week_heading": "Zichru Weekly Mega PDF Files -  November 22 -  November 28  Vayishlach",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    },
+    {
+      "id": "review-quiz-yisro-5786",
+      "url": "https://files.zichru.com/files/review-quiz-yisro-5786.pdf",
+      "file": "sources/review-quiz-yisro-5786.pdf",
+      "sha256": "a553380419e5ead128fa102579aaa29a722932d5a921192298ffd52b6c12eb95",
+      "accessed": "2026-12-03",
+      "item_count": 50,
+      "filename_year": "5786",
+      "printed_header": "Zichru Simanim Parshas haShavua Quiz – \n פרשת\nיתרו \n\"תשפ ו",
+      "index_week_heading": "Zichru Weekly Mega PDF Files - February 8  -   February 14  Mishpatim",
+      "date_basis": "publisher index and filename; printed headers may be reused templates"
+    }
+  ],
+  "question_counts": {
+    "Kiddushin": 83,
+    "Yevamot": 71
+  },
+  "audited_items": 2845,
+  "retained_questions": 154,
+  "audit_status_counts": {
+    "excluded": 2663,
+    "included": 154,
+    "duplicate": 28
+  },
+  "exclusion_reasons": {
+    "out_of_corpus": 2622,
+    "mixed_out_of_corpus_references": 30,
+    "mixed_tractate_reference_requires_review": 3,
+    "exceeds_existing_500_character_query_limit": 1,
+    "ambiguous_reference": 3,
+    "commentary_dependency": 4
+  },
+  "precision_counts": {
+    "daf": 154
+  },
+  "exact_normalized_overlap_with_legacy": [],
+  "source_counts": {
+    "review-quiz-acharei-mos-kedoshim-5786": {
+      "excluded": 55,
+      "included": 5
+    },
+    "review-quiz-bamidbar-5786": {
+      "excluded": 46,
+      "included": 4
+    },
+    "review-quiz-behaalosecha-5786": {
+      "excluded": 49,
+      "included": 1
+    },
+    "review-quiz-behar-bechukosai-5786": {
+      "excluded": 56,
+      "included": 4
+    },
+    "review-quiz-bereishis-5786": {
+      "excluded": 46,
+      "included": 4
+    },
+    "review-quiz-beshalach-5786": {
+      "excluded": 47,
+      "included": 3
+    },
+    "review-quiz-bo-5786": {
+      "included": 4,
+      "excluded": 46
+    },
+    "review-quiz-breishis-5787": {
+      "excluded": 47,
+      "duplicate": 3
+    },
+    "review-quiz-chaye-sara-5786": {
+      "excluded": 47,
+      "included": 3
+    },
+    "review-quiz-chayei-sara-5787": {
+      "excluded": 48,
+      "duplicate": 2
+    },
+    "review-quiz-chukas-balak-5786": {
+      "excluded": 57,
+      "included": 3
+    },
+    "review-quiz-devarim-chazon-5786": {
+      "excluded": 49,
+      "included": 1
+    },
+    "review-quiz-ekev-5786": {
+      "excluded": 47,
+      "included": 3
+    },
+    "review-quiz-haazinu-5786": {
+      "excluded": 47,
+      "included": 3
+    },
+    "review-quiz-haazinu-shuva-5787": {
+      "excluded": 47,
+      "duplicate": 3
+    },
+    "review-quiz-ki-savo-5786": {
+      "excluded": 46,
+      "included": 4
+    },
+    "review-quiz-ki-seitzei-5786-1": {
+      "excluded": 46,
+      "included": 4
+    },
+    "review-quiz-ki-tisa-para-5786-2c49": {
+      "excluded": 47,
+      "included": 3
+    },
+    "review-quiz-ki-tisa-para-5786": {
+      "excluded": 47,
+      "duplicate": 3
+    },
+    "review-quiz-lech-lecha-5787": {
+      "included": 5,
+      "excluded": 45
+    },
+    "review-quiz-matos-masei-5786": {
+      "excluded": 55,
+      "included": 5
+    },
+    "review-quiz-mikeitz-5786": {
+      "excluded": 46,
+      "included": 4
+    },
+    "review-quiz-mishpatim-5786": {
+      "included": 2,
+      "excluded": 48
+    },
+    "review-quiz-naso-5786": {
+      "excluded": 47,
+      "included": 3
+    },
+    "review-quiz-nitzavim-vayelech-5786": {
+      "excluded": 57,
+      "included": 3
+    },
+    "review-quiz-noach-5786": {
+      "excluded": 46,
+      "included": 4
+    },
+    "review-quiz-noach-5787": {
+      "excluded": 46,
+      "duplicate": 3,
+      "included": 1
+    },
+    "review-quiz-pinchas-5786": {
+      "excluded": 48,
+      "included": 2
+    },
+    "review-quiz-reeh-5786": {
+      "excluded": 47,
+      "included": 2,
+      "duplicate": 1
+    },
+    "review-quiz-rosh-hashana-5787": {
+      "excluded": 37,
+      "included": 3
+    },
+    "review-quiz-shabbos-chm-sukkos-5786": {
+      "excluded": 45,
+      "included": 4,
+      "duplicate": 1
+    },
+    "review-quiz-shavuos-5786": {
+      "excluded": 74,
+      "included": 10,
+      "duplicate": 1
+    },
+    "review-quiz-shelach-5786": {
+      "included": 3,
+      "excluded": 47
+    },
+    "review-quiz-shemini-5786": {
+      "excluded": 47,
+      "included": 3
+    },
+    "review-quiz-shemos-5786": {
+      "excluded": 47,
+      "included": 3
+    },
+    "review-quiz-shmini-atzeres-5787": {
+      "excluded": 47,
+      "duplicate": 2,
+      "included": 1
+    },
+    "review-quiz-shoftim-5786": {
+      "excluded": 47,
+      "included": 3
+    },
+    "review-quiz-sukkos-5787": {
+      "excluded": 46,
+      "included": 4
+    },
+    "review-quiz-tazria-metzora-5786": {
+      "excluded": 56,
+      "included": 4
+    },
+    "review-quiz-teruma-5786": {
+      "excluded": 49,
+      "included": 1
+    },
+    "review-quiz-tetave-zachor-5786": {
+      "excluded": 49,
+      "included": 1
+    },
+    "review-quiz-toldos-5786": {
+      "included": 4,
+      "excluded": 46
+    },
+    "review-quiz-tzav-hagadol-5786": {
+      "excluded": 48,
+      "included": 2
+    },
+    "review-quiz-vaera-5786": {
+      "excluded": 48,
+      "included": 2
+    },
+    "review-quiz-vaeschanan-nachamu-5786": {
+      "excluded": 46,
+      "included": 4
+    },
+    "review-quiz-vayakhel-pekudei-hachodesh-5786": {
+      "excluded": 56,
+      "included": 4
+    },
+    "review-quiz-vayechi-5786": {
+      "excluded": 48,
+      "included": 2
+    },
+    "review-quiz-vayeilech-5786": {
+      "excluded": 48,
+      "duplicate": 1,
+      "included": 1
+    },
+    "review-quiz-vayeira-5787": {
+      "excluded": 45,
+      "included": 5
+    },
+    "review-quiz-vayera-5786": {
+      "excluded": 45,
+      "duplicate": 5
+    },
+    "review-quiz-vayetze-5786-1": {
+      "excluded": 47,
+      "included": 3
+    },
+    "review-quiz-vayetze-5787": {
+      "excluded": 48,
+      "duplicate": 1,
+      "included": 1
+    },
+    "review-quiz-vayigash-5786": {
+      "included": 3,
+      "excluded": 47
+    },
+    "review-quiz-vayishlach-5787": {
+      "excluded": 48,
+      "included": 2
+    },
+    "review-quiz-yisro-5786": {
+      "excluded": 47,
+      "duplicate": 2,
+      "included": 1
+    }
+  },
+  "inaccessible_files": [],
+  "parser_versions": {
+    "pymupdf": "1.26.7",
+    "normalization": "Whitespace collapse; dedupe also removes Hebrew marks; original extracted wording retained"
+  },
+  "limitations": [
+    "Location overlap is not answer completeness or correctness.",
+    "Labels have not been individually reviewed by the user.",
+    "Mixed out-of-corpus citations excluded unless independently usable alternatives are explicit; none inferred.",
+    "PDF visual spacing and parentheses may differ in extracted text."
+  ],
+  "discovery": {
+    "index_url": "https://www.zichru.com/blog/chumash-simanim/mega-files-page",
+    "index_sha256": "593a7ae9ab00135cf3f3c11f13ab0dc673108caf192cf321765138aa5a941107",
+    "search_queries": [
+      "site:files.zichru.com/files/ \"review-quiz\" \"5786\"",
+      "site:files.zichru.com/files/ \"review-quiz\" \"5787\""
+    ],
+    "search_note": "Targeted searches returned no additional URLs; all 55 selected files were accessible."
+  }
+}

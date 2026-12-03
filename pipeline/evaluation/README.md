@@ -1,5 +1,7 @@
 # Hebrew retrieval evaluation: selected review pages
 
+Additional independently versioned [Chidon and Zichru location benchmarks](benchmarks/README.md) preserve this original dataset and its reports. Their publisher-location scores are separate from the exact-evidence metrics below.
+
 `questions.json` is the editable source of truth; `review.md` is the generated review packet. This replaces the original 40-question selection with supported questions from the two pages selected by the user.
 
 | Source | Leaf subquestions on page | Removed | Retained |
