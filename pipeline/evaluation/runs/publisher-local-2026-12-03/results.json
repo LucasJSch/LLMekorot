@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "benchmarks": {
+    "chidon": {
+      "status": "complete",
+      "results_file": "chidon-v1/results.json"
+    },
+    "zichru": {
+      "status": "complete",
+      "results_file": "zichru-v1/results.json"
+    }
+  }
+}

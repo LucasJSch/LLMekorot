@@ -1,0 +1,33 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "torch": "2.14.1",
+    "transformers": "4.57.6",
+    "psycopg": "3.3.9",
+    "pymupdf": "1.26.7"
+  },
+  "worker": {
+    "ready": true,
+    "device": "cuda",
+    "loaded_model": "bge-m3",
+    "models": {
+      "bge-m3": {
+        "repository": "BAAI/bge-m3",
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "path": "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/.local/models/bge-m3/5617a9f61b028005a4858fdac845db406aefb181"
+      },
+      "qwen3-embedding-0.6B": {
+        "repository": "Qwen/Qwen3-Embedding-0.6B",
+        "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+        "path": "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/.local/models/qwen3-embedding-0.6B/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+      },
+      "e5-large": {
+        "repository": "intfloat/multilingual-e5-large",
+        "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+        "path": "/home/iamai-sim/Documents/repos/lucas/mekorot_llm/pipeline/.local/models/e5-large/3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3"
+      }
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 580.178.04, 8188 MiB"
+}

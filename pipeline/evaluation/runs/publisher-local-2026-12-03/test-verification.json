@@ -1,0 +1,9 @@
+{
+  "command": "PYTHONPATH= PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pipeline/.venv/bin/python -m pytest pipeline/tests -q",
+  "passed": 65,
+  "failed": 0,
+  "warnings": [
+    "Existing Starlette TestClient/httpx deprecation warning"
+  ],
+  "ordering": "Full suite ran only after complete benchmark process exited; no concurrent snapshot mutation in successful run."
+}

@@ -1,0 +1,152 @@
+{
+  "status": "verified",
+  "checks": [
+    {
+      "benchmark": "chidon",
+      "model": "bge-m3",
+      "strategy": "direct",
+      "questions": 764,
+      "status": "verified"
+    },
+    {
+      "benchmark": "chidon",
+      "model": "bge-m3",
+      "strategy": "hierarchy",
+      "questions": 764,
+      "status": "verified"
+    },
+    {
+      "benchmark": "chidon",
+      "model": "bge-m3",
+      "strategy": "combined",
+      "questions": 764,
+      "status": "verified"
+    },
+    {
+      "benchmark": "chidon",
+      "model": "qwen3-embedding-0.6B",
+      "strategy": "direct",
+      "questions": 764,
+      "status": "verified"
+    },
+    {
+      "benchmark": "chidon",
+      "model": "qwen3-embedding-0.6B",
+      "strategy": "hierarchy",
+      "questions": 764,
+      "status": "verified"
+    },
+    {
+      "benchmark": "chidon",
+      "model": "qwen3-embedding-0.6B",
+      "strategy": "combined",
+      "questions": 764,
+      "status": "verified"
+    },
+    {
+      "benchmark": "chidon",
+      "model": "e5-large",
+      "strategy": "direct",
+      "questions": 764,
+      "status": "verified"
+    },
+    {
+      "benchmark": "chidon",
+      "model": "e5-large",
+      "strategy": "hierarchy",
+      "questions": 764,
+      "status": "verified"
+    },
+    {
+      "benchmark": "chidon",
+      "model": "e5-large",
+      "strategy": "combined",
+      "questions": 764,
+      "status": "verified"
+    },
+    {
+      "benchmark": "chidon",
+      "strategy": "lexical",
+      "questions": 764,
+      "status": "verified"
+    },
+    {
+      "benchmark": "zichru",
+      "model": "bge-m3",
+      "strategy": "direct",
+      "questions": 159,
+      "status": "verified"
+    },
+    {
+      "benchmark": "zichru",
+      "model": "bge-m3",
+      "strategy": "hierarchy",
+      "questions": 159,
+      "status": "verified"
+    },
+    {
+      "benchmark": "zichru",
+      "model": "bge-m3",
+      "strategy": "combined",
+      "questions": 159,
+      "status": "verified"
+    },
+    {
+      "benchmark": "zichru",
+      "model": "qwen3-embedding-0.6B",
+      "strategy": "direct",
+      "questions": 159,
+      "status": "verified"
+    },
+    {
+      "benchmark": "zichru",
+      "model": "qwen3-embedding-0.6B",
+      "strategy": "hierarchy",
+      "questions": 159,
+      "status": "verified"
+    },
+    {
+      "benchmark": "zichru",
+      "model": "qwen3-embedding-0.6B",
+      "strategy": "combined",
+      "questions": 159,
+      "status": "verified"
+    },
+    {
+      "benchmark": "zichru",
+      "model": "e5-large",
+      "strategy": "direct",
+      "questions": 159,
+      "status": "verified"
+    },
+    {
+      "benchmark": "zichru",
+      "model": "e5-large",
+      "strategy": "hierarchy",
+      "questions": 159,
+      "status": "verified"
+    },
+    {
+      "benchmark": "zichru",
+      "model": "e5-large",
+      "strategy": "combined",
+      "questions": 159,
+      "status": "verified"
+    },
+    {
+      "benchmark": "zichru",
+      "strategy": "lexical",
+      "questions": 159,
+      "status": "verified"
+    }
+  ],
+  "verified_properties": [
+    "Dataset hashes",
+    "Fixed build IDs",
+    "Question completeness",
+    "Recomputed location scores",
+    "Exact matched text against pinned corpus offsets",
+    "Aggregated metrics",
+    "Expanded report coverage"
+  ]
+}
